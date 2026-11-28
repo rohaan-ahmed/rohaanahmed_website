@@ -1,11 +1,17 @@
 {
-  "generatedAt": "2026-11-28T11:00:32+00:00",
+  "generatedAt": "2026-11-28T12:00:30+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-11-28T11:00:32+00:00",
+      "updatedAt": "2026-11-28T12:00:30+00:00",
       "stories": [
+        {
+          "title": "12 grains of dust found high in Earth's atmosphere reveal secrets of water at the edge of the solar system",
+          "url": "https://www.space.com/astronomy/solar-system/12-grains-of-dust-found-high-in-earths-atmosphere-reveal-secrets-of-water-at-the-edge-of-the-solar-system",
+          "publishedAt": "2026-11-28T11:00:00+00:00",
+          "source": "Space.com"
+        },
         {
           "title": "Governments Invest $71.8B in Space Defense as Militarization of Space Accelerates",
           "url": "https://spacenews.com/governments-invest-71-8b-in-space-defense-as-militarization-of-space-accelerates",
@@ -34,12 +40,6 @@
           "title": "Dropping missiles from orbit? 2 European companies sign agreement to study the idea",
           "url": "https://www.space.com/technology/dropping-missiles-from-orbit-2-european-companies-sign-agreement-to-study-the-idea",
           "publishedAt": "2026-11-27T19:00:00+00:00",
-          "source": "Space.com"
-        },
-        {
-          "title": "I captured images of my first-ever solar eclipse with the Unistellar Equinox 2 — now 20% off for Black Friday",
-          "url": "https://www.space.com/stargazing/skywatching-kit/i-captured-images-of-my-first-ever-solar-eclipse-with-the-unistellar-equinox-2-now-20-percent-off-for-black-friday",
-          "publishedAt": "2026-11-27T18:30:00+00:00",
           "source": "Space.com"
         },
         {
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-11-28T11:00:32+00:00",
+      "updatedAt": "2026-11-28T12:00:30+00:00",
       "stories": [
         {
           "title": "MDA Space closes Blue Canyon deal as space index rises 7.3 per cent",
@@ -180,7 +180,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-11-28T11:00:32+00:00",
+      "updatedAt": "2026-11-28T12:00:30+00:00",
       "stories": [
         {
           "title": "Department of National Defence marks start of construction on new ammunition manufacturing facility in St. Thomas",
@@ -247,7 +247,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-11-28T11:00:32+00:00",
+      "updatedAt": "2026-11-28T12:00:30+00:00",
       "stories": [
         {
           "title": "BAE Hägglunds lands record $6B deal for 400+ CV90s from five NATO nations",
@@ -344,7 +344,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-11-28T11:00:32+00:00",
+      "updatedAt": "2026-11-28T12:00:30+00:00",
       "stories": [
         {
           "title": "OpenAI’s GPT-6 Astra helps tackle quantum gravity",
@@ -441,7 +441,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-11-28T11:00:32+00:00",
+      "updatedAt": "2026-11-28T12:00:30+00:00",
       "stories": [
         {
           "title": "GXO doubling down on robotics in 2027",
@@ -522,22 +522,22 @@
           "source": "IEEE Spectrum Robotics"
         },
         {
+          "title": "Robotics enters its post-Jensen Huang era",
+          "url": "https://www.therobotreport.com/robotics-enters-its-post-jensen-huang-era",
+          "publishedAt": "2026-11-20T03:06:28+00:00",
+          "source": "The Robot Report"
+        },
+        {
           "title": "How Toyota is betting on a future beyond cars",
           "url": "https://techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars",
           "publishedAt": "2026-11-18T21:36:40+00:00",
-          "source": "TechCrunch Robotics"
-        },
-        {
-          "title": "India’s Humyn Labs raises $47M to feed US robotics companies the data they need",
-          "url": "https://techcrunch.com/2026/11/18/accel-backs-indias-humyn-labs-to-supply-training-data-needed-by-u-s-robotics-ai-developers",
-          "publishedAt": "2026-11-18T11:30:00+00:00",
           "source": "TechCrunch Robotics"
         }
       ]
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-11-28T11:00:32+00:00",
+    "updatedAt": "2026-11-28T12:00:30+00:00",
     "stories": [
       {
         "title": "OpenAI’s GPT-6 Astra helps tackle quantum gravity",
@@ -567,10 +567,10 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "Governments Invest $71.8B in Space Defense as Militarization of Space Accelerates",
-        "url": "https://spacenews.com/governments-invest-71-8b-in-space-defense-as-militarization-of-space-accelerates",
-        "publishedAt": "2026-11-27T15:35:22+00:00",
-        "source": "SpaceNews",
+        "title": "12 grains of dust found high in Earth's atmosphere reveal secrets of water at the edge of the solar system",
+        "url": "https://www.space.com/astronomy/solar-system/12-grains-of-dust-found-high-in-earths-atmosphere-reveal-secrets-of-water-at-the-edge-of-the-solar-system",
+        "publishedAt": "2026-11-28T11:00:00+00:00",
+        "source": "Space.com",
         "topicId": "international-space",
         "topicName": "International Space",
         "bulletinRole": "lead"
