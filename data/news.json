@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-28T17:39:53+00:00",
+  "generatedAt": "2026-11-28T18:00:32+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-11-28T17:39:53+00:00",
+      "updatedAt": "2026-11-28T18:00:32+00:00",
       "stories": [
         {
           "title": "Tired of spending all your money on Black Friday deals? Our free giveaway gives you the chance to win a Dwarf Mini smart telescope",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-11-28T17:39:53+00:00",
+      "updatedAt": "2026-11-28T18:00:32+00:00",
       "stories": [
         {
           "title": "Weekly ISS update: Kutryk welcomes third child from orbit",
@@ -174,7 +174,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-11-28T17:39:53+00:00",
+      "updatedAt": "2026-11-28T18:00:32+00:00",
       "stories": [
         {
           "title": "Department of National Defence marks start of construction on new ammunition manufacturing facility in St. Thomas",
@@ -241,7 +241,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-11-28T17:39:53+00:00",
+      "updatedAt": "2026-11-28T18:00:32+00:00",
       "stories": [
         {
           "title": "BAE Hägglunds lands record $6B deal for 400+ CV90s from five NATO nations",
@@ -338,8 +338,14 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-11-28T17:39:53+00:00",
+      "updatedAt": "2026-11-28T18:00:32+00:00",
       "stories": [
+        {
+          "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+          "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
+          "publishedAt": "2026-11-28T17:46:47+00:00",
+          "source": "TechCrunch AI"
+        },
         {
           "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
           "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security",
@@ -413,12 +419,6 @@
           "source": "TechCrunch AI"
         },
         {
-          "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-          "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue",
-          "publishedAt": "2026-11-26T16:00:00+00:00",
-          "source": "TechCrunch AI"
-        },
-        {
           "title": "xAI founding trio creates a time machine for AI",
           "url": "https://epochal.com/blog/introducing-epochal",
           "publishedAt": "2026-11-25T11:00:00+00:00",
@@ -435,7 +435,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-11-28T17:39:53+00:00",
+      "updatedAt": "2026-11-28T18:00:32+00:00",
       "stories": [
         {
           "title": "GXO doubling down on robotics in 2027",
@@ -531,22 +531,22 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-11-28T17:39:53+00:00",
+    "updatedAt": "2026-11-28T18:00:32+00:00",
     "stories": [
       {
-        "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-        "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security",
-        "publishedAt": "2026-11-28T14:00:00+00:00",
+        "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+        "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
+        "publishedAt": "2026-11-28T17:46:47+00:00",
         "source": "TechCrunch AI",
         "topicId": "artificial-intelligence",
         "topicName": "Artificial Intelligence",
         "bulletinRole": "lead"
       },
       {
-        "title": "OpenAI’s GPT-6 Astra helps tackle quantum gravity",
-        "url": "https://arxiv.org/abs/2611.34924",
-        "publishedAt": "2026-11-27T11:00:00+00:00",
-        "source": "The Rundown AI",
+        "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+        "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security",
+        "publishedAt": "2026-11-28T14:00:00+00:00",
+        "source": "TechCrunch AI",
         "topicId": "artificial-intelligence",
         "topicName": "Artificial Intelligence",
         "bulletinRole": "lead"
