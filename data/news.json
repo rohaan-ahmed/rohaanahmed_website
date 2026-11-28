@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-28T22:00:31+00:00",
+  "generatedAt": "2026-11-28T22:56:03+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-11-28T22:00:31+00:00",
+      "updatedAt": "2026-11-28T22:56:03+00:00",
       "stories": [
         {
           "title": "Every sci-fi Blu-ray Black Friday deal at Amazon that I want",
@@ -73,6 +73,12 @@
           "source": "NASA"
         },
         {
+          "title": "Shivelyuch Socked In",
+          "url": "https://science.nasa.gov/earth/earth-observatory/shivelyuch-socked-in",
+          "publishedAt": "2026-11-27T05:01:00+00:00",
+          "source": "NASA"
+        },
+        {
           "title": "Simera Sense, Spacemanic, Zaitra and World from Space Join Forces on an End-to-End Dual-Use Mission Solution",
           "url": "https://spacenews.com/simera-sense-spacemanic-zaitra-and-world-from-space-join-forces-on-an-end-to-end-dual-use-mission-solution",
           "publishedAt": "2026-11-24T15:17:50+00:00",
@@ -89,19 +95,13 @@
           "url": "https://spacenews.com/making-the-case-for-optical",
           "publishedAt": "2026-11-19T15:38:18+00:00",
           "source": "SpaceNews"
-        },
-        {
-          "title": "Flexell Space and ALATYR Sign MoU to Explore Solar Power Solutions for Orbital Data Centers",
-          "url": "https://spacenews.com/flexell-space-and-alatyr-sign-mou-to-explore-solar-power-solutions-for-orbital-data-centers",
-          "publishedAt": "2026-11-18T22:02:00+00:00",
-          "source": "SpaceNews"
         }
       ]
     },
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-11-28T22:00:31+00:00",
+      "updatedAt": "2026-11-28T22:56:03+00:00",
       "stories": [
         {
           "title": "Weekly ISS update: Kutryk welcomes third child from orbit",
@@ -174,7 +174,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-11-28T22:00:31+00:00",
+      "updatedAt": "2026-11-28T22:56:03+00:00",
       "stories": [
         {
           "title": "Department of National Defence marks start of construction on new ammunition manufacturing facility in St. Thomas",
@@ -235,7 +235,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-11-28T22:00:31+00:00",
+      "updatedAt": "2026-11-28T22:56:03+00:00",
       "stories": [
         {
           "title": "BAE Hägglunds lands record $6B deal for 400+ CV90s from five NATO nations",
@@ -332,7 +332,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-11-28T22:00:31+00:00",
+      "updatedAt": "2026-11-28T22:56:03+00:00",
       "stories": [
         {
           "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
@@ -429,7 +429,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-11-28T22:00:31+00:00",
+      "updatedAt": "2026-11-28T22:56:03+00:00",
       "stories": [
         {
           "title": "GXO doubling down on robotics in 2027",
@@ -525,7 +525,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-11-28T22:00:31+00:00",
+    "updatedAt": "2026-11-28T22:56:03+00:00",
     "stories": [
       {
         "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
@@ -730,8 +730,8 @@
     }
   ],
   "warnings": [
-    "Vanguard: <unknown>:662:33: not well-formed (invalid token)",
     "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
-    "TLDR AI: 404 Client Error: Not Found for url: https://tldr.tech/ai/2026-11-03"
+    "Vanguard: <unknown>:662:33: not well-formed (invalid token)",
+    "TLDR AI: 404 Client Error: Not Found for url: https://tldr.tech/ai/2026-11-11"
   ]
 }
