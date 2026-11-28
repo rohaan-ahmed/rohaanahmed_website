@@ -1,11 +1,17 @@
 {
-  "generatedAt": "2026-11-28T13:00:32+00:00",
+  "generatedAt": "2026-11-28T14:00:30+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-11-28T13:00:32+00:00",
+      "updatedAt": "2026-11-28T14:00:30+00:00",
       "stories": [
+        {
+          "title": "Space in Macy’s 100 Thanksgiving Day parades",
+          "url": "https://www.space.com/entertainment/100-macys-thanksgiving-day-parades-a-look-at-the-big-events-space-ties-from-the-giant-spaceman-to-astronaut-snoopy",
+          "publishedAt": "2026-11-28T13:00:00+00:00",
+          "source": "Space.com"
+        },
         {
           "title": "Your last chance ever to buy one of the best DSLRs? The Nikon D850 is $600 off this Black Friday",
           "url": "https://www.space.com/stargazing/skywatching-kit/your-last-chance-ever-to-buy-one-of-the-best-dslrs-the-nikon-d850-is-600-dollars-off-this-black-friday",
@@ -34,12 +40,6 @@
           "title": "Love Star Wars, Andy Weir or Ryan Gosling? These Lego Star Wars and Project Hail Mary sets are my favorites",
           "url": "https://www.space.com/entertainment/space-toys-lego/love-star-wars-andy-weir-or-ryan-gosling-these-lego-star-wars-and-project-hail-mary-sets-are-my-favorites",
           "publishedAt": "2026-11-27T20:29:57+00:00",
-          "source": "Space.com"
-        },
-        {
-          "title": "The lowest price ever on the Canon EOS R6 II tops some of the best Black Friday camera deals we've seen today",
-          "url": "https://www.space.com/stargazing/astrophotography/the-lowest-price-ever-on-the-canon-eos-r6-ii-tops-some-of-the-best-black-friday-camera-deals-weve-seen-today",
-          "publishedAt": "2026-11-27T19:30:00+00:00",
           "source": "Space.com"
         },
         {
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-11-28T13:00:32+00:00",
+      "updatedAt": "2026-11-28T14:00:30+00:00",
       "stories": [
         {
           "title": "MDA Space closes Blue Canyon deal as space index rises 7.3 per cent",
@@ -180,7 +180,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-11-28T13:00:32+00:00",
+      "updatedAt": "2026-11-28T14:00:30+00:00",
       "stories": [
         {
           "title": "Department of National Defence marks start of construction on new ammunition manufacturing facility in St. Thomas",
@@ -247,7 +247,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-11-28T13:00:32+00:00",
+      "updatedAt": "2026-11-28T14:00:30+00:00",
       "stories": [
         {
           "title": "BAE Hägglunds lands record $6B deal for 400+ CV90s from five NATO nations",
@@ -344,8 +344,14 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-11-28T13:00:32+00:00",
+      "updatedAt": "2026-11-28T14:00:30+00:00",
       "stories": [
+        {
+          "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+          "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security",
+          "publishedAt": "2026-11-28T14:00:00+00:00",
+          "source": "TechCrunch AI"
+        },
         {
           "title": "OpenAI’s GPT-6 Astra helps tackle quantum gravity",
           "url": "https://arxiv.org/abs/2611.34924",
@@ -363,6 +369,42 @@
           "url": "http://reuters.com/world/china/us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-2026-11-26",
           "publishedAt": "2026-11-27T11:00:00+00:00",
           "source": "The Rundown AI"
+        },
+        {
+          "title": "Anthropic prepares Google Drive file browser for Claude (2 minute read)",
+          "url": "https://www.testingcatalog.com/anthropic-prepares-google-drive-file-browser-for-claude",
+          "publishedAt": "2026-11-27T00:00:00+00:00",
+          "source": "TLDR AI"
+        },
+        {
+          "title": "OpenAI may be in cost control mode (2 minute read)",
+          "url": "https://micjm.com/blog/openai-is-in-cost-control-mode",
+          "publishedAt": "2026-11-27T00:00:00+00:00",
+          "source": "TLDR AI"
+        },
+        {
+          "title": "Measuring RSI (12 minute read)",
+          "url": "https://andrewtrask.substack.com/p/measuring-rsi",
+          "publishedAt": "2026-11-27T00:00:00+00:00",
+          "source": "TLDR AI"
+        },
+        {
+          "title": "Your Model Is a Dependency (16 minute read)",
+          "url": "https://www.cesarsotovalero.net/blog/your-model-is-a-dependency.html",
+          "publishedAt": "2026-11-27T00:00:00+00:00",
+          "source": "TLDR AI"
+        },
+        {
+          "title": "From Model Compression to Looped Transformers (22 minute read)",
+          "url": "https://shiweiliuiiiiiii.github.io/blog/2026/from-model-compression-to-looped-transformers",
+          "publishedAt": "2026-11-27T00:00:00+00:00",
+          "source": "TLDR AI"
+        },
+        {
+          "title": "Become a founding member of TLDR's community (2 minute form)",
+          "url": "https://danni763618.typeform.com/to/H1tYViME",
+          "publishedAt": "2026-11-27T00:00:00+00:00",
+          "source": "TLDR AI"
         },
         {
           "title": "Your AI cheat sheet for Thanksgiving dinner",
@@ -383,12 +425,6 @@
           "source": "TechCrunch AI"
         },
         {
-          "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-          "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks",
-          "publishedAt": "2026-11-25T22:44:32+00:00",
-          "source": "TechCrunch AI"
-        },
-        {
           "title": "xAI founding trio creates a time machine for AI",
           "url": "https://epochal.com/blog/introducing-epochal",
           "publishedAt": "2026-11-25T11:00:00+00:00",
@@ -399,49 +435,13 @@
           "url": "https://www.axios.com/2026/11/24/anthropic-openai-unreleased-ai-safety-risks",
           "publishedAt": "2026-11-25T11:00:00+00:00",
           "source": "The Rundown AI"
-        },
-        {
-          "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-          "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work",
-          "publishedAt": "2026-11-25T20:03:27+00:00",
-          "source": "TechCrunch AI"
-        },
-        {
-          "title": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
-          "url": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it",
-          "publishedAt": "2026-11-25T19:54:57+00:00",
-          "source": "TechCrunch AI"
-        },
-        {
-          "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-          "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd",
-          "publishedAt": "2026-11-25T19:44:24+00:00",
-          "source": "TechCrunch AI"
-        },
-        {
-          "title": "Jensen Huang is back at Nvidia",
-          "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
-          "publishedAt": "2026-11-24T11:00:00+00:00",
-          "source": "The Rundown AI"
-        },
-        {
-          "title": "OpenAI pays locals to bring AI to small businesses",
-          "url": "https://openai.com/openworks",
-          "publishedAt": "2026-11-24T11:00:00+00:00",
-          "source": "The Rundown AI"
-        },
-        {
-          "title": "Claude helps solve math's biggest open problem",
-          "url": "https://alpo.ge/remark.pdf",
-          "publishedAt": "2026-11-23T11:00:00+00:00",
-          "source": "The Rundown AI"
         }
       ]
     },
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-11-28T13:00:32+00:00",
+      "updatedAt": "2026-11-28T14:00:30+00:00",
       "stories": [
         {
           "title": "GXO doubling down on robotics in 2027",
@@ -537,20 +537,20 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-11-28T13:00:32+00:00",
+    "updatedAt": "2026-11-28T14:00:30+00:00",
     "stories": [
       {
-        "title": "OpenAI’s GPT-6 Astra helps tackle quantum gravity",
-        "url": "https://arxiv.org/abs/2611.34924",
-        "publishedAt": "2026-11-27T11:00:00+00:00",
-        "source": "The Rundown AI",
+        "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+        "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security",
+        "publishedAt": "2026-11-28T14:00:00+00:00",
+        "source": "TechCrunch AI",
         "topicId": "artificial-intelligence",
         "topicName": "Artificial Intelligence",
         "bulletinRole": "lead"
       },
       {
-        "title": "The simplest tip to improve AI output",
-        "url": "https://www.youtube.com/watch?v=UwoflMkwL40&t=340s",
+        "title": "OpenAI’s GPT-6 Astra helps tackle quantum gravity",
+        "url": "https://arxiv.org/abs/2611.34924",
         "publishedAt": "2026-11-27T11:00:00+00:00",
         "source": "The Rundown AI",
         "topicId": "artificial-intelligence",
@@ -567,9 +567,9 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "Your last chance ever to buy one of the best DSLRs? The Nikon D850 is $600 off this Black Friday",
-        "url": "https://www.space.com/stargazing/skywatching-kit/your-last-chance-ever-to-buy-one-of-the-best-dslrs-the-nikon-d850-is-600-dollars-off-this-black-friday",
-        "publishedAt": "2026-11-28T12:29:07+00:00",
+        "title": "Space in Macy’s 100 Thanksgiving Day parades",
+        "url": "https://www.space.com/entertainment/100-macys-thanksgiving-day-parades-a-look-at-the-big-events-space-ties-from-the-giant-spaceman-to-astronaut-snoopy",
+        "publishedAt": "2026-11-28T13:00:00+00:00",
         "source": "Space.com",
         "topicId": "international-space",
         "topicName": "International Space",
@@ -603,6 +603,15 @@
         "bulletinRole": "lead"
       },
       {
+        "title": "Your last chance ever to buy one of the best DSLRs? The Nikon D850 is $600 off this Black Friday",
+        "url": "https://www.space.com/stargazing/skywatching-kit/your-last-chance-ever-to-buy-one-of-the-best-dslrs-the-nikon-d850-is-600-dollars-off-this-black-friday",
+        "publishedAt": "2026-11-28T12:29:07+00:00",
+        "source": "Space.com",
+        "topicId": "international-space",
+        "topicName": "International Space",
+        "bulletinRole": "noteworthy"
+      },
+      {
         "title": "Canadian Space Launch Act heads to committee with a list of fixes",
         "url": "https://spaceq.ca/canadian-space-launch-act-committee-witnesses",
         "publishedAt": "2026-11-27T23:44:16+00:00",
@@ -618,15 +627,6 @@
         "source": "Space.com",
         "topicId": "international-space",
         "topicName": "International Space",
-        "bulletinRole": "noteworthy"
-      },
-      {
-        "title": "MDA Space closes Blue Canyon Technologies acquisition, creating MDA Space USA",
-        "url": "https://spaceq.ca/mda-space-closes-blue-canyon-technologies-acquisition",
-        "publishedAt": "2026-11-27T20:58:03+00:00",
-        "source": "SpaceQ",
-        "topicId": "canadian-space",
-        "topicName": "Canadian Space",
         "bulletinRole": "noteworthy"
       }
     ]
@@ -743,7 +743,6 @@
   ],
   "warnings": [
     "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
-    "Vanguard: <unknown>:662:33: not well-formed (invalid token)",
-    "TLDR AI: 404 Client Error: Not Found for url: https://tldr.tech/ai/2026-11-09"
+    "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
   ]
 }
