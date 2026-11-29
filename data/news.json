@@ -1,11 +1,17 @@
 {
-  "generatedAt": "2026-11-29T22:00:29+00:00",
+  "generatedAt": "2026-11-29T23:00:32+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-11-29T22:00:29+00:00",
+      "updatedAt": "2026-11-29T23:00:32+00:00",
       "stories": [
+        {
+          "title": "Pakistani astronaut returns to Earth after historic stay aboard China's Tiangong space station (video)",
+          "url": "https://www.space.com/space-exploration/human-spaceflight/pakistan-astronaut-returns-earth-from-tiangong-space-station-china-shenzhou-23-mission",
+          "publishedAt": "2026-11-29T22:40:57+00:00",
+          "source": "Space.com"
+        },
         {
           "title": "Looking to explore our solar system for less? Save $39 on our best budget telescope for planet-spotting",
           "url": "https://www.space.com/stargazing/skywatching-kit/looking-to-explore-our-solar-system-for-less-save-39-dollars-on-our-best-budget-telescope-for-planet-spotting",
@@ -40,12 +46,6 @@
           "title": "On this day in space! Nov. 29, 1969: Australia launches its 1st spacecraft, the Weapons Research Establishment Satellite, on a Redstone rocket",
           "url": "https://www.space.com/space-exploration/on-this-day-in-space-november-29-2026",
           "publishedAt": "2026-11-29T14:35:32+00:00",
-          "source": "Space.com"
-        },
-        {
-          "title": "Stuck for a present for a space fan? This novelty Astronaut Galaxy Star Projector is the answer to your problems",
-          "url": "https://www.space.com/entertainment/space-toys-lego/stuck-for-a-present-for-a-space-fan-this-novelty-astronaut-galaxy-star-projector-is-the-answer-to-your-problems",
-          "publishedAt": "2026-11-29T14:00:00+00:00",
           "source": "Space.com"
         },
         {
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-11-29T22:00:29+00:00",
+      "updatedAt": "2026-11-29T23:00:32+00:00",
       "stories": [
         {
           "title": "Weekly ISS update: Kutryk welcomes third child from orbit",
@@ -174,7 +174,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-11-29T22:00:29+00:00",
+      "updatedAt": "2026-11-29T23:00:32+00:00",
       "stories": [
         {
           "title": "Department of National Defence marks start of construction on new ammunition manufacturing facility in St. Thomas",
@@ -229,7 +229,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-11-29T22:00:29+00:00",
+      "updatedAt": "2026-11-29T23:00:32+00:00",
       "stories": [
         {
           "title": "BAE Hägglunds lands record $6B deal for 400+ CV90s from five NATO nations",
@@ -326,7 +326,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-11-29T22:00:29+00:00",
+      "updatedAt": "2026-11-29T23:00:32+00:00",
       "stories": [
         {
           "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
@@ -423,7 +423,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-11-29T22:00:29+00:00",
+      "updatedAt": "2026-11-29T23:00:32+00:00",
       "stories": [
         {
           "title": "GXO doubling down on robotics in 2027",
@@ -513,7 +513,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-11-29T22:00:29+00:00",
+    "updatedAt": "2026-11-29T23:00:32+00:00",
     "stories": [
       {
         "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
@@ -543,9 +543,9 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "Looking to explore our solar system for less? Save $39 on our best budget telescope for planet-spotting",
-        "url": "https://www.space.com/stargazing/skywatching-kit/looking-to-explore-our-solar-system-for-less-save-39-dollars-on-our-best-budget-telescope-for-planet-spotting",
-        "publishedAt": "2026-11-29T20:00:00+00:00",
+        "title": "Pakistani astronaut returns to Earth after historic stay aboard China's Tiangong space station (video)",
+        "url": "https://www.space.com/space-exploration/human-spaceflight/pakistan-astronaut-returns-earth-from-tiangong-space-station-china-shenzhou-23-mission",
+        "publishedAt": "2026-11-29T22:40:57+00:00",
         "source": "Space.com",
         "topicId": "international-space",
         "topicName": "International Space",
@@ -579,6 +579,15 @@
         "bulletinRole": "lead"
       },
       {
+        "title": "Looking to explore our solar system for less? Save $39 on our best budget telescope for planet-spotting",
+        "url": "https://www.space.com/stargazing/skywatching-kit/looking-to-explore-our-solar-system-for-less-save-39-dollars-on-our-best-budget-telescope-for-planet-spotting",
+        "publishedAt": "2026-11-29T20:00:00+00:00",
+        "source": "Space.com",
+        "topicId": "international-space",
+        "topicName": "International Space",
+        "bulletinRole": "noteworthy"
+      },
+      {
         "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
         "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25",
         "publishedAt": "2026-11-29T20:17:39+00:00",
@@ -591,15 +600,6 @@
         "title": "The best telescopes we've ever tested on last-minute Cyber Monday deals",
         "url": "https://www.space.com/entertainment/space-movies-shows/the-best-telescopes-weve-ever-tested-on-last-minute-cyber-monday-deals",
         "publishedAt": "2026-11-29T18:30:00+00:00",
-        "source": "Space.com",
-        "topicId": "international-space",
-        "topicName": "International Space",
-        "bulletinRole": "noteworthy"
-      },
-      {
-        "title": "This Disney+ deal is your chance to catch up on the MCU's wildest movies and shows ahead of Avengers: Doomsday",
-        "url": "https://www.space.com/entertainment/space-movies-shows/this-disney-deal-is-your-chance-to-catch-up-on-the-mcus-wildest-movies-and-shows-ahead-of-avengers-doomsday",
-        "publishedAt": "2026-11-29T17:00:00+00:00",
         "source": "Space.com",
         "topicId": "international-space",
         "topicName": "International Space",
