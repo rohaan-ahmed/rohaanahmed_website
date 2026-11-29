@@ -1,11 +1,23 @@
 {
-  "generatedAt": "2026-11-29T11:00:32+00:00",
+  "generatedAt": "2026-11-29T12:00:31+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-11-29T11:00:32+00:00",
+      "updatedAt": "2026-11-29T12:00:31+00:00",
       "stories": [
+        {
+          "title": "SpaceX Falcon 9 rocket launching private Cygnus XL cargo craft to the ISS today: Watch it live",
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
+          "publishedAt": "2026-11-29T11:00:00+00:00",
+          "source": "Space.com"
+        },
+        {
+          "title": "Want to explore the cosmos from your backyard? Our best budget telescope is $75 off this Black Friday weekend",
+          "url": "https://www.space.com/stargazing/skywatching-kit/want-to-explore-the-cosmos-from-your-backyard-our-best-budget-telescope-is-usd75-off-this-black-friday-weekend",
+          "publishedAt": "2026-11-29T11:00:00+00:00",
+          "source": "Space.com"
+        },
         {
           "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
           "url": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud",
@@ -28,18 +40,6 @@
           "title": "A serious drone shortage is brewing. These are the six Black Friday drone deals you'll want to grab now",
           "url": "https://www.space.com/technology/drones/a-serious-drone-shortage-is-brewing-these-are-the-six-black-friday-drone-deals-youll-want-to-grab-now",
           "publishedAt": "2026-11-28T15:52:43+00:00",
-          "source": "Space.com"
-        },
-        {
-          "title": "How moon dust and recycled cardboard could help NASA build its lunar base",
-          "url": "https://www.space.com/astronomy/moon/how-moon-dust-and-recycled-cardboard-could-help-nasa-build-its-lunar-base",
-          "publishedAt": "2026-11-28T15:00:00+00:00",
-          "source": "Space.com"
-        },
-        {
-          "title": "Looking for your first drone? This DJI Mini 3 bundle has everything you need for $420 this Thanksgiving weekend",
-          "url": "https://www.space.com/stargazing/skywatching-kit/looking-for-your-first-drone-this-dji-mini-3-bundle-has-everything-you-need-for-420-dollars-this-black-friday-weekend",
-          "publishedAt": "2026-11-28T14:45:00+00:00",
           "source": "Space.com"
         },
         {
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-11-29T11:00:32+00:00",
+      "updatedAt": "2026-11-29T12:00:31+00:00",
       "stories": [
         {
           "title": "Weekly ISS update: Kutryk welcomes third child from orbit",
@@ -174,7 +174,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-11-29T11:00:32+00:00",
+      "updatedAt": "2026-11-29T12:00:31+00:00",
       "stories": [
         {
           "title": "Department of National Defence marks start of construction on new ammunition manufacturing facility in St. Thomas",
@@ -235,7 +235,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-11-29T11:00:32+00:00",
+      "updatedAt": "2026-11-29T12:00:31+00:00",
       "stories": [
         {
           "title": "BAE Hägglunds lands record $6B deal for 400+ CV90s from five NATO nations",
@@ -332,7 +332,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-11-29T11:00:32+00:00",
+      "updatedAt": "2026-11-29T12:00:31+00:00",
       "stories": [
         {
           "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
@@ -429,7 +429,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-11-29T11:00:32+00:00",
+      "updatedAt": "2026-11-29T12:00:31+00:00",
       "stories": [
         {
           "title": "GXO doubling down on robotics in 2027",
@@ -525,7 +525,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-11-29T11:00:32+00:00",
+    "updatedAt": "2026-11-29T12:00:31+00:00",
     "stories": [
       {
         "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
@@ -555,10 +555,10 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
-        "url": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud",
-        "publishedAt": "2026-11-29T05:05:00+00:00",
-        "source": "NASA",
+        "title": "SpaceX Falcon 9 rocket launching private Cygnus XL cargo craft to the ISS today: Watch it live",
+        "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
+        "publishedAt": "2026-11-29T11:00:00+00:00",
+        "source": "Space.com",
         "topicId": "international-space",
         "topicName": "International Space",
         "bulletinRole": "lead"
@@ -591,27 +591,27 @@
         "bulletinRole": "lead"
       },
       {
+        "title": "Want to explore the cosmos from your backyard? Our best budget telescope is $75 off this Black Friday weekend",
+        "url": "https://www.space.com/stargazing/skywatching-kit/want-to-explore-the-cosmos-from-your-backyard-our-best-budget-telescope-is-usd75-off-this-black-friday-weekend",
+        "publishedAt": "2026-11-29T11:00:00+00:00",
+        "source": "Space.com",
+        "topicId": "international-space",
+        "topicName": "International Space",
+        "bulletinRole": "noteworthy"
+      },
+      {
+        "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
+        "url": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud",
+        "publishedAt": "2026-11-29T05:05:00+00:00",
+        "source": "NASA",
+        "topicId": "international-space",
+        "topicName": "International Space",
+        "bulletinRole": "noteworthy"
+      },
+      {
         "title": "Every sci-fi Blu-ray Black Friday deal at Amazon that I want",
         "url": "https://www.space.com/entertainment/space-movies-shows/every-sci-fi-blu-ray-on-offer-at-amazon-for-black-friday",
         "publishedAt": "2026-11-28T20:00:00+00:00",
-        "source": "Space.com",
-        "topicId": "international-space",
-        "topicName": "International Space",
-        "bulletinRole": "noteworthy"
-      },
-      {
-        "title": "Tired of spending all your money on Black Friday deals? Our free giveaway gives you the chance to win a Dwarf Mini smart telescope",
-        "url": "https://www.space.com/stargazing/skywatching-kit/skip-black-friday-shopping-win-a-dwarf-mini-telescope",
-        "publishedAt": "2026-11-28T17:35:14+00:00",
-        "source": "Space.com",
-        "topicId": "international-space",
-        "topicName": "International Space",
-        "bulletinRole": "noteworthy"
-      },
-      {
-        "title": "A serious drone shortage is brewing. These are the six Black Friday drone deals you'll want to grab now",
-        "url": "https://www.space.com/technology/drones/a-serious-drone-shortage-is-brewing-these-are-the-six-black-friday-drone-deals-youll-want-to-grab-now",
-        "publishedAt": "2026-11-28T15:52:43+00:00",
         "source": "Space.com",
         "topicId": "international-space",
         "topicName": "International Space",
