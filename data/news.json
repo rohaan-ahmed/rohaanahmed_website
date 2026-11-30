@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-30T11:53:16+00:00",
+  "generatedAt": "2026-11-30T12:00:35+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-11-30T11:53:16+00:00",
+      "updatedAt": "2026-11-30T12:00:35+00:00",
       "stories": [
         {
           "title": "Astronomers uncover new evidence in the hunt for a missing planet beyond Neptune",
@@ -101,8 +101,14 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-11-30T11:53:16+00:00",
+      "updatedAt": "2026-11-30T12:00:35+00:00",
       "stories": [
+        {
+          "title": "Kepler Series D raises $615 million, may be Canada’s first space unicorn",
+          "url": "https://spaceq.ca/kepler-series-d-615-million",
+          "publishedAt": "2026-11-30T12:00:00+00:00",
+          "source": "SpaceQ"
+        },
         {
           "title": "Weekly ISS update: Kutryk welcomes third child from orbit",
           "url": "https://spaceq.ca/weekly-iss-update-kutryk-welcomes-third-child",
@@ -158,12 +164,6 @@
           "source": "SpaceQ"
         },
         {
-          "title": "India pitches space co-operation in Canada defence pact talks",
-          "url": "https://spaceq.ca/canada-india-defence-agreement-space",
-          "publishedAt": "2026-11-24T23:47:00+00:00",
-          "source": "SpaceQ"
-        },
-        {
           "title": "Statement from Canadian Space Agency astronaut Joshua Kutryk and his wife on the birth of their third child",
           "url": "https://www.canada.ca/en/space-agency/news/2026/11/statement-from-canadian-space-agency-astronaut-joshua-kutryk-and-his-wife-on-the-birth-of-their-third-child.html",
           "publishedAt": "2026-11-24T22:51:09+00:00",
@@ -174,7 +174,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-11-30T11:53:16+00:00",
+      "updatedAt": "2026-11-30T12:00:35+00:00",
       "stories": [
         {
           "title": "Department of National Defence marks start of construction on new ammunition manufacturing facility in St. Thomas",
@@ -229,8 +229,14 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-11-30T11:53:16+00:00",
+      "updatedAt": "2026-11-30T12:00:35+00:00",
       "stories": [
+        {
+          "title": "Army misused emergency contracts for billions in purchases, IG finds",
+          "url": "https://www.defensenews.com/news/pentagon-congress/2026/11/30/army-misused-emergency-contracts-for-billions-in-purchases-ig-finds",
+          "publishedAt": "2026-11-30T12:00:00+00:00",
+          "source": "Defense News"
+        },
         {
           "title": "New regional alliances are forming, and how the GCC can expand its local industry",
           "url": "https://breakingdefense.com/2026/11/new-regional-alliances-are-forming-and-how-the-gcc-can-expand-its-local-industry",
@@ -265,12 +271,6 @@
           "title": "France kicks off defense-industry pact to build up counter-drone efforts",
           "url": "https://www.defensenews.com/global/europe/2026/11/27/france-kicks-off-defense-industry-pact-to-build-up-counter-drone-efforts",
           "publishedAt": "2026-11-27T11:12:42+00:00",
-          "source": "Defense News"
-        },
-        {
-          "title": "Carla Babb Named Head of Content for Military Times and Defense News",
-          "url": "https://www.defensenews.com/news/2026/11/25/carla-babb-named-head-of-content-for-military-times-and-defense-news",
-          "publishedAt": "2026-11-25T21:51:50+00:00",
           "source": "Defense News"
         },
         {
@@ -326,7 +326,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-11-30T11:53:16+00:00",
+      "updatedAt": "2026-11-30T12:00:35+00:00",
       "stories": [
         {
           "title": "Encryption may be AI's next math target",
@@ -423,7 +423,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-11-30T11:53:16+00:00",
+      "updatedAt": "2026-11-30T12:00:35+00:00",
       "stories": [
         {
           "title": "GXO doubling down on robotics in 2027",
@@ -507,7 +507,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-11-30T11:53:16+00:00",
+    "updatedAt": "2026-11-30T12:00:35+00:00",
     "stories": [
       {
         "title": "Encryption may be AI's next math target",
@@ -528,9 +528,9 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "Weekly ISS update: Kutryk welcomes third child from orbit",
-        "url": "https://spaceq.ca/weekly-iss-update-kutryk-welcomes-third-child",
-        "publishedAt": "2026-11-28T17:39:50+00:00",
+        "title": "Kepler Series D raises $615 million, may be Canada’s first space unicorn",
+        "url": "https://spaceq.ca/kepler-series-d-615-million",
+        "publishedAt": "2026-11-30T12:00:00+00:00",
         "source": "SpaceQ",
         "topicId": "canadian-space",
         "topicName": "Canadian Space",
@@ -555,10 +555,10 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "New regional alliances are forming, and how the GCC can expand its local industry",
-        "url": "https://breakingdefense.com/2026/11/new-regional-alliances-are-forming-and-how-the-gcc-can-expand-its-local-industry",
-        "publishedAt": "2026-11-30T01:00:00+00:00",
-        "source": "Breaking Defense",
+        "title": "Army misused emergency contracts for billions in purchases, IG finds",
+        "url": "https://www.defensenews.com/news/pentagon-congress/2026/11/30/army-misused-emergency-contracts-for-billions-in-purchases-ig-finds",
+        "publishedAt": "2026-11-30T12:00:00+00:00",
+        "source": "Defense News",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
         "bulletinRole": "lead"
@@ -591,12 +591,12 @@
         "bulletinRole": "noteworthy"
       },
       {
-        "title": "Pakistani astronaut returns to Earth after historic stay aboard China's Tiangong space station (video)",
-        "url": "https://www.space.com/space-exploration/human-spaceflight/pakistan-astronaut-returns-earth-from-tiangong-space-station-china-shenzhou-23-mission",
-        "publishedAt": "2026-11-29T22:40:57+00:00",
-        "source": "Space.com",
-        "topicId": "international-space",
-        "topicName": "International Space",
+        "title": "New regional alliances are forming, and how the GCC can expand its local industry",
+        "url": "https://breakingdefense.com/2026/11/new-regional-alliances-are-forming-and-how-the-gcc-can-expand-its-local-industry",
+        "publishedAt": "2026-11-30T01:00:00+00:00",
+        "source": "Breaking Defense",
+        "topicId": "international-defence-technology",
+        "topicName": "International Defence Technology",
         "bulletinRole": "noteworthy"
       }
     ]
