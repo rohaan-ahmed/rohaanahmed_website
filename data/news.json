@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-01T16:19:35+00:00",
+  "generatedAt": "2026-12-01T17:00:33+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-01T16:19:35+00:00",
+      "updatedAt": "2026-12-01T17:00:33+00:00",
       "stories": [
         {
           "title": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists",
@@ -17,6 +17,12 @@
           "url": "https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering",
           "publishedAt": "2026-12-01T11:00:00+00:00",
           "source": "SpaceNews"
+        },
+        {
+          "title": "Does dark matter leave 'fingerprints' that could reveal the universe's hidden physics?",
+          "url": "https://www.space.com/astronomy/dark-universe/does-dark-matter-leave-fingerprints-that-could-reveal-the-universes-hidden-physics",
+          "publishedAt": "2026-12-01T17:00:00+00:00",
+          "source": "Space.com"
         },
         {
           "title": "Hubble Spots Sea of Stars",
@@ -67,12 +73,6 @@
           "source": "Space.com"
         },
         {
-          "title": "These Celestron binoculars are great for hands-on stargazing — late Cyber Monday discounts are keeping prices low",
-          "url": "https://www.space.com/stargazing/skywatching-kit/beginner-binoculars-are-great-for-exploring-the-night-sky-for-less-only-hours-left-on-these-cyber-monday-deals",
-          "publishedAt": "2026-11-30T21:30:00+00:00",
-          "source": "Space.com"
-        },
-        {
           "title": "Hubble Studies Galaxy Similar to Milky Way",
           "url": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way",
           "publishedAt": "2026-11-30T16:16:57+00:00",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-01T16:19:35+00:00",
+      "updatedAt": "2026-12-01T17:00:33+00:00",
       "stories": [
         {
           "title": "Telesat, Bundeswehr near interim Lightspeed deal, reports say",
@@ -180,7 +180,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-01T16:19:35+00:00",
+      "updatedAt": "2026-12-01T17:00:33+00:00",
       "stories": [
         {
           "title": "Minister McGuinty to give opening remarks at INCYBER Forum 2026 in Ottawa",
@@ -235,8 +235,14 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-01T16:19:35+00:00",
+      "updatedAt": "2026-12-01T17:00:33+00:00",
       "stories": [
+        {
+          "title": "The Navy’s shipbuilding plan may cost a lot more. Can Congress deliver?",
+          "url": "https://breakingdefense.com/2026/12/the-navys-shipbuilding-plan-may-cost-a-lot-more-can-congress-deliver",
+          "publishedAt": "2026-12-01T16:55:00+00:00",
+          "source": "Breaking Defense"
+        },
         {
           "title": "Previewing Reagan and other conferences, plus the future of missile defense",
           "url": "https://breakingdefense.com/2026/12/previewing-reagan-and-other-conferences-plus-the-future-of-missile-defense",
@@ -248,6 +254,12 @@
           "url": "https://breakingdefense.com/2026/12/general-atomics-drone-wingman-marks-first-live-shot",
           "publishedAt": "2026-12-01T15:55:52+00:00",
           "source": "Breaking Defense"
+        },
+        {
+          "title": "NATO’s new Arctic force drills with Finnish troops for first time",
+          "url": "https://www.defensenews.com/global/europe/2026/12/01/natos-new-arctic-force-drills-with-finnish-troops-for-first-time",
+          "publishedAt": "2026-12-01T16:20:48+00:00",
+          "source": "Defense News"
         },
         {
           "title": "Military neutral Switzerland loosens arms-export regime",
@@ -274,27 +286,21 @@
           "source": "Breaking Defense"
         },
         {
-          "title": "Leonardo DRS-Raft merger targets growing demand for integrated military systems",
-          "url": "https://breakingdefense.com/2026/12/leonardo-drs-raft-merger-targets-growing-demand-for-integrated-military-systems",
-          "publishedAt": "2026-12-01T13:30:00+00:00",
-          "source": "Breaking Defense"
-        },
-        {
           "title": "‘Blue Homeland’ stakes a broader vision for Turkey’s surrounding waters",
           "url": "https://www.defensenews.com/opinion/2026/12/01/blue-homeland-stakes-a-broader-vision-for-turkeys-surrounding-waters",
           "publishedAt": "2026-12-01T13:56:02+00:00",
           "source": "Defense News"
         },
         {
+          "title": "Air Force touts successful CCA live-fire test with General Atomics",
+          "url": "https://defensescoop.com/2026/12/01/air-force-cca-live-fire-test-general-atomics",
+          "publishedAt": "2026-12-01T16:22:53+00:00",
+          "source": "DefenseScoop"
+        },
+        {
           "title": "Estonia fully shuts border with Russia after months of increased hostility",
           "url": "https://www.defensenews.com/global/europe/2026/12/01/estonia-fully-shuts-border-with-russia-after-months-of-increased-hostility",
           "publishedAt": "2026-12-01T13:30:00+00:00",
-          "source": "Defense News"
-        },
-        {
-          "title": "Delivery of Patriot missiles to Ukraine ‘depends solely’ on Hegseth, Zelenskyy says",
-          "url": "https://www.defensenews.com/pentagon/2026/12/01/delivery-of-patriot-missiles-to-ukraine-depends-solely-on-hegseth-zelenskyy-says",
-          "publishedAt": "2026-12-01T12:00:00+00:00",
           "source": "Defense News"
         },
         {
@@ -320,19 +326,13 @@
           "url": "https://defensescoop.com/2026/11/24/trump-ai-rebrand-pentagon-super-intelligence-office-sio",
           "publishedAt": "2026-11-24T22:31:15+00:00",
           "source": "DefenseScoop"
-        },
-        {
-          "title": "Space Systems Command eyes mid-2028 for GPS sustainment upgrade contract",
-          "url": "https://defensescoop.com/2026/11/24/space-systems-command-gps-sustainment-upgrade-contract",
-          "publishedAt": "2026-11-24T20:45:06+00:00",
-          "source": "DefenseScoop"
         }
       ]
     },
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-01T16:19:35+00:00",
+      "updatedAt": "2026-12-01T17:00:33+00:00",
       "stories": [
         {
           "title": "Altman and Brockman propose capping AI’s IQ",
@@ -429,7 +429,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-01T16:19:35+00:00",
+      "updatedAt": "2026-12-01T17:00:33+00:00",
       "stories": [
         {
           "title": "How Generative Bionics built a humanoid robot in six months",
@@ -525,7 +525,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-01T16:19:35+00:00",
+    "updatedAt": "2026-12-01T17:00:33+00:00",
     "stories": [
       {
         "title": "Altman and Brockman propose capping AI’s IQ",
@@ -573,9 +573,9 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "Previewing Reagan and other conferences, plus the future of missile defense",
-        "url": "https://breakingdefense.com/2026/12/previewing-reagan-and-other-conferences-plus-the-future-of-missile-defense",
-        "publishedAt": "2026-12-01T16:15:00+00:00",
+        "title": "The Navy’s shipbuilding plan may cost a lot more. Can Congress deliver?",
+        "url": "https://breakingdefense.com/2026/12/the-navys-shipbuilding-plan-may-cost-a-lot-more-can-congress-deliver",
+        "publishedAt": "2026-12-01T16:55:00+00:00",
         "source": "Breaking Defense",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
@@ -600,18 +600,18 @@
         "bulletinRole": "noteworthy"
       },
       {
-        "title": "General Atomics drone wingman conducts first live shot",
-        "url": "https://breakingdefense.com/2026/12/general-atomics-drone-wingman-marks-first-live-shot",
-        "publishedAt": "2026-12-01T15:55:52+00:00",
+        "title": "Previewing Reagan and other conferences, plus the future of missile defense",
+        "url": "https://breakingdefense.com/2026/12/previewing-reagan-and-other-conferences-plus-the-future-of-missile-defense",
+        "publishedAt": "2026-12-01T16:15:00+00:00",
         "source": "Breaking Defense",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
         "bulletinRole": "noteworthy"
       },
       {
-        "title": "Military neutral Switzerland loosens arms-export regime",
-        "url": "https://breakingdefense.com/2026/12/military-neutral-switzerland-loosens-arms-export-regime",
-        "publishedAt": "2026-12-01T15:17:06+00:00",
+        "title": "General Atomics drone wingman conducts first live shot",
+        "url": "https://breakingdefense.com/2026/12/general-atomics-drone-wingman-marks-first-live-shot",
+        "publishedAt": "2026-12-01T15:55:52+00:00",
         "source": "Breaking Defense",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
@@ -730,7 +730,7 @@
     }
   ],
   "warnings": [
-    "Vanguard: <unknown>:662:33: not well-formed (invalid token)",
-    "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News"
+    "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
+    "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
   ]
 }
