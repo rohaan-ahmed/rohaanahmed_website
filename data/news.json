@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-02T14:00:37+00:00",
+  "generatedAt": "2026-12-02T15:00:38+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-02T14:00:37+00:00",
+      "updatedAt": "2026-12-02T15:00:38+00:00",
       "stories": [
         {
           "title": "Basalt Space: Why we’re here.",
@@ -101,8 +101,14 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-02T14:00:37+00:00",
+      "updatedAt": "2026-12-02T15:00:38+00:00",
       "stories": [
+        {
+          "title": "SFL Missions passes 100 satellites with three October launches",
+          "url": "https://spaceq.ca/sfl-missions-100-satellites",
+          "publishedAt": "2026-12-02T14:32:00+00:00",
+          "source": "SpaceQ"
+        },
         {
           "title": "Nvidia unveils Kyber Galaxy rack for SpaceX orbital data centres",
           "url": "https://spaceq.ca/nvidia-spacex-kyber-galaxy-orbital-data-centres",
@@ -164,12 +170,6 @@
           "source": "SpaceQ"
         },
         {
-          "title": "Canadensys RAPTOR vehicle wins first U.S. Army order",
-          "url": "https://spaceq.ca/canadensys-raptor-us-army-order",
-          "publishedAt": "2026-11-26T17:50:35+00:00",
-          "source": "SpaceQ"
-        },
-        {
           "title": "Statement from Canadian Space Agency astronaut Joshua Kutryk and his wife on the birth of their third child",
           "url": "https://www.canada.ca/en/space-agency/news/2026/11/statement-from-canadian-space-agency-astronaut-joshua-kutryk-and-his-wife-on-the-birth-of-their-third-child.html",
           "publishedAt": "2026-11-24T22:51:09+00:00",
@@ -180,7 +180,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-02T14:00:37+00:00",
+      "updatedAt": "2026-12-02T15:00:38+00:00",
       "stories": [
         {
           "title": "Minister McGuinty to give opening remarks at INCYBER Forum 2026 in Ottawa",
@@ -235,8 +235,14 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-02T14:00:37+00:00",
+      "updatedAt": "2026-12-02T15:00:38+00:00",
       "stories": [
+        {
+          "title": "Turkey’s Aselsan, Chilean shipbuilder unveil the first jointly developed unmanned surface vessel",
+          "url": "https://breakingdefense.com/2026/12/turkeys-aselsan-chilean-shipbuilder-unveil-the-first-jointly-developed-unmanned-surface-vessel",
+          "publishedAt": "2026-12-02T14:06:31+00:00",
+          "source": "Breaking Defense"
+        },
         {
           "title": "How drones and hypersonic missiles are shaping naval radar design",
           "url": "https://www.defensenews.com/global/europe/2026/12/02/how-drones-and-hypersonic-missiles-are-shaping-naval-radar-design",
@@ -271,12 +277,6 @@
           "title": "Sikorsky nabs $1.8 billion contract for new Coast Guard MH-60R helicopters",
           "url": "https://breakingdefense.com/2026/12/sikorsky-nabs-1-8-billion-contract-for-new-coast-guard-mh-60r-helicopters",
           "publishedAt": "2026-12-01T20:06:27+00:00",
-          "source": "Breaking Defense"
-        },
-        {
-          "title": "Keeping satellites in the fight: Why on-orbit servicing matters for national security",
-          "url": "https://breakingdefense.com/2026/12/keeping-satellites-in-the-fight-why-on-orbit-servicing-matters-for-national-security",
-          "publishedAt": "2026-12-01T19:26:00+00:00",
           "source": "Breaking Defense"
         },
         {
@@ -332,7 +332,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-02T14:00:37+00:00",
+      "updatedAt": "2026-12-02T15:00:38+00:00",
       "stories": [
         {
           "title": "Amazon goes open-weight with fast, cheap Ergo",
@@ -353,21 +353,57 @@
           "source": "The Rundown AI"
         },
         {
+          "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+          "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus",
+          "publishedAt": "2026-12-02T14:35:00+00:00",
+          "source": "TechCrunch AI"
+        },
+        {
+          "title": "AWS is making Anthropic Claude available on-premises for the first time",
+          "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time",
+          "publishedAt": "2026-12-02T14:00:00+00:00",
+          "source": "TechCrunch AI"
+        },
+        {
+          "title": "NVIDIA Nemotron 4 (9 minute read)",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+          "publishedAt": "2026-12-02T00:00:00+00:00",
+          "source": "TLDR AI"
+        },
+        {
+          "title": "The State of Post-Training Systems (22 minute read)",
+          "url": "https://georgianailab.substack.com/p/the-state-of-post-training-systems",
+          "publishedAt": "2026-12-02T00:00:00+00:00",
+          "source": "TLDR AI"
+        },
+        {
+          "title": "Research note: Takeaways from practicing incident investigation (38 minute read)",
+          "url": "https://metr.org/notes/2026-12-01-takeaways-from-practicing-incident-investigation",
+          "publishedAt": "2026-12-02T00:00:00+00:00",
+          "source": "TLDR AI"
+        },
+        {
+          "title": "Epochal Nearly Doubles Qwen's Forecasting Skill With Historical Web Data (5 minute read)",
+          "url": "https://epochal.com/blog/training-a-forecasting-agent-with-the-time-portal",
+          "publishedAt": "2026-12-02T00:00:00+00:00",
+          "source": "TLDR AI"
+        },
+        {
+          "title": "Swap AI tips with thousands of builders (TLDR Community)",
+          "url": "https://tldr.tech/community/intro",
+          "publishedAt": "2026-12-02T00:00:00+00:00",
+          "source": "TLDR AI"
+        },
+        {
+          "title": "Unlimited SVG Works (GitHub Repo)",
+          "url": "https://github.com/baidu/Unlimited-SVG",
+          "publishedAt": "2026-12-02T00:00:00+00:00",
+          "source": "TLDR AI"
+        },
+        {
           "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
           "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture",
           "publishedAt": "2026-12-02T13:01:50+00:00",
-          "source": "TechCrunch AI"
-        },
-        {
-          "title": "Motional goes driverless in Las Vegas",
-          "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas",
-          "publishedAt": "2026-12-02T13:00:00+00:00",
-          "source": "TechCrunch AI"
-        },
-        {
-          "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
-          "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents",
-          "publishedAt": "2026-12-02T13:00:00+00:00",
           "source": "TechCrunch AI"
         },
         {
@@ -383,42 +419,6 @@
           "source": "The Rundown AI"
         },
         {
-          "title": "Yesterday, OpenRouter users spent more on models from Google than from Anthropic for the first time in 2026 (1 minute read)",
-          "url": "https://x.com/OpenRouter/status/2127441848339988867",
-          "publishedAt": "2026-12-01T00:00:00+00:00",
-          "source": "TLDR AI"
-        },
-        {
-          "title": "Inside GitHub Copilot Code Review (14 minute read)",
-          "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
-          "publishedAt": "2026-12-01T00:00:00+00:00",
-          "source": "TLDR AI"
-        },
-        {
-          "title": "Initial Weights an LLM Can Write as Code (3 minute read)",
-          "url": "https://weights-as-code.pages.dev/",
-          "publishedAt": "2026-12-01T00:00:00+00:00",
-          "source": "TLDR AI"
-        },
-        {
-          "title": "Safety-case-based pacing is the wrong way to slow frontier AI right now (9 minute read)",
-          "url": "https://blog.aifutures.org/p/safety-case-based-pacing-is-not-the",
-          "publishedAt": "2026-12-01T00:00:00+00:00",
-          "source": "TLDR AI"
-        },
-        {
-          "title": "Belfort's Bel-0 Never Sees the Prompt (3 minute read)",
-          "url": "https://belfortlabs.com/blog/bel-0",
-          "publishedAt": "2026-12-01T00:00:00+00:00",
-          "source": "TLDR AI"
-        },
-        {
-          "title": "Project C2: new AWS technique spots the rare bugs the most advanced models miss (6 minute read)",
-          "url": "https://www.aboutamazon.com/news/aws/aws-project-c2-finds-bugs-ai-models-miss",
-          "publishedAt": "2026-12-01T00:00:00+00:00",
-          "source": "TLDR AI"
-        },
-        {
           "title": "Encryption may be AI's next math target",
           "url": "https://cirg.org/",
           "publishedAt": "2026-11-30T11:00:00+00:00",
@@ -429,7 +429,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-02T14:00:37+00:00",
+      "updatedAt": "2026-12-02T15:00:38+00:00",
       "stories": [
         {
           "title": "RealSense left one big company. Why is it joining another?",
@@ -525,7 +525,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-02T14:00:37+00:00",
+    "updatedAt": "2026-12-02T15:00:38+00:00",
     "stories": [
       {
         "title": "Amazon goes open-weight with fast, cheap Ergo",
@@ -546,9 +546,9 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "Nvidia unveils Kyber Galaxy rack for SpaceX orbital data centres",
-        "url": "https://spaceq.ca/nvidia-spacex-kyber-galaxy-orbital-data-centres",
-        "publishedAt": "2026-12-02T12:04:00+00:00",
+        "title": "SFL Missions passes 100 satellites with three October launches",
+        "url": "https://spaceq.ca/sfl-missions-100-satellites",
+        "publishedAt": "2026-12-02T14:32:00+00:00",
         "source": "SpaceQ",
         "topicId": "canadian-space",
         "topicName": "Canadian Space",
@@ -573,10 +573,10 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "How drones and hypersonic missiles are shaping naval radar design",
-        "url": "https://www.defensenews.com/global/europe/2026/12/02/how-drones-and-hypersonic-missiles-are-shaping-naval-radar-design",
-        "publishedAt": "2026-12-02T11:10:14+00:00",
-        "source": "Defense News",
+        "title": "Turkey’s Aselsan, Chilean shipbuilder unveil the first jointly developed unmanned surface vessel",
+        "url": "https://breakingdefense.com/2026/12/turkeys-aselsan-chilean-shipbuilder-unveil-the-first-jointly-developed-unmanned-surface-vessel",
+        "publishedAt": "2026-12-02T14:06:31+00:00",
+        "source": "Breaking Defense",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
         "bulletinRole": "lead"
@@ -589,6 +589,15 @@
         "topicId": "robotics",
         "topicName": "Robotics",
         "bulletinRole": "lead"
+      },
+      {
+        "title": "Nvidia unveils Kyber Galaxy rack for SpaceX orbital data centres",
+        "url": "https://spaceq.ca/nvidia-spacex-kyber-galaxy-orbital-data-centres",
+        "publishedAt": "2026-12-02T12:04:00+00:00",
+        "source": "SpaceQ",
+        "topicId": "canadian-space",
+        "topicName": "Canadian Space",
+        "bulletinRole": "noteworthy"
       },
       {
         "title": "Google’s CellGemma lands a cancer lead in the lab",
@@ -604,15 +613,6 @@
         "url": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit",
         "publishedAt": "2026-12-02T04:08:48+00:00",
         "source": "SpaceNews",
-        "topicId": "international-space",
-        "topicName": "International Space",
-        "bulletinRole": "noteworthy"
-      },
-      {
-        "title": "Can Russia make a lunar comeback in 2028? What to know about the Luna-26 moon mission",
-        "url": "https://www.space.com/astronomy/moon/can-russia-make-a-lunar-comeback-in-2028-what-to-know-about-the-luna-26-moon-mission",
-        "publishedAt": "2026-12-02T13:00:00+00:00",
-        "source": "Space.com",
         "topicId": "international-space",
         "topicName": "International Space",
         "bulletinRole": "noteworthy"
