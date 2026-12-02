@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-02T00:00:33+00:00",
+  "generatedAt": "2026-12-02T01:00:33+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-02T00:00:33+00:00",
+      "updatedAt": "2026-12-02T01:00:33+00:00",
       "stories": [
         {
           "title": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-02T00:00:33+00:00",
+      "updatedAt": "2026-12-02T01:00:33+00:00",
       "stories": [
         {
           "title": "Isar plans Spectrum Super Heavy, a 50-tonne reusable rocket",
@@ -180,7 +180,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-02T00:00:33+00:00",
+      "updatedAt": "2026-12-02T01:00:33+00:00",
       "stories": [
         {
           "title": "Minister McGuinty to give opening remarks at INCYBER Forum 2026 in Ottawa",
@@ -235,8 +235,14 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-02T00:00:33+00:00",
+      "updatedAt": "2026-12-02T01:00:33+00:00",
       "stories": [
+        {
+          "title": "Senate Democrats propose adding Iran War funding restrictions to CR",
+          "url": "https://breakingdefense.com/2026/12/senate-democrats-propose-adding-iran-war-funding-restrictions-to-cr",
+          "publishedAt": "2026-12-02T00:03:48+00:00",
+          "source": "Breaking Defense"
+        },
         {
           "title": "Military training environments are ‘spotty at best,’ creating cognitive burden: Officials",
           "url": "https://breakingdefense.com/2026/12/military-training-environments-are-spotty-at-best-creating-cognitive-burden-officials",
@@ -286,12 +292,6 @@
           "source": "DefenseScoop"
         },
         {
-          "title": "British MoD hails planned $20B annual boom to defense industry from private investors",
-          "url": "https://breakingdefense.com/2026/12/british-mod-hails-planned-20b-annual-boom-to-defense-industry-from-private-investors",
-          "publishedAt": "2026-12-01T18:30:00+00:00",
-          "source": "Breaking Defense"
-        },
-        {
           "title": "Sikorsky scores $1.8B Navy contract for advanced MH-60 helicopters tailored for Coast Guard",
           "url": "https://defensescoop.com/2026/12/01/sikorsky-contract-advanced-mh-60-helicopters-coast-guard",
           "publishedAt": "2026-12-01T22:01:50+00:00",
@@ -332,7 +332,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-02T00:00:33+00:00",
+      "updatedAt": "2026-12-02T01:00:33+00:00",
       "stories": [
         {
           "title": "The unfolding Jensen Huang scandal: a timeline",
@@ -429,7 +429,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-02T00:00:33+00:00",
+      "updatedAt": "2026-12-02T01:00:33+00:00",
       "stories": [
         {
           "title": "Top 10 robotics stories of November 2026",
@@ -525,7 +525,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-02T00:00:33+00:00",
+    "updatedAt": "2026-12-02T01:00:33+00:00",
     "stories": [
       {
         "title": "The unfolding Jensen Huang scandal: a timeline",
@@ -573,9 +573,9 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "Military training environments are ‘spotty at best,’ creating cognitive burden: Officials",
-        "url": "https://breakingdefense.com/2026/12/military-training-environments-are-spotty-at-best-creating-cognitive-burden-officials",
-        "publishedAt": "2026-12-01T21:44:37+00:00",
+        "title": "Senate Democrats propose adding Iran War funding restrictions to CR",
+        "url": "https://breakingdefense.com/2026/12/senate-democrats-propose-adding-iran-war-funding-restrictions-to-cr",
+        "publishedAt": "2026-12-02T00:03:48+00:00",
         "source": "Breaking Defense",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
@@ -600,19 +600,19 @@
         "bulletinRole": "noteworthy"
       },
       {
-        "title": "New NATO Arctic force launches inaugural drills with Finnish troops",
-        "url": "https://www.defensenews.com/video/2026/12/01/new-nato-arctic-force-launches-inaugural-drills-with-finnish-troops",
-        "publishedAt": "2026-12-01T22:02:13+00:00",
-        "source": "Defense News",
+        "title": "Military training environments are ‘spotty at best,’ creating cognitive burden: Officials",
+        "url": "https://breakingdefense.com/2026/12/military-training-environments-are-spotty-at-best-creating-cognitive-burden-officials",
+        "publishedAt": "2026-12-01T21:44:37+00:00",
+        "source": "Breaking Defense",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
         "bulletinRole": "noteworthy"
       },
       {
-        "title": "Sikorsky nabs $1.8 billion contract for new Coast Guard MH-60R helicopters",
-        "url": "https://breakingdefense.com/2026/12/sikorsky-nabs-1-8-billion-contract-for-new-coast-guard-mh-60r-helicopters",
-        "publishedAt": "2026-12-01T20:06:27+00:00",
-        "source": "Breaking Defense",
+        "title": "New NATO Arctic force launches inaugural drills with Finnish troops",
+        "url": "https://www.defensenews.com/video/2026/12/01/new-nato-arctic-force-launches-inaugural-drills-with-finnish-troops",
+        "publishedAt": "2026-12-01T22:02:13+00:00",
+        "source": "Defense News",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
         "bulletinRole": "noteworthy"
@@ -730,7 +730,7 @@
     }
   ],
   "warnings": [
-    "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
-    "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
+    "Vanguard: <unknown>:662:33: not well-formed (invalid token)",
+    "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News"
   ]
 }
