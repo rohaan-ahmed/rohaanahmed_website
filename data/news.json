@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-02T09:00:34+00:00",
+  "generatedAt": "2026-12-02T10:00:33+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-02T09:00:34+00:00",
+      "updatedAt": "2026-12-02T10:00:33+00:00",
       "stories": [
         {
           "title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-02T09:00:34+00:00",
+      "updatedAt": "2026-12-02T10:00:33+00:00",
       "stories": [
         {
           "title": "Isar plans Spectrum Super Heavy, a 50-tonne reusable rocket",
@@ -180,7 +180,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-02T09:00:34+00:00",
+      "updatedAt": "2026-12-02T10:00:33+00:00",
       "stories": [
         {
           "title": "Minister McGuinty to give opening remarks at INCYBER Forum 2026 in Ottawa",
@@ -235,8 +235,14 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-02T09:00:34+00:00",
+      "updatedAt": "2026-12-02T10:00:33+00:00",
       "stories": [
+        {
+          "title": "What will missile defense look like in 2046?",
+          "url": "https://breakingdefense.com/2026/12/what-will-missile-defense-look-like-in-2046",
+          "publishedAt": "2026-12-02T09:18:00+00:00",
+          "source": "Breaking Defense"
+        },
         {
           "title": "Senate Democrats propose adding Iran War funding restrictions to CR",
           "url": "https://breakingdefense.com/2026/12/senate-democrats-propose-adding-iran-war-funding-restrictions-to-cr",
@@ -272,12 +278,6 @@
           "url": "https://www.defensenews.com/global/europe/2026/12/01/us-forces-respond-to-unauthorized-drone-activity-at-raf-lakenheath",
           "publishedAt": "2026-12-01T20:10:07+00:00",
           "source": "Defense News"
-        },
-        {
-          "title": "Army’s next-gen simulation and training environment set for full operation by July: Official",
-          "url": "https://breakingdefense.com/2026/12/armys-next-gen-simulation-and-training-environment-set-for-full-operation-by-july-official",
-          "publishedAt": "2026-12-01T19:05:00+00:00",
-          "source": "Breaking Defense"
         },
         {
           "title": "Turkey sells East Libya patrol vessels, raising ruler Haftar’s profile",
@@ -332,7 +332,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-02T09:00:34+00:00",
+      "updatedAt": "2026-12-02T10:00:33+00:00",
       "stories": [
         {
           "title": "The unfolding Jensen Huang scandal: a timeline",
@@ -365,40 +365,22 @@
           "source": "TechCrunch AI"
         },
         {
-          "title": "Yesterday, OpenRouter users spent more on models from Google than from Anthropic for the first time in 2026 (1 minute read)",
-          "url": "https://x.com/OpenRouter/status/2127441848339988867",
-          "publishedAt": "2026-12-01T00:00:00+00:00",
-          "source": "TLDR AI"
+          "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+          "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder",
+          "publishedAt": "2026-12-01T21:21:29+00:00",
+          "source": "TechCrunch AI"
         },
         {
-          "title": "Inside GitHub Copilot Code Review (14 minute read)",
-          "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
-          "publishedAt": "2026-12-01T00:00:00+00:00",
-          "source": "TLDR AI"
+          "title": "There’s a lot of open-source robotics data all of a sudden",
+          "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden",
+          "publishedAt": "2026-12-01T20:50:04+00:00",
+          "source": "TechCrunch AI"
         },
         {
-          "title": "Initial Weights an LLM Can Write as Code (3 minute read)",
-          "url": "https://weights-as-code.pages.dev/",
-          "publishedAt": "2026-12-01T00:00:00+00:00",
-          "source": "TLDR AI"
-        },
-        {
-          "title": "Safety-case-based pacing is the wrong way to slow frontier AI right now (9 minute read)",
-          "url": "https://blog.aifutures.org/p/safety-case-based-pacing-is-not-the",
-          "publishedAt": "2026-12-01T00:00:00+00:00",
-          "source": "TLDR AI"
-        },
-        {
-          "title": "Belfort's Bel-0 Never Sees the Prompt (3 minute read)",
-          "url": "https://belfortlabs.com/blog/bel-0",
-          "publishedAt": "2026-12-01T00:00:00+00:00",
-          "source": "TLDR AI"
-        },
-        {
-          "title": "Project C2: new AWS technique spots the rare bugs the most advanced models miss (6 minute read)",
-          "url": "https://www.aboutamazon.com/news/aws/aws-project-c2-finds-bugs-ai-models-miss",
-          "publishedAt": "2026-12-01T00:00:00+00:00",
-          "source": "TLDR AI"
+          "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+          "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations",
+          "publishedAt": "2026-12-01T20:16:23+00:00",
+          "source": "TechCrunch AI"
         },
         {
           "title": "Encryption may be AI's next math target",
@@ -423,13 +405,31 @@
           "url": "https://www.youtube.com/watch?v=UwoflMkwL40&t=340s",
           "publishedAt": "2026-11-27T11:00:00+00:00",
           "source": "The Rundown AI"
+        },
+        {
+          "title": "Report: U.S. crackdown slows China’s AI progress",
+          "url": "http://reuters.com/world/china/us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-2026-11-26",
+          "publishedAt": "2026-11-27T11:00:00+00:00",
+          "source": "The Rundown AI"
+        },
+        {
+          "title": "Your AI cheat sheet for Thanksgiving dinner",
+          "url": "https://therundownai.beehiiv.com/p/your-ai-cheat-sheet-for-thanksgiving-dinner",
+          "publishedAt": "2026-11-26T11:00:00+00:00",
+          "source": "The Rundown AI"
+        },
+        {
+          "title": "xAI founding trio creates a time machine for AI",
+          "url": "https://epochal.com/blog/introducing-epochal",
+          "publishedAt": "2026-11-25T11:00:00+00:00",
+          "source": "The Rundown AI"
         }
       ]
     },
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-02T09:00:34+00:00",
+      "updatedAt": "2026-12-02T10:00:33+00:00",
       "stories": [
         {
           "title": "Top 10 robotics stories of November 2026",
@@ -525,7 +525,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-02T09:00:34+00:00",
+    "updatedAt": "2026-12-02T10:00:33+00:00",
     "stories": [
       {
         "title": "The unfolding Jensen Huang scandal: a timeline",
@@ -573,9 +573,9 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "Senate Democrats propose adding Iran War funding restrictions to CR",
-        "url": "https://breakingdefense.com/2026/12/senate-democrats-propose-adding-iran-war-funding-restrictions-to-cr",
-        "publishedAt": "2026-12-02T00:03:48+00:00",
+        "title": "What will missile defense look like in 2046?",
+        "url": "https://breakingdefense.com/2026/12/what-will-missile-defense-look-like-in-2046",
+        "publishedAt": "2026-12-02T09:18:00+00:00",
         "source": "Breaking Defense",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
@@ -731,6 +731,7 @@
   ],
   "warnings": [
     "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
-    "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
+    "Vanguard: <unknown>:662:33: not well-formed (invalid token)",
+    "TLDR AI: 404 Client Error: Not Found for url: https://tldr.tech/ai/2026-11-06"
   ]
 }
