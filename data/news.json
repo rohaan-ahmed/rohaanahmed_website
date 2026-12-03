@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-03T02:00:38+00:00",
+  "generatedAt": "2026-12-03T03:00:35+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-03T02:00:38+00:00",
+      "updatedAt": "2026-12-03T03:00:35+00:00",
       "stories": [
         {
           "title": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-03T02:00:38+00:00",
+      "updatedAt": "2026-12-03T03:00:35+00:00",
       "stories": [
         {
           "title": "Calian Q4 2026 results: record year, but fourth-quarter profit falls",
@@ -186,7 +186,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-03T02:00:38+00:00",
+      "updatedAt": "2026-12-03T03:00:35+00:00",
       "stories": [
         {
           "title": "Minister McGuinty to announce investment in Canada’s naval mine countermeasures capability",
@@ -241,7 +241,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-03T02:00:38+00:00",
+      "updatedAt": "2026-12-03T03:00:35+00:00",
       "stories": [
         {
           "title": "US Army to test robots for hauling supplies in the Arctic",
@@ -338,8 +338,14 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-03T02:00:38+00:00",
+      "updatedAt": "2026-12-03T03:00:35+00:00",
       "stories": [
+        {
+          "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+          "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex",
+          "publishedAt": "2026-12-03T02:10:36+00:00",
+          "source": "TechCrunch AI"
+        },
         {
           "title": "Amazon goes open-weight with fast, cheap Ergo",
           "url": "https://www.aboutamazon.com/amazon-ergo",
@@ -368,12 +374,6 @@
           "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
           "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens",
           "publishedAt": "2026-12-02T19:29:16+00:00",
-          "source": "TechCrunch AI"
-        },
-        {
-          "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-          "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat",
-          "publishedAt": "2026-12-02T17:02:00+00:00",
           "source": "TechCrunch AI"
         },
         {
@@ -435,7 +435,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-03T02:00:38+00:00",
+      "updatedAt": "2026-12-03T03:00:35+00:00",
       "stories": [
         {
           "title": "SafeWorld collaborates with NVIDIA to further safety testing for robotics",
@@ -531,20 +531,20 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-03T02:00:38+00:00",
+    "updatedAt": "2026-12-03T03:00:35+00:00",
     "stories": [
       {
-        "title": "Amazon goes open-weight with fast, cheap Ergo",
-        "url": "https://www.aboutamazon.com/amazon-ergo",
-        "publishedAt": "2026-12-02T10:00:00+00:00",
-        "source": "The Rundown AI",
+        "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+        "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex",
+        "publishedAt": "2026-12-03T02:10:36+00:00",
+        "source": "TechCrunch AI",
         "topicId": "artificial-intelligence",
         "topicName": "Artificial Intelligence",
         "bulletinRole": "lead"
       },
       {
-        "title": "Meta’s Charm goes on sale through Muse",
-        "url": "https://www.meta.com/muse-charm?srsltid=AY6E9607BJE087RxzXSU3xDJ93Y2g8ga7RtrpzHgfzQ1QTFOdN9UNZz9",
+        "title": "Amazon goes open-weight with fast, cheap Ergo",
+        "url": "https://www.aboutamazon.com/amazon-ergo",
         "publishedAt": "2026-12-02T10:00:00+00:00",
         "source": "The Rundown AI",
         "topicId": "artificial-intelligence",
