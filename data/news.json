@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-03T19:00:36+00:00",
+  "generatedAt": "2026-12-03T20:00:35+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-03T19:00:36+00:00",
+      "updatedAt": "2026-12-03T20:00:35+00:00",
       "stories": [
         {
           "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
@@ -17,6 +17,18 @@
           "url": "https://spacenews.com/the-threats-to-space-and-the-space-industry-in-2027",
           "publishedAt": "2026-12-03T16:44:38+00:00",
           "source": "SpaceNews"
+        },
+        {
+          "title": "'Voltron' movie gets its 1st teaser trailer, packed with giant mechs, 80's nostalgia, and Henry Cavill (video)",
+          "url": "https://www.space.com/entertainment/space-movies-shows/voltron-movie-gets-its-1st-teaser-trailer-packed-with-giant-mechs-80s-nostalgia-and-henry-cavill-video",
+          "publishedAt": "2026-12-03T19:00:00+00:00",
+          "source": "Space.com"
+        },
+        {
+          "title": "Pixels & Parcels – Managing New Mexico’s Water with Landsat",
+          "url": "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat",
+          "publishedAt": "2026-12-03T19:27:00+00:00",
+          "source": "NASA"
         },
         {
           "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
@@ -61,18 +73,6 @@
           "source": "NASA"
         },
         {
-          "title": "Russia tells the UN it will no longer report its military satellites, violating a 50-year agreement",
-          "url": "https://www.space.com/space-exploration/satellites/russia-stops-reporting-its-military-satellites-violating-a-50-year-international-agreement",
-          "publishedAt": "2026-12-03T13:00:00+00:00",
-          "source": "Space.com"
-        },
-        {
-          "title": "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science",
-          "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science",
-          "publishedAt": "2026-12-03T07:56:43+00:00",
-          "source": "NASA"
-        },
-        {
           "title": "Basalt Space: Why we’re here.",
           "url": "https://spacenews.com/basalt-space-why-were-here",
           "publishedAt": "2026-12-02T14:00:00+00:00",
@@ -101,8 +101,14 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-03T19:00:36+00:00",
+      "updatedAt": "2026-12-03T20:00:35+00:00",
       "stories": [
+        {
+          "title": "Telesat Government Solutions turns to retired Air Force generals for its board",
+          "url": "https://spaceq.ca/telesat-government-solutions-board-chair-hamel",
+          "publishedAt": "2026-12-03T19:13:46+00:00",
+          "source": "SpaceQ"
+        },
         {
           "title": "Kutryk tells Winnipeg students a Moon base will need to grow food",
           "url": "https://spaceq.ca/joshua-kutryk-iss-call-winnipeg-students",
@@ -170,12 +176,6 @@
           "source": "SpaceQ"
         },
         {
-          "title": "Canadian Space Launch Act heads to committee with a list of fixes",
-          "url": "https://spaceq.ca/canadian-space-launch-act-committee-witnesses",
-          "publishedAt": "2026-11-27T23:44:16+00:00",
-          "source": "SpaceQ"
-        },
-        {
           "title": "Statement from Canadian Space Agency astronaut Joshua Kutryk and his wife on the birth of their third child",
           "url": "https://www.canada.ca/en/space-agency/news/2026/11/statement-from-canadian-space-agency-astronaut-joshua-kutryk-and-his-wife-on-the-birth-of-their-third-child.html",
           "publishedAt": "2026-11-24T22:51:09+00:00",
@@ -186,7 +186,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-03T19:00:36+00:00",
+      "updatedAt": "2026-12-03T20:00:35+00:00",
       "stories": [
         {
           "title": "They called me a Russian spy",
@@ -235,8 +235,14 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-03T19:00:36+00:00",
+      "updatedAt": "2026-12-03T20:00:35+00:00",
       "stories": [
+        {
+          "title": "Army’s Permissive Test Range Initiative off to ‘terrific start’ as service evaluates demand for more ranges",
+          "url": "https://breakingdefense.com/2026/12/armys-permissive-test-range-initiative-off-to-terrific-start-as-service-evaluates-demand-for-more-ranges",
+          "publishedAt": "2026-12-03T19:21:43+00:00",
+          "source": "Breaking Defense"
+        },
         {
           "title": "Could Congress derail Trump’s plans for steam-powered catapults?",
           "url": "https://breakingdefense.com/2026/12/could-congress-derail-trumps-plans-for-steam-powered-catapults",
@@ -298,12 +304,6 @@
           "source": "Breaking Defense"
         },
         {
-          "title": "‘Dour’ US mood over military leadership and slight downtick in support for allies: Reagan poll",
-          "url": "https://breakingdefense.com/2026/12/dour-us-mood-over-military-leadership-and-slight-downtick-in-support-for-allies-reagan-poll",
-          "publishedAt": "2026-12-03T10:30:00+00:00",
-          "source": "Breaking Defense"
-        },
-        {
           "title": "Internal Pentagon memo sets near-term deadlines to firm up Autonomous Warfare Command",
           "url": "https://defensescoop.com/2026/12/02/pentagon-memo-autonomous-warfare-command-deadlines",
           "publishedAt": "2026-12-02T21:39:38+00:00",
@@ -332,7 +332,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-03T19:00:36+00:00",
+      "updatedAt": "2026-12-03T20:00:35+00:00",
       "stories": [
         {
           "title": "Google speeds up voice with Gemini 4 Live, Translate",
@@ -341,21 +341,21 @@
           "source": "The Rundown AI"
         },
         {
+          "title": "The most important indicator in AI hasn’t turned red yet",
+          "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet",
+          "publishedAt": "2026-12-03T19:59:55+00:00",
+          "source": "TechCrunch AI"
+        },
+        {
+          "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling",
+          "publishedAt": "2026-12-03T19:52:11+00:00",
+          "source": "TechCrunch AI"
+        },
+        {
           "title": "‘The board did not ask me to leave,’ Jensen Huang says",
           "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says",
           "publishedAt": "2026-12-03T17:36:34+00:00",
-          "source": "TechCrunch AI"
-        },
-        {
-          "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-          "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025",
-          "publishedAt": "2026-12-03T16:40:08+00:00",
-          "source": "TechCrunch AI"
-        },
-        {
-          "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-          "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup",
-          "publishedAt": "2026-12-03T16:27:49+00:00",
           "source": "TechCrunch AI"
         },
         {
@@ -429,7 +429,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-03T19:00:36+00:00",
+      "updatedAt": "2026-12-03T20:00:35+00:00",
       "stories": [
         {
           "title": "SafeWorld collaborates with NVIDIA to further safety testing for robotics",
@@ -525,7 +525,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-03T19:00:36+00:00",
+    "updatedAt": "2026-12-03T20:00:35+00:00",
     "stories": [
       {
         "title": "Google speeds up voice with Gemini 4 Live, Translate",
@@ -537,18 +537,18 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "‘The board did not ask me to leave,’ Jensen Huang says",
-        "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says",
-        "publishedAt": "2026-12-03T17:36:34+00:00",
+        "title": "The most important indicator in AI hasn’t turned red yet",
+        "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet",
+        "publishedAt": "2026-12-03T19:59:55+00:00",
         "source": "TechCrunch AI",
         "topicId": "artificial-intelligence",
         "topicName": "Artificial Intelligence",
         "bulletinRole": "lead"
       },
       {
-        "title": "Kutryk tells Winnipeg students a Moon base will need to grow food",
-        "url": "https://spaceq.ca/joshua-kutryk-iss-call-winnipeg-students",
-        "publishedAt": "2026-12-03T16:18:32+00:00",
+        "title": "Telesat Government Solutions turns to retired Air Force generals for its board",
+        "url": "https://spaceq.ca/telesat-government-solutions-board-chair-hamel",
+        "publishedAt": "2026-12-03T19:13:46+00:00",
         "source": "SpaceQ",
         "topicId": "canadian-space",
         "topicName": "Canadian Space",
@@ -573,9 +573,9 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "Could Congress derail Trump’s plans for steam-powered catapults?",
-        "url": "https://breakingdefense.com/2026/12/could-congress-derail-trumps-plans-for-steam-powered-catapults",
-        "publishedAt": "2026-12-03T17:55:39+00:00",
+        "title": "Army’s Permissive Test Range Initiative off to ‘terrific start’ as service evaluates demand for more ranges",
+        "url": "https://breakingdefense.com/2026/12/armys-permissive-test-range-initiative-off-to-terrific-start-as-service-evaluates-demand-for-more-ranges",
+        "publishedAt": "2026-12-03T19:21:43+00:00",
         "source": "Breaking Defense",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
@@ -600,19 +600,19 @@
         "bulletinRole": "noteworthy"
       },
       {
-        "title": "US Army must hone basics of maps, compasses amid tech frenzy, 2CR top says",
-        "url": "https://www.defensenews.com/land/2026/12/03/us-army-must-hone-basics-of-maps-compasses-amid-tech-frenzy-2cr-top-says",
-        "publishedAt": "2026-12-03T17:51:13+00:00",
-        "source": "Defense News",
-        "topicId": "international-defence-technology",
-        "topicName": "International Defence Technology",
+        "title": "Kutryk tells Winnipeg students a Moon base will need to grow food",
+        "url": "https://spaceq.ca/joshua-kutryk-iss-call-winnipeg-students",
+        "publishedAt": "2026-12-03T16:18:32+00:00",
+        "source": "SpaceQ",
+        "topicId": "canadian-space",
+        "topicName": "Canadian Space",
         "bulletinRole": "noteworthy"
       },
       {
-        "title": "Pentagon turns cybersecurity focus to weapons systems, operational technology",
-        "url": "https://www.defensenews.com/digital-show-dailies/landeuro/2026/12/03/pentagon-turns-cybersecurity-focus-to-weapons-systems-operational-technology",
-        "publishedAt": "2026-12-03T17:26:22+00:00",
-        "source": "Defense News",
+        "title": "Could Congress derail Trump’s plans for steam-powered catapults?",
+        "url": "https://breakingdefense.com/2026/12/could-congress-derail-trumps-plans-for-steam-powered-catapults",
+        "publishedAt": "2026-12-03T17:55:39+00:00",
+        "source": "Breaking Defense",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
         "bulletinRole": "noteworthy"
