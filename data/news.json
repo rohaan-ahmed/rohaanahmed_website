@@ -1,11 +1,17 @@
 {
-  "generatedAt": "2026-12-03T01:00:32+00:00",
+  "generatedAt": "2026-12-03T02:00:38+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-03T01:00:32+00:00",
+      "updatedAt": "2026-12-03T02:00:38+00:00",
       "stories": [
+        {
+          "title": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy",
+          "url": "https://spacenews.com/terran-orbital-expands-ground-network-with-new-s-and-x-band-antenna-in-italy",
+          "publishedAt": "2026-12-03T02:00:00+00:00",
+          "source": "SpaceNews"
+        },
         {
           "title": "Basalt Space: Why we’re here.",
           "url": "https://spacenews.com/basalt-space-why-were-here",
@@ -13,8 +19,8 @@
           "source": "SpaceNews"
         },
         {
-          "title": "Apple TV's 'Fraggle Rock: A Christmas Gift' has the Fraggles exploring NASA's Kennedy Space Center (video)",
-          "url": "https://www.space.com/entertainment/space-movies-shows/apple-tvs-fraggle-rock-a-christmas-gift-has-the-fraggles-exploring-nasas-kennedy-space-center-video",
+          "title": "Apple TV's 'Fraggle Rock: A Holiday Gift' has the Fraggles exploring NASA's Kennedy Space Center (video)",
+          "url": "https://www.space.com/entertainment/space-movies-shows/apple-tvs-fraggle-rock-a-holiday-gift-has-the-fraggles-exploring-nasas-kennedy-space-center-video",
           "publishedAt": "2026-12-02T21:00:00+00:00",
           "source": "Space.com"
         },
@@ -89,19 +95,13 @@
           "url": "https://spacenews.com/governments-invest-71-8b-in-space-defense-as-militarization-of-space-accelerates",
           "publishedAt": "2026-11-27T15:35:22+00:00",
           "source": "SpaceNews"
-        },
-        {
-          "title": "The ‘bare-knuckled’ future of life in space with Tim Marshall",
-          "url": "https://spacenews.com/the-bare-knuckled-future-of-life-in-space-with-tim-marshall",
-          "publishedAt": "2026-11-26T17:53:00+00:00",
-          "source": "SpaceNews"
         }
       ]
     },
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-03T01:00:32+00:00",
+      "updatedAt": "2026-12-03T02:00:38+00:00",
       "stories": [
         {
           "title": "Calian Q4 2026 results: record year, but fourth-quarter profit falls",
@@ -186,7 +186,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-03T01:00:32+00:00",
+      "updatedAt": "2026-12-03T02:00:38+00:00",
       "stories": [
         {
           "title": "Minister McGuinty to announce investment in Canada’s naval mine countermeasures capability",
@@ -241,7 +241,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-03T01:00:32+00:00",
+      "updatedAt": "2026-12-03T02:00:38+00:00",
       "stories": [
         {
           "title": "US Army to test robots for hauling supplies in the Arctic",
@@ -338,7 +338,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-03T01:00:32+00:00",
+      "updatedAt": "2026-12-03T02:00:38+00:00",
       "stories": [
         {
           "title": "Amazon goes open-weight with fast, cheap Ergo",
@@ -377,22 +377,40 @@
           "source": "TechCrunch AI"
         },
         {
-          "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-          "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes",
-          "publishedAt": "2026-12-02T16:55:23+00:00",
-          "source": "TechCrunch AI"
+          "title": "NVIDIA Nemotron 4 (9 minute read)",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+          "publishedAt": "2026-12-02T00:00:00+00:00",
+          "source": "TLDR AI"
         },
         {
-          "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-          "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content",
-          "publishedAt": "2026-12-02T16:00:00+00:00",
-          "source": "TechCrunch AI"
+          "title": "The State of Post-Training Systems (22 minute read)",
+          "url": "https://georgianailab.substack.com/p/the-state-of-post-training-systems",
+          "publishedAt": "2026-12-02T00:00:00+00:00",
+          "source": "TLDR AI"
         },
         {
-          "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-          "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus",
-          "publishedAt": "2026-12-02T14:35:00+00:00",
-          "source": "TechCrunch AI"
+          "title": "Research note: Takeaways from practicing incident investigation (38 minute read)",
+          "url": "https://metr.org/notes/2026-12-01-takeaways-from-practicing-incident-investigation",
+          "publishedAt": "2026-12-02T00:00:00+00:00",
+          "source": "TLDR AI"
+        },
+        {
+          "title": "Epochal Nearly Doubles Qwen's Forecasting Skill With Historical Web Data (5 minute read)",
+          "url": "https://epochal.com/blog/training-a-forecasting-agent-with-the-time-portal",
+          "publishedAt": "2026-12-02T00:00:00+00:00",
+          "source": "TLDR AI"
+        },
+        {
+          "title": "Swap AI tips with thousands of builders (TLDR Community)",
+          "url": "https://tldr.tech/community/intro",
+          "publishedAt": "2026-12-02T00:00:00+00:00",
+          "source": "TLDR AI"
+        },
+        {
+          "title": "Unlimited SVG Works (GitHub Repo)",
+          "url": "https://github.com/baidu/Unlimited-SVG",
+          "publishedAt": "2026-12-02T00:00:00+00:00",
+          "source": "TLDR AI"
         },
         {
           "title": "Altman and Brockman propose capping AI’s IQ",
@@ -411,31 +429,13 @@
           "url": "https://cirg.org/",
           "publishedAt": "2026-11-30T11:00:00+00:00",
           "source": "The Rundown AI"
-        },
-        {
-          "title": "Aschenbrenner stays all-in on AI despite losses",
-          "url": "https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797",
-          "publishedAt": "2026-11-30T11:00:00+00:00",
-          "source": "The Rundown AI"
-        },
-        {
-          "title": "OpenAI’s GPT-6 Astra helps tackle quantum gravity",
-          "url": "https://arxiv.org/abs/2611.34924",
-          "publishedAt": "2026-11-27T11:00:00+00:00",
-          "source": "The Rundown AI"
-        },
-        {
-          "title": "The simplest tip to improve AI output",
-          "url": "https://www.youtube.com/watch?v=UwoflMkwL40&t=340s",
-          "publishedAt": "2026-11-27T11:00:00+00:00",
-          "source": "The Rundown AI"
         }
       ]
     },
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-03T01:00:32+00:00",
+      "updatedAt": "2026-12-03T02:00:38+00:00",
       "stories": [
         {
           "title": "SafeWorld collaborates with NVIDIA to further safety testing for robotics",
@@ -531,7 +531,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-03T01:00:32+00:00",
+    "updatedAt": "2026-12-03T02:00:38+00:00",
     "stories": [
       {
         "title": "Amazon goes open-weight with fast, cheap Ergo",
@@ -561,9 +561,9 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "Basalt Space: Why we’re here.",
-        "url": "https://spacenews.com/basalt-space-why-were-here",
-        "publishedAt": "2026-12-02T14:00:00+00:00",
+        "title": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy",
+        "url": "https://spacenews.com/terran-orbital-expands-ground-network-with-new-s-and-x-band-antenna-in-italy",
+        "publishedAt": "2026-12-03T02:00:00+00:00",
         "source": "SpaceNews",
         "topicId": "international-space",
         "topicName": "International Space",
@@ -597,6 +597,15 @@
         "bulletinRole": "lead"
       },
       {
+        "title": "Basalt Space: Why we’re here.",
+        "url": "https://spacenews.com/basalt-space-why-were-here",
+        "publishedAt": "2026-12-02T14:00:00+00:00",
+        "source": "SpaceNews",
+        "topicId": "international-space",
+        "topicName": "International Space",
+        "bulletinRole": "noteworthy"
+      },
+      {
         "title": "SFL Missions passes 100 satellites with three October launches",
         "url": "https://spaceq.ca/sfl-missions-100-satellites",
         "publishedAt": "2026-12-02T14:32:00+00:00",
@@ -612,15 +621,6 @@
         "source": "SpaceQ",
         "topicId": "canadian-space",
         "topicName": "Canadian Space",
-        "bulletinRole": "noteworthy"
-      },
-      {
-        "title": "NSA urges ‘immediate’ shift to post-quantum encryption for National Security Systems",
-        "url": "https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems",
-        "publishedAt": "2026-12-02T21:30:00+00:00",
-        "source": "Breaking Defense",
-        "topicId": "international-defence-technology",
-        "topicName": "International Defence Technology",
         "bulletinRole": "noteworthy"
       }
     ]
@@ -737,7 +737,6 @@
   ],
   "warnings": [
     "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
-    "Vanguard: <unknown>:662:33: not well-formed (invalid token)",
-    "TLDR AI: 404 Client Error: Not Found for url: https://tldr.tech/ai/2026-11-24"
+    "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
   ]
 }
