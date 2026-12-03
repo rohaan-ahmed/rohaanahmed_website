@@ -5,16 +5,16 @@
     <link>https://rohaanahmed.com/news.html</link>
     <description>An automatically curated news feed built around my areas of interest</description>
     <language>en-ca</language>
-    <lastBuildDate>Thu, 03 Dec 2026 14:00:35 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 15:00:36 +0000</lastBuildDate>
     <atom:link href="https://rohaanahmed.com/news.xml" rel="self" type="application/rss+xml" />
     <item>
-      <guid isPermaLink="false">eb4256bee1f17ded97dfc00e86712c6a5d9106836dba90e5c047c14ea184af89</guid>
+      <guid isPermaLink="false">a1e9f4ccbbf12e99fc1c2080cce884ac27ef829c3c73eeaf270631e305033377</guid>
       <title>International Space (15 stories)</title>
       <link>https://rohaanahmed.com/news.html#topic-international-space</link>
-      <pubDate>Thu, 03 Dec 2026 14:00:35 +0000</pubDate>
+      <pubDate>Thu, 03 Dec 2026 15:00:36 +0000</pubDate>
       <category>International Space</category>
       <description>Topic: International Space
-Updated: 2026-12-03T14:00:35+00:00
+Updated: 2026-12-03T15:00:36+00:00
 Stories: 15</description>
       <ra:topicId>international-space</ra:topicId>
       <ra:topicName>International Space</ra:topicName>
@@ -311,13 +311,13 @@ Headline: Governments Invest $71.8B in Space Defense as Militarization of Space 
       <ra:kind>story</ra:kind>
     </item>
     <item>
-      <guid isPermaLink="false">b982af2182a2903f05a73cc864964cb321b36be68b47669c205d2d437b3356f3</guid>
+      <guid isPermaLink="false">6300b46ef597ffee1394a12c1bedd97953f8460ca59b7b06b79c29151f522229</guid>
       <title>Canadian Space (13 stories)</title>
       <link>https://rohaanahmed.com/news.html#topic-canadian-space</link>
-      <pubDate>Thu, 03 Dec 2026 14:00:35 +0000</pubDate>
+      <pubDate>Thu, 03 Dec 2026 15:00:36 +0000</pubDate>
       <category>Canadian Space</category>
       <description>Topic: Canadian Space
-Updated: 2026-12-03T14:00:35+00:00
+Updated: 2026-12-03T15:00:36+00:00
 Stories: 13</description>
       <ra:topicId>canadian-space</ra:topicId>
       <ra:topicName>Canadian Space</ra:topicName>
@@ -574,18 +574,39 @@ Headline: Statement from Canadian Space Agency astronaut Joshua Kutryk and his w
       <ra:kind>story</ra:kind>
     </item>
     <item>
-      <guid isPermaLink="false">41f306b943f7dfd14a8df2f0a99b99ac4e906fe8805ea59427d3625f78ca7744</guid>
-      <title>Canadian Defence (8 stories)</title>
+      <guid isPermaLink="false">8bb6cb84d990478a1e78c12da99d48e4c9c6980147d07ed57f37d2123994186b</guid>
+      <title>Canadian Defence (9 stories)</title>
       <link>https://rohaanahmed.com/news.html#topic-canadian-defence</link>
-      <pubDate>Thu, 03 Dec 2026 14:00:35 +0000</pubDate>
+      <pubDate>Thu, 03 Dec 2026 15:00:36 +0000</pubDate>
       <category>Canadian Defence</category>
       <description>Topic: Canadian Defence
-Updated: 2026-12-03T14:00:35+00:00
-Stories: 8</description>
+Updated: 2026-12-03T15:00:36+00:00
+Stories: 9</description>
       <ra:topicId>canadian-defence</ra:topicId>
       <ra:topicName>Canadian Defence</ra:topicName>
       <ra:topicPosition>3</ra:topicPosition>
       <ra:kind>topic</ra:kind>
+    </item>
+    <item>
+      <title>They called me a Russian spy</title>
+      <link>https://ottawacitizen.com/feature/they-called-me-a-russian-spy</link>
+      <guid isPermaLink="false">5eb3eccc57cf9ba97efd87ad5ed3d335b20d79e08d0147c9e49311d2141f3e50</guid>
+      <pubDate>Thu, 03 Dec 2026 13:00:45 +0000</pubDate>
+      <category>Canadian Defence</category>
+      <category>Bulletin</category>
+      <source url="https://ottawacitizen.com/tag/defence-watch/">Ottawa Citizen Defence Watch</source>
+      <description>Topic: Canadian Defence
+Source: Ottawa Citizen Defence Watch
+Published: 2026-12-03T13:00:45+00:00
+Headline: They called me a Russian spy</description>
+      <ra:topicId>canadian-defence</ra:topicId>
+      <ra:topicName>Canadian Defence</ra:topicName>
+      <ra:topicPosition>3</ra:topicPosition>
+      <ra:storyPosition>1</ra:storyPosition>
+      <ra:bulletinPosition>5</ra:bulletinPosition>
+      <ra:publishedAt>2026-12-03T13:00:45+00:00</ra:publishedAt>
+      <ra:sourceName>Ottawa Citizen Defence Watch</ra:sourceName>
+      <ra:kind>story</ra:kind>
     </item>
     <item>
       <title>Minister McGuinty to announce investment in Canada’s naval mine countermeasures capability</title>
@@ -593,7 +614,6 @@ Stories: 8</description>
       <guid isPermaLink="false">6cf2416f5acd2d2986497769fdb721651c81b301b95c3210d5b9ce63b7c2e38d</guid>
       <pubDate>Wed, 02 Dec 2026 20:20:30 +0000</pubDate>
       <category>Canadian Defence</category>
-      <category>Bulletin</category>
       <source url="https://www.canada.ca/en/department-national-defence.html">National Defence</source>
       <description>Topic: Canadian Defence
 Source: National Defence
@@ -602,8 +622,7 @@ Headline: Minister McGuinty to announce investment in Canada’s naval mine coun
       <ra:topicId>canadian-defence</ra:topicId>
       <ra:topicName>Canadian Defence</ra:topicName>
       <ra:topicPosition>3</ra:topicPosition>
-      <ra:storyPosition>1</ra:storyPosition>
-      <ra:bulletinPosition>5</ra:bulletinPosition>
+      <ra:storyPosition>2</ra:storyPosition>
       <ra:publishedAt>2026-12-02T20:20:30+00:00</ra:publishedAt>
       <ra:sourceName>National Defence</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -622,7 +641,7 @@ Headline: Statement from the Canadian Forces Provost Marshal</description>
       <ra:topicId>canadian-defence</ra:topicId>
       <ra:topicName>Canadian Defence</ra:topicName>
       <ra:topicPosition>3</ra:topicPosition>
-      <ra:storyPosition>2</ra:storyPosition>
+      <ra:storyPosition>3</ra:storyPosition>
       <ra:publishedAt>2026-12-02T15:32:15+00:00</ra:publishedAt>
       <ra:sourceName>National Defence</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -641,7 +660,7 @@ Headline: Minister McGuinty to give opening remarks at INCYBER Forum 2026 in Ott
       <ra:topicId>canadian-defence</ra:topicId>
       <ra:topicName>Canadian Defence</ra:topicName>
       <ra:topicPosition>3</ra:topicPosition>
-      <ra:storyPosition>3</ra:storyPosition>
+      <ra:storyPosition>4</ra:storyPosition>
       <ra:publishedAt>2026-12-01T13:31:04+00:00</ra:publishedAt>
       <ra:sourceName>National Defence</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -660,7 +679,7 @@ Headline: Department of National Defence marks start of construction on new ammu
       <ra:topicId>canadian-defence</ra:topicId>
       <ra:topicName>Canadian Defence</ra:topicName>
       <ra:topicPosition>3</ra:topicPosition>
-      <ra:storyPosition>4</ra:storyPosition>
+      <ra:storyPosition>5</ra:storyPosition>
       <ra:publishedAt>2026-11-27T19:06:09+00:00</ra:publishedAt>
       <ra:sourceName>National Defence</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -679,7 +698,7 @@ Headline: HMCS Corner Brook returns home following deployment to the Indo-Pacifi
       <ra:topicId>canadian-defence</ra:topicId>
       <ra:topicName>Canadian Defence</ra:topicName>
       <ra:topicPosition>3</ra:topicPosition>
-      <ra:storyPosition>5</ra:storyPosition>
+      <ra:storyPosition>6</ra:storyPosition>
       <ra:publishedAt>2026-11-26T15:42:54+00:00</ra:publishedAt>
       <ra:sourceName>National Defence</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -698,7 +717,7 @@ Headline: Minister McGuinty to attend IMT Precision Groundbreaking Event</descri
       <ra:topicId>canadian-defence</ra:topicId>
       <ra:topicName>Canadian Defence</ra:topicName>
       <ra:topicPosition>3</ra:topicPosition>
-      <ra:storyPosition>6</ra:storyPosition>
+      <ra:storyPosition>7</ra:storyPosition>
       <ra:publishedAt>2026-11-26T13:09:22+00:00</ra:publishedAt>
       <ra:sourceName>National Defence</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -717,7 +736,7 @@ Headline: Statement from the Minister of National Defence on Cadet Program</desc
       <ra:topicId>canadian-defence</ra:topicId>
       <ra:topicName>Canadian Defence</ra:topicName>
       <ra:topicPosition>3</ra:topicPosition>
-      <ra:storyPosition>7</ra:storyPosition>
+      <ra:storyPosition>8</ra:storyPosition>
       <ra:publishedAt>2026-11-23T18:35:31+00:00</ra:publishedAt>
       <ra:sourceName>National Defence</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -736,19 +755,19 @@ Headline: Royal Canadian Navy steward recovered 79 years after plane crash</desc
       <ra:topicId>canadian-defence</ra:topicId>
       <ra:topicName>Canadian Defence</ra:topicName>
       <ra:topicPosition>3</ra:topicPosition>
-      <ra:storyPosition>8</ra:storyPosition>
+      <ra:storyPosition>9</ra:storyPosition>
       <ra:publishedAt>2026-11-23T16:46:04+00:00</ra:publishedAt>
       <ra:sourceName>National Defence</ra:sourceName>
       <ra:kind>story</ra:kind>
     </item>
     <item>
-      <guid isPermaLink="false">17a0a50d2bed21b3f09f65e73826a6243960196377a6f3b4935a3a42c5254351</guid>
+      <guid isPermaLink="false">364ce600fc1cfb6cab9202fd223541b39a0ec36ef3f85a2000183bc938aa42e3</guid>
       <title>International Defence Technology (15 stories)</title>
       <link>https://rohaanahmed.com/news.html#topic-international-defence-technology</link>
-      <pubDate>Thu, 03 Dec 2026 14:00:35 +0000</pubDate>
+      <pubDate>Thu, 03 Dec 2026 15:00:36 +0000</pubDate>
       <category>International Defence Technology</category>
       <description>Topic: International Defence Technology
-Updated: 2026-12-03T14:00:35+00:00
+Updated: 2026-12-03T15:00:36+00:00
 Stories: 15</description>
       <ra:topicId>international-defence-technology</ra:topicId>
       <ra:topicName>International Defence Technology</ra:topicName>
@@ -1047,13 +1066,13 @@ Headline: Hegseth’s ‘Warrior Pay Modernization’ initiative includes cloud-
       <ra:kind>story</ra:kind>
     </item>
     <item>
-      <guid isPermaLink="false">9d39d8ec1b1a6446e1cea8e97ceacad7b8f9d51154fbaf42cd394a5766608655</guid>
+      <guid isPermaLink="false">6e539010423379ef0add84fc0bf88fc7e73415b6cf65423517b585a1c83cb040</guid>
       <title>Artificial Intelligence (15 stories)</title>
       <link>https://rohaanahmed.com/news.html#topic-artificial-intelligence</link>
-      <pubDate>Thu, 03 Dec 2026 14:00:35 +0000</pubDate>
+      <pubDate>Thu, 03 Dec 2026 15:00:36 +0000</pubDate>
       <category>Artificial Intelligence</category>
       <description>Topic: Artificial Intelligence
-Updated: 2026-12-03T14:00:35+00:00
+Updated: 2026-12-03T15:00:36+00:00
 Stories: 15</description>
       <ra:topicId>artificial-intelligence</ra:topicId>
       <ra:topicName>Artificial Intelligence</ra:topicName>
@@ -1082,12 +1101,32 @@ Headline: Google speeds up voice with Gemini 4 Live, Translate</description>
       <ra:kind>story</ra:kind>
     </item>
     <item>
+      <title>Amid reorganization, Automattic buys an AI design tool for WordPress</title>
+      <link>https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress</link>
+      <guid isPermaLink="false">4f138079e08018734be04f71d7ac734811d588d28291ff2a0f5ffe5a1b8319e6</guid>
+      <pubDate>Thu, 03 Dec 2026 14:20:33 +0000</pubDate>
+      <category>Artificial Intelligence</category>
+      <category>Bulletin</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/">TechCrunch AI</source>
+      <description>Topic: Artificial Intelligence
+Source: TechCrunch AI
+Published: 2026-12-03T14:20:33+00:00
+Headline: Amid reorganization, Automattic buys an AI design tool for WordPress</description>
+      <ra:topicId>artificial-intelligence</ra:topicId>
+      <ra:topicName>Artificial Intelligence</ra:topicName>
+      <ra:topicPosition>5</ra:topicPosition>
+      <ra:storyPosition>2</ra:storyPosition>
+      <ra:bulletinPosition>2</ra:bulletinPosition>
+      <ra:publishedAt>2026-12-03T14:20:33+00:00</ra:publishedAt>
+      <ra:sourceName>TechCrunch AI</ra:sourceName>
+      <ra:kind>story</ra:kind>
+    </item>
+    <item>
       <title>OpenAI reverses Cursor cutoff after new deal with SpaceX</title>
       <link>https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex</link>
       <guid isPermaLink="false">fcb4932ab839f30216456f5eb1de6f7349d050c575eb5f0a362bc80abd3cb94c</guid>
       <pubDate>Thu, 03 Dec 2026 02:10:36 +0000</pubDate>
       <category>Artificial Intelligence</category>
-      <category>Bulletin</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/">TechCrunch AI</source>
       <description>Topic: Artificial Intelligence
 Source: TechCrunch AI
@@ -1096,8 +1135,7 @@ Headline: OpenAI reverses Cursor cutoff after new deal with SpaceX</description>
       <ra:topicId>artificial-intelligence</ra:topicId>
       <ra:topicName>Artificial Intelligence</ra:topicName>
       <ra:topicPosition>5</ra:topicPosition>
-      <ra:storyPosition>2</ra:storyPosition>
-      <ra:bulletinPosition>2</ra:bulletinPosition>
+      <ra:storyPosition>3</ra:storyPosition>
       <ra:publishedAt>2026-12-03T02:10:36+00:00</ra:publishedAt>
       <ra:sourceName>TechCrunch AI</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -1116,7 +1154,7 @@ Headline: Amazon goes open-weight with fast, cheap Ergo</description>
       <ra:topicId>artificial-intelligence</ra:topicId>
       <ra:topicName>Artificial Intelligence</ra:topicName>
       <ra:topicPosition>5</ra:topicPosition>
-      <ra:storyPosition>3</ra:storyPosition>
+      <ra:storyPosition>4</ra:storyPosition>
       <ra:publishedAt>2026-12-02T10:00:00+00:00</ra:publishedAt>
       <ra:sourceName>The Rundown AI</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -1135,7 +1173,7 @@ Headline: Meta’s Charm goes on sale through Muse</description>
       <ra:topicId>artificial-intelligence</ra:topicId>
       <ra:topicName>Artificial Intelligence</ra:topicName>
       <ra:topicPosition>5</ra:topicPosition>
-      <ra:storyPosition>4</ra:storyPosition>
+      <ra:storyPosition>5</ra:storyPosition>
       <ra:publishedAt>2026-12-02T10:00:00+00:00</ra:publishedAt>
       <ra:sourceName>The Rundown AI</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -1154,7 +1192,7 @@ Headline: Google’s CellGemma lands a cancer lead in the lab</description>
       <ra:topicId>artificial-intelligence</ra:topicId>
       <ra:topicName>Artificial Intelligence</ra:topicName>
       <ra:topicPosition>5</ra:topicPosition>
-      <ra:storyPosition>5</ra:storyPosition>
+      <ra:storyPosition>6</ra:storyPosition>
       <ra:publishedAt>2026-12-02T10:00:00+00:00</ra:publishedAt>
       <ra:sourceName>The Rundown AI</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -1173,7 +1211,7 @@ Headline: Bernie Sanders declares AI a ‘national emergency’ and calls upon C
       <ra:topicId>artificial-intelligence</ra:topicId>
       <ra:topicName>Artificial Intelligence</ra:topicName>
       <ra:topicPosition>5</ra:topicPosition>
-      <ra:storyPosition>6</ra:storyPosition>
+      <ra:storyPosition>7</ra:storyPosition>
       <ra:publishedAt>2026-12-02T20:46:53+00:00</ra:publishedAt>
       <ra:sourceName>TechCrunch AI</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -1192,123 +1230,47 @@ Headline: Perplexity caught an autonomous AI hacker trying to steal tokens</desc
       <ra:topicId>artificial-intelligence</ra:topicId>
       <ra:topicName>Artificial Intelligence</ra:topicName>
       <ra:topicPosition>5</ra:topicPosition>
-      <ra:storyPosition>7</ra:storyPosition>
+      <ra:storyPosition>8</ra:storyPosition>
       <ra:publishedAt>2026-12-02T19:29:16+00:00</ra:publishedAt>
       <ra:sourceName>TechCrunch AI</ra:sourceName>
       <ra:kind>story</ra:kind>
     </item>
     <item>
-      <title>NVIDIA Nemotron 4 (9 minute read)</title>
-      <link>https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries</link>
-      <guid isPermaLink="false">fdcef5b9fbe7877fff28ec6a339aef6ec04c62334c3c56a0a38072e1d8eaef0e</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <title>AI software factories still need human help, says Sonar CEO Tariq Shaukat</title>
+      <link>https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat</link>
+      <guid isPermaLink="false">a2f0b8ec92438e6a2938079f79fc674a5e83376f4cf0a9e748f492557ef4a58e</guid>
+      <pubDate>Wed, 02 Dec 2026 17:02:00 +0000</pubDate>
       <category>Artificial Intelligence</category>
-      <source url="https://tldr.tech/ai">TLDR AI</source>
+      <source url="https://techcrunch.com/category/artificial-intelligence/">TechCrunch AI</source>
       <description>Topic: Artificial Intelligence
-Source: TLDR AI
-Published: 2026-12-02T00:00:00+00:00
-Headline: NVIDIA Nemotron 4 (9 minute read)</description>
-      <ra:topicId>artificial-intelligence</ra:topicId>
-      <ra:topicName>Artificial Intelligence</ra:topicName>
-      <ra:topicPosition>5</ra:topicPosition>
-      <ra:storyPosition>8</ra:storyPosition>
-      <ra:publishedAt>2026-12-02T00:00:00+00:00</ra:publishedAt>
-      <ra:sourceName>TLDR AI</ra:sourceName>
-      <ra:kind>story</ra:kind>
-    </item>
-    <item>
-      <title>The State of Post-Training Systems (22 minute read)</title>
-      <link>https://georgianailab.substack.com/p/the-state-of-post-training-systems</link>
-      <guid isPermaLink="false">c6da6cd77ba9505e291761345d475baf9112b8ba3e3f0308c2f9e18ec12d68ea</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Artificial Intelligence</category>
-      <source url="https://tldr.tech/ai">TLDR AI</source>
-      <description>Topic: Artificial Intelligence
-Source: TLDR AI
-Published: 2026-12-02T00:00:00+00:00
-Headline: The State of Post-Training Systems (22 minute read)</description>
+Source: TechCrunch AI
+Published: 2026-12-02T17:02:00+00:00
+Headline: AI software factories still need human help, says Sonar CEO Tariq Shaukat</description>
       <ra:topicId>artificial-intelligence</ra:topicId>
       <ra:topicName>Artificial Intelligence</ra:topicName>
       <ra:topicPosition>5</ra:topicPosition>
       <ra:storyPosition>9</ra:storyPosition>
-      <ra:publishedAt>2026-12-02T00:00:00+00:00</ra:publishedAt>
-      <ra:sourceName>TLDR AI</ra:sourceName>
+      <ra:publishedAt>2026-12-02T17:02:00+00:00</ra:publishedAt>
+      <ra:sourceName>TechCrunch AI</ra:sourceName>
       <ra:kind>story</ra:kind>
     </item>
     <item>
-      <title>Research note: Takeaways from practicing incident investigation (38 minute read)</title>
-      <link>https://metr.org/notes/2026-12-01-takeaways-from-practicing-incident-investigation</link>
-      <guid isPermaLink="false">ee8201328eba2b829043b15b779fcc7a642136c15863078e5bc020f69f60e4e2</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Nvidia CEO Jensen Huang’s hearing in a word: Yikes</title>
+      <link>https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes</link>
+      <guid isPermaLink="false">75bb06bde38a39f303b9c680ee72820eec0a1e42587028fd0a8dfebfbecddb37</guid>
+      <pubDate>Wed, 02 Dec 2026 16:55:23 +0000</pubDate>
       <category>Artificial Intelligence</category>
-      <source url="https://tldr.tech/ai">TLDR AI</source>
+      <source url="https://techcrunch.com/category/artificial-intelligence/">TechCrunch AI</source>
       <description>Topic: Artificial Intelligence
-Source: TLDR AI
-Published: 2026-12-02T00:00:00+00:00
-Headline: Research note: Takeaways from practicing incident investigation (38 minute read)</description>
+Source: TechCrunch AI
+Published: 2026-12-02T16:55:23+00:00
+Headline: Nvidia CEO Jensen Huang’s hearing in a word: Yikes</description>
       <ra:topicId>artificial-intelligence</ra:topicId>
       <ra:topicName>Artificial Intelligence</ra:topicName>
       <ra:topicPosition>5</ra:topicPosition>
       <ra:storyPosition>10</ra:storyPosition>
-      <ra:publishedAt>2026-12-02T00:00:00+00:00</ra:publishedAt>
-      <ra:sourceName>TLDR AI</ra:sourceName>
-      <ra:kind>story</ra:kind>
-    </item>
-    <item>
-      <title>Epochal Nearly Doubles Qwen's Forecasting Skill With Historical Web Data (5 minute read)</title>
-      <link>https://epochal.com/blog/training-a-forecasting-agent-with-the-time-portal</link>
-      <guid isPermaLink="false">019e040fce35026d4581ca064eaf4bff0afdfc180b648e91075bd4b037ecd605</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Artificial Intelligence</category>
-      <source url="https://tldr.tech/ai">TLDR AI</source>
-      <description>Topic: Artificial Intelligence
-Source: TLDR AI
-Published: 2026-12-02T00:00:00+00:00
-Headline: Epochal Nearly Doubles Qwen's Forecasting Skill With Historical Web Data (5 minute read)</description>
-      <ra:topicId>artificial-intelligence</ra:topicId>
-      <ra:topicName>Artificial Intelligence</ra:topicName>
-      <ra:topicPosition>5</ra:topicPosition>
-      <ra:storyPosition>11</ra:storyPosition>
-      <ra:publishedAt>2026-12-02T00:00:00+00:00</ra:publishedAt>
-      <ra:sourceName>TLDR AI</ra:sourceName>
-      <ra:kind>story</ra:kind>
-    </item>
-    <item>
-      <title>Swap AI tips with thousands of builders (TLDR Community)</title>
-      <link>https://tldr.tech/community/intro</link>
-      <guid isPermaLink="false">c1db126086c7236acda9cf00975319769c06c92b96887012e1d35cbd0030e37e</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Artificial Intelligence</category>
-      <source url="https://tldr.tech/ai">TLDR AI</source>
-      <description>Topic: Artificial Intelligence
-Source: TLDR AI
-Published: 2026-12-02T00:00:00+00:00
-Headline: Swap AI tips with thousands of builders (TLDR Community)</description>
-      <ra:topicId>artificial-intelligence</ra:topicId>
-      <ra:topicName>Artificial Intelligence</ra:topicName>
-      <ra:topicPosition>5</ra:topicPosition>
-      <ra:storyPosition>12</ra:storyPosition>
-      <ra:publishedAt>2026-12-02T00:00:00+00:00</ra:publishedAt>
-      <ra:sourceName>TLDR AI</ra:sourceName>
-      <ra:kind>story</ra:kind>
-    </item>
-    <item>
-      <title>Unlimited SVG Works (GitHub Repo)</title>
-      <link>https://github.com/baidu/Unlimited-SVG</link>
-      <guid isPermaLink="false">e695a8391470773d99a8ec356cc58fd3555a738c65c56a6112af1ad34a41fa0f</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Artificial Intelligence</category>
-      <source url="https://tldr.tech/ai">TLDR AI</source>
-      <description>Topic: Artificial Intelligence
-Source: TLDR AI
-Published: 2026-12-02T00:00:00+00:00
-Headline: Unlimited SVG Works (GitHub Repo)</description>
-      <ra:topicId>artificial-intelligence</ra:topicId>
-      <ra:topicName>Artificial Intelligence</ra:topicName>
-      <ra:topicPosition>5</ra:topicPosition>
-      <ra:storyPosition>13</ra:storyPosition>
-      <ra:publishedAt>2026-12-02T00:00:00+00:00</ra:publishedAt>
-      <ra:sourceName>TLDR AI</ra:sourceName>
+      <ra:publishedAt>2026-12-02T16:55:23+00:00</ra:publishedAt>
+      <ra:sourceName>TechCrunch AI</ra:sourceName>
       <ra:kind>story</ra:kind>
     </item>
     <item>
@@ -1325,7 +1287,7 @@ Headline: Altman and Brockman propose capping AI’s IQ</description>
       <ra:topicId>artificial-intelligence</ra:topicId>
       <ra:topicName>Artificial Intelligence</ra:topicName>
       <ra:topicPosition>5</ra:topicPosition>
-      <ra:storyPosition>14</ra:storyPosition>
+      <ra:storyPosition>11</ra:storyPosition>
       <ra:publishedAt>2026-12-01T11:00:00+00:00</ra:publishedAt>
       <ra:sourceName>The Rundown AI</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -1344,19 +1306,76 @@ Headline: Anthropic delays its next model, asks for AI laws</description>
       <ra:topicId>artificial-intelligence</ra:topicId>
       <ra:topicName>Artificial Intelligence</ra:topicName>
       <ra:topicPosition>5</ra:topicPosition>
-      <ra:storyPosition>15</ra:storyPosition>
+      <ra:storyPosition>12</ra:storyPosition>
       <ra:publishedAt>2026-12-01T11:00:00+00:00</ra:publishedAt>
       <ra:sourceName>The Rundown AI</ra:sourceName>
       <ra:kind>story</ra:kind>
     </item>
     <item>
-      <guid isPermaLink="false">ef093a4649f46fd7f83002154f3020c13cba86bc903eb4e93a1b989c2e8828be</guid>
+      <title>Encryption may be AI's next math target</title>
+      <link>https://cirg.org/</link>
+      <guid isPermaLink="false">87b63dd370158099aa4ef4b7662d832f6974da79f04ae0bcbadf84cf36296915</guid>
+      <pubDate>Mon, 30 Nov 2026 11:00:00 +0000</pubDate>
+      <category>Artificial Intelligence</category>
+      <source url="https://www.therundown.ai/">The Rundown AI</source>
+      <description>Topic: Artificial Intelligence
+Source: The Rundown AI
+Published: 2026-11-30T11:00:00+00:00
+Headline: Encryption may be AI's next math target</description>
+      <ra:topicId>artificial-intelligence</ra:topicId>
+      <ra:topicName>Artificial Intelligence</ra:topicName>
+      <ra:topicPosition>5</ra:topicPosition>
+      <ra:storyPosition>13</ra:storyPosition>
+      <ra:publishedAt>2026-11-30T11:00:00+00:00</ra:publishedAt>
+      <ra:sourceName>The Rundown AI</ra:sourceName>
+      <ra:kind>story</ra:kind>
+    </item>
+    <item>
+      <title>Aschenbrenner stays all-in on AI despite losses</title>
+      <link>https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797</link>
+      <guid isPermaLink="false">7039be02cad0a06664514dcc0890a0c8825ad6a226cd762cb26f764bdd65c43e</guid>
+      <pubDate>Mon, 30 Nov 2026 11:00:00 +0000</pubDate>
+      <category>Artificial Intelligence</category>
+      <source url="https://www.therundown.ai/">The Rundown AI</source>
+      <description>Topic: Artificial Intelligence
+Source: The Rundown AI
+Published: 2026-11-30T11:00:00+00:00
+Headline: Aschenbrenner stays all-in on AI despite losses</description>
+      <ra:topicId>artificial-intelligence</ra:topicId>
+      <ra:topicName>Artificial Intelligence</ra:topicName>
+      <ra:topicPosition>5</ra:topicPosition>
+      <ra:storyPosition>14</ra:storyPosition>
+      <ra:publishedAt>2026-11-30T11:00:00+00:00</ra:publishedAt>
+      <ra:sourceName>The Rundown AI</ra:sourceName>
+      <ra:kind>story</ra:kind>
+    </item>
+    <item>
+      <title>OpenAI’s GPT-6 Astra helps tackle quantum gravity</title>
+      <link>https://arxiv.org/abs/2611.34924</link>
+      <guid isPermaLink="false">09a0a219d71e73d8816c9099d2d0bb5ef235841a83a8fb416ac95068cb2c5e01</guid>
+      <pubDate>Fri, 27 Nov 2026 11:00:00 +0000</pubDate>
+      <category>Artificial Intelligence</category>
+      <source url="https://www.therundown.ai/">The Rundown AI</source>
+      <description>Topic: Artificial Intelligence
+Source: The Rundown AI
+Published: 2026-11-27T11:00:00+00:00
+Headline: OpenAI’s GPT-6 Astra helps tackle quantum gravity</description>
+      <ra:topicId>artificial-intelligence</ra:topicId>
+      <ra:topicName>Artificial Intelligence</ra:topicName>
+      <ra:topicPosition>5</ra:topicPosition>
+      <ra:storyPosition>15</ra:storyPosition>
+      <ra:publishedAt>2026-11-27T11:00:00+00:00</ra:publishedAt>
+      <ra:sourceName>The Rundown AI</ra:sourceName>
+      <ra:kind>story</ra:kind>
+    </item>
+    <item>
+      <guid isPermaLink="false">29abc838752b15f05a52d4dbc425bfb1e385d86efe6f7298624490643cc5b2df</guid>
       <title>Robotics (15 stories)</title>
       <link>https://rohaanahmed.com/news.html#topic-robotics</link>
-      <pubDate>Thu, 03 Dec 2026 14:00:35 +0000</pubDate>
+      <pubDate>Thu, 03 Dec 2026 15:00:36 +0000</pubDate>
       <category>Robotics</category>
       <description>Topic: Robotics
-Updated: 2026-12-03T14:00:35+00:00
+Updated: 2026-12-03T15:00:36+00:00
 Stories: 15</description>
       <ra:topicId>robotics</ra:topicId>
       <ra:topicName>Robotics</ra:topicName>
