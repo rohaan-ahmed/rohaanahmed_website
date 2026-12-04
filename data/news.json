@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-04T18:00:33+00:00",
+  "generatedAt": "2026-12-04T19:00:32+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-04T18:00:33+00:00",
+      "updatedAt": "2026-12-04T19:00:32+00:00",
       "stories": [
         {
           "title": "Artemis III Crew Inspects Orion",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-04T18:00:33+00:00",
+      "updatedAt": "2026-12-04T19:00:32+00:00",
       "stories": [
         {
           "title": "MDA CHORUS radar satellites launch on SpaceX Falcon 9",
@@ -186,7 +186,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-04T18:00:33+00:00",
+      "updatedAt": "2026-12-04T19:00:32+00:00",
       "stories": [
         {
           "title": "Advancing Canada's naval mine countermeasures capability through Canadian innovation",
@@ -247,8 +247,14 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-04T18:00:33+00:00",
+      "updatedAt": "2026-12-04T19:00:32+00:00",
       "stories": [
+        {
+          "title": "Evolving Australia’s industrial ambitions from sustainment to sovereign manufacturing",
+          "url": "https://breakingdefense.com/2026/12/evolving-australias-industrial-ambitions-from-sustainment-to-sovereign-manufacturing",
+          "publishedAt": "2026-12-04T18:35:00+00:00",
+          "source": "Breaking Defense"
+        },
         {
           "title": "DIU, Space Force launch ‘Project Hydra’ to link ‘siloed’ space ground systems",
           "url": "https://breakingdefense.com/2026/12/diu-space-force-launch-project-hydra-to-link-siloed-space-ground-systems",
@@ -304,12 +310,6 @@
           "source": "Defense News"
         },
         {
-          "title": "Army CTO urges industry teamwork to increase interoperability for modeling and simulation products",
-          "url": "https://breakingdefense.com/2026/12/army-cto-urges-industry-teamwork-to-increase-interoperability-for-modeling-and-simulation-products",
-          "publishedAt": "2026-12-03T21:21:25+00:00",
-          "source": "Breaking Defense"
-        },
-        {
           "title": "Marine Corps issues edict on data domains and stewardship",
           "url": "https://defensescoop.com/2026/12/03/marine-corps-directive-data-domain-stewardship",
           "publishedAt": "2026-12-03T18:36:50+00:00",
@@ -344,7 +344,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-04T18:00:33+00:00",
+      "updatedAt": "2026-12-04T19:00:32+00:00",
       "stories": [
         {
           "title": "Big Tech sounds encryption alarm after AI discoveries",
@@ -363,6 +363,12 @@
           "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
           "publishedAt": "2026-12-04T10:00:00+00:00",
           "source": "The Rundown AI"
+        },
+        {
+          "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+          "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger",
+          "publishedAt": "2026-12-04T18:52:15+00:00",
+          "source": "TechCrunch AI"
         },
         {
           "title": "Cognition reaches $78B valuation just 3 months after hitting $48B (1 minute read)",
@@ -413,12 +419,6 @@
           "source": "TechCrunch AI"
         },
         {
-          "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-          "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says",
-          "publishedAt": "2026-12-04T00:14:12+00:00",
-          "source": "TechCrunch AI"
-        },
-        {
           "title": "Google speeds up voice with Gemini 4 Live, Translate",
           "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
           "publishedAt": "2026-12-03T10:00:00+00:00",
@@ -441,7 +441,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-04T18:00:33+00:00",
+      "updatedAt": "2026-12-04T19:00:32+00:00",
       "stories": [
         {
           "title": "Video Friday: The Robot You’ll Want to Hug",
@@ -537,7 +537,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-04T18:00:33+00:00",
+    "updatedAt": "2026-12-04T19:00:32+00:00",
     "stories": [
       {
         "title": "Big Tech sounds encryption alarm after AI discoveries",
@@ -585,9 +585,9 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "DIU, Space Force launch ‘Project Hydra’ to link ‘siloed’ space ground systems",
-        "url": "https://breakingdefense.com/2026/12/diu-space-force-launch-project-hydra-to-link-siloed-space-ground-systems",
-        "publishedAt": "2026-12-04T16:42:29+00:00",
+        "title": "Evolving Australia’s industrial ambitions from sustainment to sovereign manufacturing",
+        "url": "https://breakingdefense.com/2026/12/evolving-australias-industrial-ambitions-from-sustainment-to-sovereign-manufacturing",
+        "publishedAt": "2026-12-04T18:35:00+00:00",
         "source": "Breaking Defense",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
@@ -621,10 +621,10 @@
         "bulletinRole": "noteworthy"
       },
       {
-        "title": "Austria to extend compulsory military service to 9 months",
-        "url": "https://www.defensenews.com/global/europe/2026/12/04/austria-to-extend-compulsory-military-service-to-9-months",
-        "publishedAt": "2026-12-04T17:02:14+00:00",
-        "source": "Defense News",
+        "title": "DIU, Space Force launch ‘Project Hydra’ to link ‘siloed’ space ground systems",
+        "url": "https://breakingdefense.com/2026/12/diu-space-force-launch-project-hydra-to-link-siloed-space-ground-systems",
+        "publishedAt": "2026-12-04T16:42:29+00:00",
+        "source": "Breaking Defense",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
         "bulletinRole": "noteworthy"
@@ -742,7 +742,7 @@
     }
   ],
   "warnings": [
-    "Vanguard: <unknown>:662:33: not well-formed (invalid token)",
-    "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News"
+    "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
+    "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
   ]
 }
