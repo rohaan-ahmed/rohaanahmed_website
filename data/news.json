@@ -1,11 +1,17 @@
 {
-  "generatedAt": "2026-12-04T22:00:34+00:00",
+  "generatedAt": "2026-12-04T23:00:34+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-04T22:00:34+00:00",
+      "updatedAt": "2026-12-04T23:00:34+00:00",
       "stories": [
+        {
+          "title": "How Brad Bird's 'Ray Gunn' blends Art Deco, film noir, jet packs, and laser guns to build the sci-fi megacity of Metropia (interview)",
+          "url": "https://www.space.com/entertainment/space-movies-shows/how-brad-birds-ray-gunn-blends-art-deco-film-noir-jet-packs-and-laser-guns-to-build-the-sci-fi-megacity-of-metropia-interview",
+          "publishedAt": "2026-12-04T22:00:00+00:00",
+          "source": "Space.com"
+        },
         {
           "title": "On this day in space! Dec. 4, 1965: NASA launches Gemini 7 astronauts on 2-week test flight to make the 1st-ever orbital rendezvous",
           "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-4-2026",
@@ -22,12 +28,6 @@
           "title": "Private Blue Ghost moon lander passes critical review ahead of 2029 launch to the lunar south pole",
           "url": "https://www.space.com/space-exploration/private-blue-ghost-moon-lander-passes-critical-review-ahead-of-2029-launch-to-the-lunar-south-pole",
           "publishedAt": "2026-12-04T20:00:00+00:00",
-          "source": "Space.com"
-        },
-        {
-          "title": "The crescent moon forms a cosmic triangle with Venus and the bright star Spica before dawn on Dec. 5",
-          "url": "https://www.space.com/stargazing/the-crescent-moon-forms-a-cosmic-triangle-with-venus-and-the-bright-star-spica-before-dawn-on-dec-5",
-          "publishedAt": "2026-12-04T19:00:00+00:00",
           "source": "Space.com"
         },
         {
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-04T22:00:34+00:00",
+      "updatedAt": "2026-12-04T23:00:34+00:00",
       "stories": [
         {
           "title": "CSA issues RFP for CubeSat Mission 1 satellite bus",
@@ -174,19 +174,13 @@
           "url": "https://www.canada.ca/en/space-agency/news/2026/11/space-to-earth-event-in-winnipeg-with-csa-astronaut-joshua-kutryk.html",
           "publishedAt": "2026-11-30T20:52:27+00:00",
           "source": "Canadian Space Agency"
-        },
-        {
-          "title": "Statement from Canadian Space Agency astronaut Joshua Kutryk and his wife on the birth of their third child",
-          "url": "https://www.canada.ca/en/space-agency/news/2026/11/statement-from-canadian-space-agency-astronaut-joshua-kutryk-and-his-wife-on-the-birth-of-their-third-child.html",
-          "publishedAt": "2026-11-24T22:51:09+00:00",
-          "source": "Canadian Space Agency"
         }
       ]
     },
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-04T22:00:34+00:00",
+      "updatedAt": "2026-12-04T23:00:34+00:00",
       "stories": [
         {
           "title": "Advancing Canada's naval mine countermeasures capability through Canadian innovation",
@@ -247,7 +241,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-04T22:00:34+00:00",
+      "updatedAt": "2026-12-04T23:00:34+00:00",
       "stories": [
         {
           "title": "Machina plans new AI-powered robotics factory in Huntsville, with two more to follow",
@@ -266,6 +260,12 @@
           "url": "https://breakingdefense.com/2026/12/vcno-kilby-retires-amid-pending-skillman-nomination-in-the-senate",
           "publishedAt": "2026-12-04T19:34:09+00:00",
           "source": "Breaking Defense"
+        },
+        {
+          "title": "DIU, Space Force tap 3 companies for tactical C2 prototyping effort",
+          "url": "https://defensescoop.com/2026/12/04/diu-space-force-tap-3-companies-tactical-c2-prototyping",
+          "publishedAt": "2026-12-04T22:45:02+00:00",
+          "source": "DefenseScoop"
         },
         {
           "title": "Evolving Australia’s industrial ambitions from sustainment to sovereign manufacturing",
@@ -332,20 +332,20 @@
           "url": "https://defensescoop.com/2026/12/02/pentagon-memo-autonomous-warfare-command-deadlines",
           "publishedAt": "2026-12-02T21:39:38+00:00",
           "source": "DefenseScoop"
-        },
-        {
-          "title": "Marine Corps Software Factory transitions into new Digital Operations Group after yearslong pilot",
-          "url": "https://defensescoop.com/2026/12/01/marine-corps-software-factory-transition-digital-operations-group",
-          "publishedAt": "2026-12-01T22:10:20+00:00",
-          "source": "DefenseScoop"
         }
       ]
     },
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-04T22:00:34+00:00",
+      "updatedAt": "2026-12-04T23:00:34+00:00",
       "stories": [
+        {
+          "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+          "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips",
+          "publishedAt": "2026-12-04T22:07:35+00:00",
+          "source": "TechCrunch AI"
+        },
         {
           "title": "Big Tech sounds encryption alarm after AI discoveries",
           "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
@@ -413,12 +413,6 @@
           "source": "TLDR AI"
         },
         {
-          "title": "The biggest obstacle to runaway AI is paying for compute",
-          "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute",
-          "publishedAt": "2026-12-04T13:00:00+00:00",
-          "source": "TechCrunch AI"
-        },
-        {
           "title": "Google speeds up voice with Gemini 4 Live, Translate",
           "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
           "publishedAt": "2026-12-03T10:00:00+00:00",
@@ -441,7 +435,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-04T22:00:34+00:00",
+      "updatedAt": "2026-12-04T23:00:34+00:00",
       "stories": [
         {
           "title": "Inbolt 3D vision runs on Universal Robots’ Gen 7 controller",
@@ -537,20 +531,20 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-04T22:00:34+00:00",
+    "updatedAt": "2026-12-04T23:00:34+00:00",
     "stories": [
       {
-        "title": "Big Tech sounds encryption alarm after AI discoveries",
-        "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
-        "publishedAt": "2026-12-04T10:00:00+00:00",
-        "source": "The Rundown AI",
+        "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+        "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips",
+        "publishedAt": "2026-12-04T22:07:35+00:00",
+        "source": "TechCrunch AI",
         "topicId": "artificial-intelligence",
         "topicName": "Artificial Intelligence",
         "bulletinRole": "lead"
       },
       {
-        "title": "Beginner AI tip #2: The ‘About Me’ file",
-        "url": "https://www.youtube.com/watch?v=4aOeju76me4",
+        "title": "Big Tech sounds encryption alarm after AI discoveries",
+        "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
         "publishedAt": "2026-12-04T10:00:00+00:00",
         "source": "The Rundown AI",
         "topicId": "artificial-intelligence",
@@ -567,9 +561,9 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "On this day in space! Dec. 4, 1965: NASA launches Gemini 7 astronauts on 2-week test flight to make the 1st-ever orbital rendezvous",
-        "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-4-2026",
-        "publishedAt": "2026-12-04T21:44:57+00:00",
+        "title": "How Brad Bird's 'Ray Gunn' blends Art Deco, film noir, jet packs, and laser guns to build the sci-fi megacity of Metropia (interview)",
+        "url": "https://www.space.com/entertainment/space-movies-shows/how-brad-birds-ray-gunn-blends-art-deco-film-noir-jet-packs-and-laser-guns-to-build-the-sci-fi-megacity-of-metropia-interview",
+        "publishedAt": "2026-12-04T22:00:00+00:00",
         "source": "Space.com",
         "topicId": "international-space",
         "topicName": "International Space",
