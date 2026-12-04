@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-04T00:00:35+00:00",
+  "generatedAt": "2026-12-04T01:00:58+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-04T00:00:35+00:00",
+      "updatedAt": "2026-12-04T01:00:58+00:00",
       "stories": [
         {
           "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-04T00:00:35+00:00",
+      "updatedAt": "2026-12-04T01:00:58+00:00",
       "stories": [
         {
           "title": "Telesat Government Solutions turns to retired Air Force generals for its board",
@@ -186,7 +186,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-04T00:00:35+00:00",
+      "updatedAt": "2026-12-04T01:00:58+00:00",
       "stories": [
         {
           "title": "They called me a Russian spy",
@@ -235,7 +235,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-04T00:00:35+00:00",
+      "updatedAt": "2026-12-04T01:00:58+00:00",
       "stories": [
         {
           "title": "Army CTO urges industry teamwork to increase interoperability for modeling and simulation products",
@@ -332,8 +332,20 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-04T00:00:35+00:00",
+      "updatedAt": "2026-12-04T01:00:58+00:00",
       "stories": [
+        {
+          "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate",
+          "publishedAt": "2026-12-04T00:35:52+00:00",
+          "source": "TechCrunch AI"
+        },
+        {
+          "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+          "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says",
+          "publishedAt": "2026-12-04T00:14:12+00:00",
+          "source": "TechCrunch AI"
+        },
         {
           "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
           "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom",
@@ -345,18 +357,6 @@
           "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
           "publishedAt": "2026-12-03T10:00:00+00:00",
           "source": "The Rundown AI"
-        },
-        {
-          "title": "The most important indicator in AI hasn’t turned red yet",
-          "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet",
-          "publishedAt": "2026-12-03T19:59:55+00:00",
-          "source": "TechCrunch AI"
-        },
-        {
-          "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling",
-          "publishedAt": "2026-12-03T19:52:11+00:00",
-          "source": "TechCrunch AI"
         },
         {
           "title": "Jeff Dean's new startup Discovery Loop raises whopping $1.2B seed (5 minute read)",
@@ -429,7 +429,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-04T00:00:35+00:00",
+      "updatedAt": "2026-12-04T01:00:58+00:00",
       "stories": [
         {
           "title": "U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections",
@@ -525,22 +525,22 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-04T00:00:35+00:00",
+    "updatedAt": "2026-12-04T01:00:58+00:00",
     "stories": [
       {
-        "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-        "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom",
-        "publishedAt": "2026-12-03T22:22:38+00:00",
+        "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+        "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate",
+        "publishedAt": "2026-12-04T00:35:52+00:00",
         "source": "TechCrunch AI",
         "topicId": "artificial-intelligence",
         "topicName": "Artificial Intelligence",
         "bulletinRole": "lead"
       },
       {
-        "title": "Google speeds up voice with Gemini 4 Live, Translate",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
-        "publishedAt": "2026-12-03T10:00:00+00:00",
-        "source": "The Rundown AI",
+        "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+        "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says",
+        "publishedAt": "2026-12-04T00:14:12+00:00",
+        "source": "TechCrunch AI",
         "topicId": "artificial-intelligence",
         "topicName": "Artificial Intelligence",
         "bulletinRole": "lead"
