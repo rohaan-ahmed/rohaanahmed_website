@@ -1,11 +1,17 @@
 {
-  "generatedAt": "2026-12-05T00:14:44+00:00",
+  "generatedAt": "2026-12-05T01:00:31+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-05T00:14:44+00:00",
+      "updatedAt": "2026-12-05T01:00:31+00:00",
       "stories": [
+        {
+          "title": "Sols 5091-5096: The Little Camera That Could",
+          "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could",
+          "publishedAt": "2026-12-05T00:20:06+00:00",
+          "source": "NASA"
+        },
         {
           "title": "How Brad Bird's 'Ray Gunn' blends Art Deco, film noir, jet packs, and laser guns to build the sci-fi megacity of Metropia (interview)",
           "url": "https://www.space.com/entertainment/space-movies-shows/how-brad-birds-ray-gunn-blends-art-deco-film-noir-jet-packs-and-laser-guns-to-build-the-sci-fi-megacity-of-metropia-interview",
@@ -61,12 +67,6 @@
           "source": "SpaceNews"
         },
         {
-          "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo",
-          "publishedAt": "2026-12-04T05:05:00+00:00",
-          "source": "NASA"
-        },
-        {
           "title": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy",
           "url": "https://spacenews.com/terran-orbital-expands-ground-network-with-new-s-and-x-band-antenna-in-italy",
           "publishedAt": "2026-12-03T02:00:00+00:00",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-05T00:14:44+00:00",
+      "updatedAt": "2026-12-05T01:00:31+00:00",
       "stories": [
         {
           "title": "CSA issues RFP for CubeSat Mission 1 satellite bus",
@@ -180,7 +180,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-05T00:14:44+00:00",
+      "updatedAt": "2026-12-05T01:00:31+00:00",
       "stories": [
         {
           "title": "Advancing Canada's naval mine countermeasures capability through Canadian innovation",
@@ -241,7 +241,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-05T00:14:44+00:00",
+      "updatedAt": "2026-12-05T01:00:31+00:00",
       "stories": [
         {
           "title": "US F-16 goes down near Iran, pilot rescued by drone boat",
@@ -338,8 +338,14 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-05T00:14:44+00:00",
+      "updatedAt": "2026-12-05T01:00:31+00:00",
       "stories": [
+        {
+          "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b",
+          "publishedAt": "2026-12-05T00:14:47+00:00",
+          "source": "TechCrunch AI"
+        },
         {
           "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
           "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips",
@@ -368,12 +374,6 @@
           "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
           "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says",
           "publishedAt": "2026-12-04T21:02:42+00:00",
-          "source": "TechCrunch AI"
-        },
-        {
-          "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-          "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger",
-          "publishedAt": "2026-12-04T18:52:15+00:00",
           "source": "TechCrunch AI"
         },
         {
@@ -435,7 +435,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-05T00:14:44+00:00",
+      "updatedAt": "2026-12-05T01:00:31+00:00",
       "stories": [
         {
           "title": "Put the right intelligence in the right place",
@@ -531,22 +531,22 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-05T00:14:44+00:00",
+    "updatedAt": "2026-12-05T01:00:31+00:00",
     "stories": [
       {
-        "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-        "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips",
-        "publishedAt": "2026-12-04T22:07:35+00:00",
+        "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+        "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b",
+        "publishedAt": "2026-12-05T00:14:47+00:00",
         "source": "TechCrunch AI",
         "topicId": "artificial-intelligence",
         "topicName": "Artificial Intelligence",
         "bulletinRole": "lead"
       },
       {
-        "title": "Big Tech sounds encryption alarm after AI discoveries",
-        "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
-        "publishedAt": "2026-12-04T10:00:00+00:00",
-        "source": "The Rundown AI",
+        "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+        "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips",
+        "publishedAt": "2026-12-04T22:07:35+00:00",
+        "source": "TechCrunch AI",
         "topicId": "artificial-intelligence",
         "topicName": "Artificial Intelligence",
         "bulletinRole": "lead"
@@ -561,10 +561,10 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "How Brad Bird's 'Ray Gunn' blends Art Deco, film noir, jet packs, and laser guns to build the sci-fi megacity of Metropia (interview)",
-        "url": "https://www.space.com/entertainment/space-movies-shows/how-brad-birds-ray-gunn-blends-art-deco-film-noir-jet-packs-and-laser-guns-to-build-the-sci-fi-megacity-of-metropia-interview",
-        "publishedAt": "2026-12-04T22:00:00+00:00",
-        "source": "Space.com",
+        "title": "Sols 5091-5096: The Little Camera That Could",
+        "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could",
+        "publishedAt": "2026-12-05T00:20:06+00:00",
+        "source": "NASA",
         "topicId": "international-space",
         "topicName": "International Space",
         "bulletinRole": "lead"
