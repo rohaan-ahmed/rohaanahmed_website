@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-04T23:00:34+00:00",
+  "generatedAt": "2026-12-05T00:00:33+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-04T23:00:34+00:00",
+      "updatedAt": "2026-12-05T00:00:33+00:00",
       "stories": [
         {
           "title": "How Brad Bird's 'Ray Gunn' blends Art Deco, film noir, jet packs, and laser guns to build the sci-fi megacity of Metropia (interview)",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-04T23:00:34+00:00",
+      "updatedAt": "2026-12-05T00:00:33+00:00",
       "stories": [
         {
           "title": "CSA issues RFP for CubeSat Mission 1 satellite bus",
@@ -180,7 +180,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-04T23:00:34+00:00",
+      "updatedAt": "2026-12-05T00:00:33+00:00",
       "stories": [
         {
           "title": "Advancing Canada's naval mine countermeasures capability through Canadian innovation",
@@ -241,8 +241,14 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-04T23:00:34+00:00",
+      "updatedAt": "2026-12-05T00:00:33+00:00",
       "stories": [
+        {
+          "title": "US F-16 goes down near Iran, pilot rescued by drone boat: Report",
+          "url": "https://www.defensenews.com/global/mideast-africa/2026/12/04/us-f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-report",
+          "publishedAt": "2026-12-04T23:58:22+00:00",
+          "source": "Defense News"
+        },
         {
           "title": "Machina plans new AI-powered robotics factory in Huntsville, with two more to follow",
           "url": "https://breakingdefense.com/2026/12/machina-plans-new-ai-powered-robotics-factory-in-huntsville-with-two-more-to-follow",
@@ -316,12 +322,6 @@
           "source": "Defense News"
         },
         {
-          "title": "Exoskeleton maker Edgerun close to sales to Ukraine and US, CEO says",
-          "url": "https://www.defensenews.com/industry/techwatch/2026/12/04/exoskeleton-maker-edgerun-close-to-sales-to-ukraine-and-us-ceo-says",
-          "publishedAt": "2026-12-04T14:00:13+00:00",
-          "source": "Defense News"
-        },
-        {
           "title": "Marine Corps issues edict on data domains and stewardship",
           "url": "https://defensescoop.com/2026/12/03/marine-corps-directive-data-domain-stewardship",
           "publishedAt": "2026-12-03T18:36:50+00:00",
@@ -338,7 +338,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-04T23:00:34+00:00",
+      "updatedAt": "2026-12-05T00:00:33+00:00",
       "stories": [
         {
           "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
@@ -435,7 +435,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-04T23:00:34+00:00",
+      "updatedAt": "2026-12-05T00:00:33+00:00",
       "stories": [
         {
           "title": "Inbolt 3D vision runs on Universal Robots’ Gen 7 controller",
@@ -531,7 +531,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-04T23:00:34+00:00",
+    "updatedAt": "2026-12-05T00:00:33+00:00",
     "stories": [
       {
         "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
@@ -579,10 +579,10 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "Machina plans new AI-powered robotics factory in Huntsville, with two more to follow",
-        "url": "https://breakingdefense.com/2026/12/machina-plans-new-ai-powered-robotics-factory-in-huntsville-with-two-more-to-follow",
-        "publishedAt": "2026-12-04T20:37:00+00:00",
-        "source": "Breaking Defense",
+        "title": "US F-16 goes down near Iran, pilot rescued by drone boat: Report",
+        "url": "https://www.defensenews.com/global/mideast-africa/2026/12/04/us-f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-report",
+        "publishedAt": "2026-12-04T23:58:22+00:00",
+        "source": "Defense News",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
         "bulletinRole": "lead"
@@ -615,9 +615,9 @@
         "bulletinRole": "noteworthy"
       },
       {
-        "title": "China tested a space-based interceptor: Report",
-        "url": "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report",
-        "publishedAt": "2026-12-04T20:06:30+00:00",
+        "title": "Machina plans new AI-powered robotics factory in Huntsville, with two more to follow",
+        "url": "https://breakingdefense.com/2026/12/machina-plans-new-ai-powered-robotics-factory-in-huntsville-with-two-more-to-follow",
+        "publishedAt": "2026-12-04T20:37:00+00:00",
         "source": "Breaking Defense",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
