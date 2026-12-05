@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-05T01:00:31+00:00",
+  "generatedAt": "2026-12-05T02:00:32+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-05T01:00:31+00:00",
+      "updatedAt": "2026-12-05T02:00:32+00:00",
       "stories": [
         {
           "title": "Sols 5091-5096: The Little Camera That Could",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-05T01:00:31+00:00",
+      "updatedAt": "2026-12-05T02:00:32+00:00",
       "stories": [
         {
           "title": "CSA issues RFP for CubeSat Mission 1 satellite bus",
@@ -180,7 +180,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-05T01:00:31+00:00",
+      "updatedAt": "2026-12-05T02:00:32+00:00",
       "stories": [
         {
           "title": "Advancing Canada's naval mine countermeasures capability through Canadian innovation",
@@ -241,8 +241,14 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-05T01:00:31+00:00",
+      "updatedAt": "2026-12-05T02:00:32+00:00",
       "stories": [
+        {
+          "title": "Trump uses Reagan forum speech to defend foreign policy record",
+          "url": "https://breakingdefense.com/2026/12/trump-uses-reagan-forum-speech-to-defend-foreign-policy-record",
+          "publishedAt": "2026-12-05T01:27:28+00:00",
+          "source": "Breaking Defense"
+        },
         {
           "title": "US F-16 goes down near Iran, pilot rescued by drone boat",
           "url": "https://www.defensenews.com/global/mideast-africa/2026/12/04/us-f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-report",
@@ -298,12 +304,6 @@
           "source": "DefenseScoop"
         },
         {
-          "title": "DIU, Space Force launch ‘Project Hydra’ to link ‘siloed’ space ground systems",
-          "url": "https://breakingdefense.com/2026/12/diu-space-force-launch-project-hydra-to-link-siloed-space-ground-systems",
-          "publishedAt": "2026-12-04T16:42:29+00:00",
-          "source": "Breaking Defense"
-        },
-        {
           "title": "Cyber experts call for accountability following Cloud One breach",
           "url": "https://defensescoop.com/2026/12/04/cyber-experts-call-for-accountability-following-cloud-one-breach",
           "publishedAt": "2026-12-04T20:05:56+00:00",
@@ -338,8 +338,14 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-05T01:00:31+00:00",
+      "updatedAt": "2026-12-05T02:00:32+00:00",
       "stories": [
+        {
+          "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+          "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
+          "publishedAt": "2026-12-05T01:29:08+00:00",
+          "source": "TechCrunch AI"
+        },
         {
           "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
           "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b",
@@ -369,12 +375,6 @@
           "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
           "publishedAt": "2026-12-04T10:00:00+00:00",
           "source": "The Rundown AI"
-        },
-        {
-          "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-          "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says",
-          "publishedAt": "2026-12-04T21:02:42+00:00",
-          "source": "TechCrunch AI"
         },
         {
           "title": "Cognition reaches $78B valuation just 3 months after hitting $48B (1 minute read)",
@@ -435,7 +435,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-05T01:00:31+00:00",
+      "updatedAt": "2026-12-05T02:00:32+00:00",
       "stories": [
         {
           "title": "Put the right intelligence in the right place",
@@ -531,21 +531,21 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-05T01:00:31+00:00",
+    "updatedAt": "2026-12-05T02:00:32+00:00",
     "stories": [
       {
-        "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-        "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b",
-        "publishedAt": "2026-12-05T00:14:47+00:00",
+        "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+        "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
+        "publishedAt": "2026-12-05T01:29:08+00:00",
         "source": "TechCrunch AI",
         "topicId": "artificial-intelligence",
         "topicName": "Artificial Intelligence",
         "bulletinRole": "lead"
       },
       {
-        "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-        "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips",
-        "publishedAt": "2026-12-04T22:07:35+00:00",
+        "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+        "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b",
+        "publishedAt": "2026-12-05T00:14:47+00:00",
         "source": "TechCrunch AI",
         "topicId": "artificial-intelligence",
         "topicName": "Artificial Intelligence",
@@ -579,10 +579,10 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "US F-16 goes down near Iran, pilot rescued by drone boat",
-        "url": "https://www.defensenews.com/global/mideast-africa/2026/12/04/us-f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-report",
-        "publishedAt": "2026-12-04T23:58:22+00:00",
-        "source": "Defense News",
+        "title": "Trump uses Reagan forum speech to defend foreign policy record",
+        "url": "https://breakingdefense.com/2026/12/trump-uses-reagan-forum-speech-to-defend-foreign-policy-record",
+        "publishedAt": "2026-12-05T01:27:28+00:00",
+        "source": "Breaking Defense",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
         "bulletinRole": "lead"
@@ -606,21 +606,21 @@
         "bulletinRole": "noteworthy"
       },
       {
+        "title": "US F-16 goes down near Iran, pilot rescued by drone boat",
+        "url": "https://www.defensenews.com/global/mideast-africa/2026/12/04/us-f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-report",
+        "publishedAt": "2026-12-04T23:58:22+00:00",
+        "source": "Defense News",
+        "topicId": "international-defence-technology",
+        "topicName": "International Defence Technology",
+        "bulletinRole": "noteworthy"
+      },
+      {
         "title": "Honeywell Carleton University partnership targets HAPS and 6G research",
         "url": "https://spaceq.ca/honeywell-carleton-university-partnership-haps",
         "publishedAt": "2026-12-04T12:23:00+00:00",
         "source": "SpaceQ",
         "topicId": "canadian-space",
         "topicName": "Canadian Space",
-        "bulletinRole": "noteworthy"
-      },
-      {
-        "title": "Machina plans new AI-powered robotics factory in Huntsville, with two more to follow",
-        "url": "https://breakingdefense.com/2026/12/machina-plans-new-ai-powered-robotics-factory-in-huntsville-with-two-more-to-follow",
-        "publishedAt": "2026-12-04T20:37:00+00:00",
-        "source": "Breaking Defense",
-        "topicId": "international-defence-technology",
-        "topicName": "International Defence Technology",
         "bulletinRole": "noteworthy"
       }
     ]
