@@ -1,11 +1,17 @@
 {
-  "generatedAt": "2026-12-05T05:00:29+00:00",
+  "generatedAt": "2026-12-05T06:00:34+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-05T05:00:29+00:00",
+      "updatedAt": "2026-12-05T06:00:34+00:00",
       "stories": [
+        {
+          "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
+          "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2",
+          "publishedAt": "2026-12-05T05:05:00+00:00",
+          "source": "NASA"
+        },
         {
           "title": "Sols 5091-5096: The Little Camera That Could",
           "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could",
@@ -46,12 +52,6 @@
           "title": "NASA, Italy to Provide Update on Moon Base Plans",
           "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans",
           "publishedAt": "2026-12-04T15:22:27+00:00",
-          "source": "NASA"
-        },
-        {
-          "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
-          "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions",
-          "publishedAt": "2026-12-04T15:01:22+00:00",
           "source": "NASA"
         },
         {
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-05T05:00:29+00:00",
+      "updatedAt": "2026-12-05T06:00:34+00:00",
       "stories": [
         {
           "title": "CSA issues RFP for CubeSat Mission 1 satellite bus",
@@ -180,7 +180,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-05T05:00:29+00:00",
+      "updatedAt": "2026-12-05T06:00:34+00:00",
       "stories": [
         {
           "title": "Advancing Canada's naval mine countermeasures capability through Canadian innovation",
@@ -241,7 +241,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-05T05:00:29+00:00",
+      "updatedAt": "2026-12-05T06:00:34+00:00",
       "stories": [
         {
           "title": "Trump uses Reagan forum speech to defend foreign policy record",
@@ -338,7 +338,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-05T05:00:29+00:00",
+      "updatedAt": "2026-12-05T06:00:34+00:00",
       "stories": [
         {
           "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
@@ -435,7 +435,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-05T05:00:29+00:00",
+      "updatedAt": "2026-12-05T06:00:34+00:00",
       "stories": [
         {
           "title": "Put the right intelligence in the right place",
@@ -531,7 +531,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-05T05:00:29+00:00",
+    "updatedAt": "2026-12-05T06:00:34+00:00",
     "stories": [
       {
         "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
@@ -561,9 +561,9 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "Sols 5091-5096: The Little Camera That Could",
-        "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could",
-        "publishedAt": "2026-12-05T00:20:06+00:00",
+        "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
+        "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2",
+        "publishedAt": "2026-12-05T05:05:00+00:00",
         "source": "NASA",
         "topicId": "international-space",
         "topicName": "International Space",
