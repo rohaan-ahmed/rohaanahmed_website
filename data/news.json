@@ -1,11 +1,17 @@
 {
-  "generatedAt": "2026-12-06T11:00:31+00:00",
+  "generatedAt": "2026-12-06T12:00:35+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-06T11:00:31+00:00",
+      "updatedAt": "2026-12-06T12:00:35+00:00",
       "stories": [
+        {
+          "title": "Do black holes destroy information?",
+          "url": "https://www.space.com/astronomy/black-holes/do-black-holes-destroy-information",
+          "publishedAt": "2026-12-06T11:00:00+00:00",
+          "source": "Space.com"
+        },
         {
           "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
           "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind",
@@ -28,12 +34,6 @@
           "title": "Where do fast radio bursts come from?",
           "url": "https://www.space.com/astronomy/where-do-fast-radio-bursts-come-from",
           "publishedAt": "2026-12-05T15:00:00+00:00",
-          "source": "Space.com"
-        },
-        {
-          "title": "Hazy exoplanet atmospheres might fuel the chemistry of life, scientists say",
-          "url": "https://www.space.com/astronomy/exoplanets/hazy-exoplanet-atmospheres-might-fuel-the-chemistry-of-life-scientists-say",
-          "publishedAt": "2026-12-05T11:00:00+00:00",
           "source": "Space.com"
         },
         {
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-06T11:00:31+00:00",
+      "updatedAt": "2026-12-06T12:00:35+00:00",
       "stories": [
         {
           "title": "Weekly ISS update: Canadarm2 captures Cygnus XL cargo ship",
@@ -180,7 +180,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-06T11:00:31+00:00",
+      "updatedAt": "2026-12-06T12:00:35+00:00",
       "stories": [
         {
           "title": "Advancing Canada's naval mine countermeasures capability through Canadian innovation",
@@ -235,7 +235,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-06T11:00:31+00:00",
+      "updatedAt": "2026-12-06T12:00:35+00:00",
       "stories": [
         {
           "title": "What Trump, Hegseth and Vought said at Reagan, plus a check in on VC funding",
@@ -332,7 +332,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-06T11:00:31+00:00",
+      "updatedAt": "2026-12-06T12:00:35+00:00",
       "stories": [
         {
           "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
@@ -429,7 +429,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-06T11:00:31+00:00",
+      "updatedAt": "2026-12-06T12:00:35+00:00",
       "stories": [
         {
           "title": "How to choose the right perception for mobile robots",
@@ -525,7 +525,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-06T11:00:31+00:00",
+    "updatedAt": "2026-12-06T12:00:35+00:00",
     "stories": [
       {
         "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
@@ -555,10 +555,10 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
-        "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind",
-        "publishedAt": "2026-12-06T05:05:00+00:00",
-        "source": "NASA",
+        "title": "Do black holes destroy information?",
+        "url": "https://www.space.com/astronomy/black-holes/do-black-holes-destroy-information",
+        "publishedAt": "2026-12-06T11:00:00+00:00",
+        "source": "Space.com",
         "topicId": "international-space",
         "topicName": "International Space",
         "bulletinRole": "lead"
@@ -730,8 +730,8 @@
     }
   ],
   "warnings": [
-    "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
-    "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
-    "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
+    "Ottawa Citizen Defence Watch: 403 Client Error: Forbidden for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
+    "Vanguard: <unknown>:662:33: not well-formed (invalid token)",
+    "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News"
   ]
 }
