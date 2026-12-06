@@ -1,11 +1,17 @@
 {
-  "generatedAt": "2026-12-06T14:00:38+00:00",
+  "generatedAt": "2026-12-06T15:00:32+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-06T14:00:38+00:00",
+      "updatedAt": "2026-12-06T15:00:32+00:00",
       "stories": [
+        {
+          "title": "On this day in space! Dec. 6, 1998: Astronauts officially begin construction of the International Space Station",
+          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-6-2026",
+          "publishedAt": "2026-12-06T14:07:22+00:00",
+          "source": "Space.com"
+        },
         {
           "title": "Do black holes destroy information?",
           "url": "https://www.space.com/astronomy/black-holes/do-black-holes-destroy-information",
@@ -28,12 +34,6 @@
           "title": "On this day in space! Dec. 5, 2014: NASA's Orion spacecraft for the moon launches on 1st uncrewed test flight",
           "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-5-2026",
           "publishedAt": "2026-12-05T15:50:33+00:00",
-          "source": "Space.com"
-        },
-        {
-          "title": "Where do fast radio bursts come from?",
-          "url": "https://www.space.com/astronomy/where-do-fast-radio-bursts-come-from",
-          "publishedAt": "2026-12-05T15:00:00+00:00",
           "source": "Space.com"
         },
         {
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-06T14:00:38+00:00",
+      "updatedAt": "2026-12-06T15:00:32+00:00",
       "stories": [
         {
           "title": "Weekly ISS update: Canadarm2 captures Cygnus XL cargo ship",
@@ -180,7 +180,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-06T14:00:38+00:00",
+      "updatedAt": "2026-12-06T15:00:32+00:00",
       "stories": [
         {
           "title": "Advancing Canada's naval mine countermeasures capability through Canadian innovation",
@@ -229,7 +229,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-06T14:00:38+00:00",
+      "updatedAt": "2026-12-06T15:00:32+00:00",
       "stories": [
         {
           "title": "What Trump, Hegseth and Vought said at Reagan, plus a check in on VC funding",
@@ -326,7 +326,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-06T14:00:38+00:00",
+      "updatedAt": "2026-12-06T15:00:32+00:00",
       "stories": [
         {
           "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
@@ -423,7 +423,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-06T14:00:38+00:00",
+      "updatedAt": "2026-12-06T15:00:32+00:00",
       "stories": [
         {
           "title": "How to choose the right perception for mobile robots",
@@ -519,7 +519,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-06T14:00:38+00:00",
+    "updatedAt": "2026-12-06T15:00:32+00:00",
     "stories": [
       {
         "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
@@ -549,9 +549,9 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "Do black holes destroy information?",
-        "url": "https://www.space.com/astronomy/black-holes/do-black-holes-destroy-information",
-        "publishedAt": "2026-12-06T11:00:00+00:00",
+        "title": "On this day in space! Dec. 6, 1998: Astronauts officially begin construction of the International Space Station",
+        "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-6-2026",
+        "publishedAt": "2026-12-06T14:07:22+00:00",
         "source": "Space.com",
         "topicId": "international-space",
         "topicName": "International Space",
@@ -585,6 +585,15 @@
         "bulletinRole": "lead"
       },
       {
+        "title": "Do black holes destroy information?",
+        "url": "https://www.space.com/astronomy/black-holes/do-black-holes-destroy-information",
+        "publishedAt": "2026-12-06T11:00:00+00:00",
+        "source": "Space.com",
+        "topicId": "international-space",
+        "topicName": "International Space",
+        "bulletinRole": "noteworthy"
+      },
+      {
         "title": "Nidal Hasan executed by firing squad at Fort Hood",
         "url": "https://www.defensenews.com/video/2026/12/05/nidal-hasan-executed-by-firing-squad-at-fort-hood-2",
         "publishedAt": "2026-12-06T04:39:32+00:00",
@@ -600,15 +609,6 @@
         "source": "SpaceQ",
         "topicId": "canadian-space",
         "topicName": "Canadian Space",
-        "bulletinRole": "noteworthy"
-      },
-      {
-        "title": "GOP will have to take ‘piecemeal’ approach on scaling $1.5T budget mountain: Calvert",
-        "url": "https://breakingdefense.com/2026/12/gop-will-have-to-take-piecemeal-approach-on-scaling-1-5t-budget-mountain-calvert",
-        "publishedAt": "2026-12-06T02:05:28+00:00",
-        "source": "Breaking Defense",
-        "topicId": "international-defence-technology",
-        "topicName": "International Defence Technology",
         "bulletinRole": "noteworthy"
       }
     ]
@@ -724,7 +724,7 @@
     }
   ],
   "warnings": [
-    "Ottawa Citizen Defence Watch: 403 Client Error: Forbidden for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
+    "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
     "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
     "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
   ]
