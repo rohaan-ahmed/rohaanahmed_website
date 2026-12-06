@@ -1,11 +1,17 @@
 {
-  "generatedAt": "2026-12-06T15:00:32+00:00",
+  "generatedAt": "2026-12-06T16:00:31+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-06T15:00:32+00:00",
+      "updatedAt": "2026-12-06T16:00:31+00:00",
       "stories": [
+        {
+          "title": "'Star Trek VI: The Undiscovered Country' at 35: This Cold War allegory was a fitting send-off for the Enterprise crew",
+          "url": "https://www.space.com/entertainment/space-movies-shows/star-trek-vi-the-undiscovered-country-at-35-this-cold-war-allegory-was-a-fitting-send-off-for-the-enterprise-crew",
+          "publishedAt": "2026-12-06T15:00:00+00:00",
+          "source": "Space.com"
+        },
         {
           "title": "On this day in space! Dec. 6, 1998: Astronauts officially begin construction of the International Space Station",
           "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-6-2026",
@@ -28,12 +34,6 @@
           "title": "SpaceX launches classified spy satellites from California for US National Reconnaissance Office (video, photos)",
           "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos",
           "publishedAt": "2026-12-06T02:37:57+00:00",
-          "source": "Space.com"
-        },
-        {
-          "title": "On this day in space! Dec. 5, 2014: NASA's Orion spacecraft for the moon launches on 1st uncrewed test flight",
-          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-5-2026",
-          "publishedAt": "2026-12-05T15:50:33+00:00",
           "source": "Space.com"
         },
         {
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-06T15:00:32+00:00",
+      "updatedAt": "2026-12-06T16:00:31+00:00",
       "stories": [
         {
           "title": "Weekly ISS update: Canadarm2 captures Cygnus XL cargo ship",
@@ -180,7 +180,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-06T15:00:32+00:00",
+      "updatedAt": "2026-12-06T16:00:31+00:00",
       "stories": [
         {
           "title": "Advancing Canada's naval mine countermeasures capability through Canadian innovation",
@@ -217,19 +217,13 @@
           "url": "https://www.canada.ca/en/department-national-defence/news/2026/11/department-of-national-defence-marks-start-of-construction-on-new-ammunition-manufacturing-facility-in-st-thomas.html",
           "publishedAt": "2026-11-27T19:06:09+00:00",
           "source": "National Defence"
-        },
-        {
-          "title": "HMCS Corner Brook returns home following deployment to the Indo-Pacific and Arctic regions",
-          "url": "https://www.canada.ca/en/department-national-defence/news/2026/11/hmcs-corner-brook-returns-home-following-deployment-to-the-indo-pacific-and-arctic-regions.html",
-          "publishedAt": "2026-11-26T15:42:54+00:00",
-          "source": "National Defence"
         }
       ]
     },
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-06T15:00:32+00:00",
+      "updatedAt": "2026-12-06T16:00:31+00:00",
       "stories": [
         {
           "title": "What Trump, Hegseth and Vought said at Reagan, plus a check in on VC funding",
@@ -326,7 +320,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-06T15:00:32+00:00",
+      "updatedAt": "2026-12-06T16:00:31+00:00",
       "stories": [
         {
           "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
@@ -423,7 +417,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-06T15:00:32+00:00",
+      "updatedAt": "2026-12-06T16:00:31+00:00",
       "stories": [
         {
           "title": "How to choose the right perception for mobile robots",
@@ -519,7 +513,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-06T15:00:32+00:00",
+    "updatedAt": "2026-12-06T16:00:31+00:00",
     "stories": [
       {
         "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
@@ -549,9 +543,9 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "On this day in space! Dec. 6, 1998: Astronauts officially begin construction of the International Space Station",
-        "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-6-2026",
-        "publishedAt": "2026-12-06T14:07:22+00:00",
+        "title": "'Star Trek VI: The Undiscovered Country' at 35: This Cold War allegory was a fitting send-off for the Enterprise crew",
+        "url": "https://www.space.com/entertainment/space-movies-shows/star-trek-vi-the-undiscovered-country-at-35-this-cold-war-allegory-was-a-fitting-send-off-for-the-enterprise-crew",
+        "publishedAt": "2026-12-06T15:00:00+00:00",
         "source": "Space.com",
         "topicId": "international-space",
         "topicName": "International Space",
@@ -585,6 +579,15 @@
         "bulletinRole": "lead"
       },
       {
+        "title": "On this day in space! Dec. 6, 1998: Astronauts officially begin construction of the International Space Station",
+        "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-6-2026",
+        "publishedAt": "2026-12-06T14:07:22+00:00",
+        "source": "Space.com",
+        "topicId": "international-space",
+        "topicName": "International Space",
+        "bulletinRole": "noteworthy"
+      },
+      {
         "title": "Do black holes destroy information?",
         "url": "https://www.space.com/astronomy/black-holes/do-black-holes-destroy-information",
         "publishedAt": "2026-12-06T11:00:00+00:00",
@@ -600,15 +603,6 @@
         "source": "Defense News",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
-        "bulletinRole": "noteworthy"
-      },
-      {
-        "title": "Calian falls on quarterly profit drop as space index rises 2.4 per cent",
-        "url": "https://spaceq.ca/the-weekly-close-december-4-2026",
-        "publishedAt": "2026-12-05T16:46:39+00:00",
-        "source": "SpaceQ",
-        "topicId": "canadian-space",
-        "topicName": "Canadian Space",
         "bulletinRole": "noteworthy"
       }
     ]
