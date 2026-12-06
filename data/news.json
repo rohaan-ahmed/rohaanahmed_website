@@ -1,11 +1,17 @@
 {
-  "generatedAt": "2026-12-06T02:00:30+00:00",
+  "generatedAt": "2026-12-06T03:00:32+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-06T02:00:30+00:00",
+      "updatedAt": "2026-12-06T03:00:32+00:00",
       "stories": [
+        {
+          "title": "SpaceX launches classified spy satellites from California for US National Reconnaissance Office (photos)",
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos",
+          "publishedAt": "2026-12-06T02:37:57+00:00",
+          "source": "Space.com"
+        },
         {
           "title": "On this day in space! Dec. 5, 2014: NASA's Orion spacecraft for the moon launches on 1st uncrewed test flight",
           "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-5-2026",
@@ -35,12 +41,6 @@
           "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could",
           "publishedAt": "2026-12-05T00:20:06+00:00",
           "source": "NASA"
-        },
-        {
-          "title": "How Brad Bird's 'Ray Gunn' blends Art Deco, film noir, jet packs, and laser guns to build the sci-fi megacity of Metropia (interview)",
-          "url": "https://www.space.com/entertainment/space-movies-shows/how-brad-birds-ray-gunn-blends-art-deco-film-noir-jet-packs-and-laser-guns-to-build-the-sci-fi-megacity-of-metropia-interview",
-          "publishedAt": "2026-12-04T22:00:00+00:00",
-          "source": "Space.com"
         },
         {
           "title": "Artemis III Crew Inspects Orion",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-06T02:00:30+00:00",
+      "updatedAt": "2026-12-06T03:00:32+00:00",
       "stories": [
         {
           "title": "Weekly ISS update: Canadarm2 captures Cygnus XL cargo ship",
@@ -180,7 +180,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-06T02:00:30+00:00",
+      "updatedAt": "2026-12-06T03:00:32+00:00",
       "stories": [
         {
           "title": "Advancing Canada's naval mine countermeasures capability through Canadian innovation",
@@ -235,8 +235,14 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-06T02:00:30+00:00",
+      "updatedAt": "2026-12-06T03:00:32+00:00",
       "stories": [
+        {
+          "title": "GOP will have to take ‘piecemeal’ approach on scaling $1.5T budget mountain: Calvert",
+          "url": "https://breakingdefense.com/2026/12/gop-will-have-to-take-piecemeal-approach-on-scaling-1-5t-budget-mountain-calvert",
+          "publishedAt": "2026-12-06T02:05:28+00:00",
+          "source": "Breaking Defense"
+        },
         {
           "title": "Hegseth calls $1.5T ask an ‘absolute requirement’",
           "url": "https://breakingdefense.com/2026/12/hegseth-calls-1-5t-ask-an-absolute-requirement",
@@ -259,12 +265,6 @@
           "title": "Air Force, DIU pick seven contenders to replace Reaper in MMA program",
           "url": "https://breakingdefense.com/2026/12/air-force-diu-pick-seven-contenders-to-replace-reaper-in-mma-program",
           "publishedAt": "2026-12-05T20:20:15+00:00",
-          "source": "Breaking Defense"
-        },
-        {
-          "title": "Trump uses Reagan forum speech to defend foreign policy record",
-          "url": "https://breakingdefense.com/2026/12/trump-uses-reagan-forum-speech-to-defend-foreign-policy-record",
-          "publishedAt": "2026-12-05T01:27:28+00:00",
           "source": "Breaking Defense"
         },
         {
@@ -332,7 +332,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-06T02:00:30+00:00",
+      "updatedAt": "2026-12-06T03:00:32+00:00",
       "stories": [
         {
           "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
@@ -429,7 +429,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-06T02:00:30+00:00",
+      "updatedAt": "2026-12-06T03:00:32+00:00",
       "stories": [
         {
           "title": "How to choose the right perception for mobile robots",
@@ -525,7 +525,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-06T02:00:30+00:00",
+    "updatedAt": "2026-12-06T03:00:32+00:00",
     "stories": [
       {
         "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
@@ -555,9 +555,9 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "On this day in space! Dec. 5, 2014: NASA's Orion spacecraft for the moon launches on 1st uncrewed test flight",
-        "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-5-2026",
-        "publishedAt": "2026-12-05T15:50:33+00:00",
+        "title": "SpaceX launches classified spy satellites from California for US National Reconnaissance Office (photos)",
+        "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos",
+        "publishedAt": "2026-12-06T02:37:57+00:00",
         "source": "Space.com",
         "topicId": "international-space",
         "topicName": "International Space",
@@ -573,9 +573,9 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "Hegseth calls $1.5T ask an ‘absolute requirement’",
-        "url": "https://breakingdefense.com/2026/12/hegseth-calls-1-5t-ask-an-absolute-requirement",
-        "publishedAt": "2026-12-05T22:25:34+00:00",
+        "title": "GOP will have to take ‘piecemeal’ approach on scaling $1.5T budget mountain: Calvert",
+        "url": "https://breakingdefense.com/2026/12/gop-will-have-to-take-piecemeal-approach-on-scaling-1-5t-budget-mountain-calvert",
+        "publishedAt": "2026-12-06T02:05:28+00:00",
         "source": "Breaking Defense",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
@@ -600,18 +600,18 @@
         "bulletinRole": "noteworthy"
       },
       {
-        "title": "Laser focused: Caudle urges Pentagon-wide directed energy strategy",
-        "url": "https://breakingdefense.com/2026/12/laser-focused-caudle-urges-pentagon-wide-directed-energy-strategy",
-        "publishedAt": "2026-12-05T21:18:11+00:00",
+        "title": "Hegseth calls $1.5T ask an ‘absolute requirement’",
+        "url": "https://breakingdefense.com/2026/12/hegseth-calls-1-5t-ask-an-absolute-requirement",
+        "publishedAt": "2026-12-05T22:25:34+00:00",
         "source": "Breaking Defense",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
         "bulletinRole": "noteworthy"
       },
       {
-        "title": "OMB chief still wants $1.5T for defense, but Dems signal that’s ‘not realistic’",
-        "url": "https://breakingdefense.com/2026/12/omb-chief-still-wants-1-5t-for-defense-but-dems-signal-thats-not-realistic",
-        "publishedAt": "2026-12-05T20:41:44+00:00",
+        "title": "Laser focused: Caudle urges Pentagon-wide directed energy strategy",
+        "url": "https://breakingdefense.com/2026/12/laser-focused-caudle-urges-pentagon-wide-directed-energy-strategy",
+        "publishedAt": "2026-12-05T21:18:11+00:00",
         "source": "Breaking Defense",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
