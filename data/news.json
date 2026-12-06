@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-06T16:00:31+00:00",
+  "generatedAt": "2026-12-06T17:00:30+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-06T16:00:31+00:00",
+      "updatedAt": "2026-12-06T17:00:30+00:00",
       "stories": [
         {
           "title": "'Star Trek VI: The Undiscovered Country' at 35: This Cold War allegory was a fitting send-off for the Enterprise crew",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-06T16:00:31+00:00",
+      "updatedAt": "2026-12-06T17:00:30+00:00",
       "stories": [
         {
           "title": "Weekly ISS update: Canadarm2 captures Cygnus XL cargo ship",
@@ -180,7 +180,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-06T16:00:31+00:00",
+      "updatedAt": "2026-12-06T17:00:30+00:00",
       "stories": [
         {
           "title": "Advancing Canada's naval mine countermeasures capability through Canadian innovation",
@@ -223,7 +223,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-06T16:00:31+00:00",
+      "updatedAt": "2026-12-06T17:00:30+00:00",
       "stories": [
         {
           "title": "What Trump, Hegseth and Vought said at Reagan, plus a check in on VC funding",
@@ -320,8 +320,14 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-06T16:00:31+00:00",
+      "updatedAt": "2026-12-06T17:00:30+00:00",
       "stories": [
+        {
+          "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+          "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
+          "publishedAt": "2026-12-06T16:32:36+00:00",
+          "source": "TechCrunch AI"
+        },
         {
           "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
           "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
@@ -332,12 +338,6 @@
           "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
           "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts",
           "publishedAt": "2026-12-05T18:51:03+00:00",
-          "source": "TechCrunch AI"
-        },
-        {
-          "title": "Jensen Huang does not recall",
-          "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall",
-          "publishedAt": "2026-12-05T16:45:11+00:00",
           "source": "TechCrunch AI"
         },
         {
@@ -417,7 +417,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-06T16:00:31+00:00",
+      "updatedAt": "2026-12-06T17:00:30+00:00",
       "stories": [
         {
           "title": "How to choose the right perception for mobile robots",
@@ -513,21 +513,21 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-06T16:00:31+00:00",
+    "updatedAt": "2026-12-06T17:00:30+00:00",
     "stories": [
       {
-        "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-        "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
-        "publishedAt": "2026-12-05T20:22:40+00:00",
+        "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+        "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
+        "publishedAt": "2026-12-06T16:32:36+00:00",
         "source": "TechCrunch AI",
         "topicId": "artificial-intelligence",
         "topicName": "Artificial Intelligence",
         "bulletinRole": "lead"
       },
       {
-        "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-        "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts",
-        "publishedAt": "2026-12-05T18:51:03+00:00",
+        "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+        "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
+        "publishedAt": "2026-12-05T20:22:40+00:00",
         "source": "TechCrunch AI",
         "topicId": "artificial-intelligence",
         "topicName": "Artificial Intelligence",
