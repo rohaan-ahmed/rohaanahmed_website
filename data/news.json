@@ -1,11 +1,17 @@
 {
-  "generatedAt": "2026-12-07T11:00:34+00:00",
+  "generatedAt": "2026-12-07T11:26:41+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-07T11:00:34+00:00",
+      "updatedAt": "2026-12-07T11:26:41+00:00",
       "stories": [
+        {
+          "title": "NASA will release the 1st images from the Roman Space Telescope today: Watch it live",
+          "url": "https://www.space.com/astronomy/nasa-will-release-the-1st-images-from-the-roman-space-telescope-today-watch-it-live",
+          "publishedAt": "2026-12-07T11:00:00+00:00",
+          "source": "Space.com"
+        },
         {
           "title": "APOD: 2026 December 7 – Deep Andromeda",
           "url": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda",
@@ -41,12 +47,6 @@
           "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind",
           "publishedAt": "2026-12-06T05:05:00+00:00",
           "source": "NASA"
-        },
-        {
-          "title": "SpaceX launches classified spy satellites from California for US National Reconnaissance Office (video, photos)",
-          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos",
-          "publishedAt": "2026-12-06T02:37:57+00:00",
-          "source": "Space.com"
         },
         {
           "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-07T11:00:34+00:00",
+      "updatedAt": "2026-12-07T11:26:41+00:00",
       "stories": [
         {
           "title": "Weekly ISS update: Canadarm2 captures Cygnus XL cargo ship",
@@ -180,8 +180,14 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-07T11:00:34+00:00",
+      "updatedAt": "2026-12-07T11:26:41+00:00",
       "stories": [
+        {
+          "title": "Canadian Armed Forces concludes Operation KOBOLD, Canada’s contribution to NATO mission in Kosovo",
+          "url": "https://www.canada.ca/en/department-national-defence/news/2026/12/canadian-armed-forces-concludes-operation-kobold-canadas-contribution-to-nato-mission-in-kosovo.html",
+          "publishedAt": "2026-12-07T11:00:00+00:00",
+          "source": "National Defence"
+        },
         {
           "title": "Advancing Canada's naval mine countermeasures capability through Canadian innovation",
           "url": "https://www.canada.ca/en/department-national-defence/news/2026/12/advancing-canadas-naval-mine-countermeasures-capability-through-canadian-innovation.html",
@@ -223,7 +229,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-07T11:00:34+00:00",
+      "updatedAt": "2026-12-07T11:26:41+00:00",
       "stories": [
         {
           "title": "Global arms-industry revenue climbs to record in 2025, SIPRI reports",
@@ -320,8 +326,20 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-07T11:00:34+00:00",
+      "updatedAt": "2026-12-07T11:26:41+00:00",
       "stories": [
+        {
+          "title": "Report: NSA quietly policing frontier AI",
+          "url": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models",
+          "publishedAt": "2026-12-07T11:00:00+00:00",
+          "source": "The Rundown AI"
+        },
+        {
+          "title": "Anthropic matches OpenAI in sharing guarded AI data",
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+          "publishedAt": "2026-12-07T11:00:00+00:00",
+          "source": "The Rundown AI"
+        },
         {
           "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
           "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation",
@@ -399,25 +417,13 @@
           "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
           "publishedAt": "2026-12-03T10:00:00+00:00",
           "source": "The Rundown AI"
-        },
-        {
-          "title": "Amazon goes open-weight with fast, cheap Ergo",
-          "url": "https://www.aboutamazon.com/amazon-ergo",
-          "publishedAt": "2026-12-02T10:00:00+00:00",
-          "source": "The Rundown AI"
-        },
-        {
-          "title": "Meta’s Charm goes on sale through Muse",
-          "url": "https://www.meta.com/muse-charm?srsltid=AY6E9607BJE087RxzXSU3xDJ93Y2g8ga7RtrpzHgfzQ1QTFOdN9UNZz9",
-          "publishedAt": "2026-12-02T10:00:00+00:00",
-          "source": "The Rundown AI"
         }
       ]
     },
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-07T11:00:34+00:00",
+      "updatedAt": "2026-12-07T11:26:41+00:00",
       "stories": [
         {
           "title": "How to choose the right perception for mobile robots",
@@ -513,22 +519,22 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-07T11:00:34+00:00",
+    "updatedAt": "2026-12-07T11:26:41+00:00",
     "stories": [
       {
-        "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-        "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation",
-        "publishedAt": "2026-12-06T21:42:49+00:00",
-        "source": "TechCrunch AI",
+        "title": "Report: NSA quietly policing frontier AI",
+        "url": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models",
+        "publishedAt": "2026-12-07T11:00:00+00:00",
+        "source": "The Rundown AI",
         "topicId": "artificial-intelligence",
         "topicName": "Artificial Intelligence",
         "bulletinRole": "lead"
       },
       {
-        "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
-        "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing",
-        "publishedAt": "2026-12-06T21:03:40+00:00",
-        "source": "TechCrunch AI",
+        "title": "Anthropic matches OpenAI in sharing guarded AI data",
+        "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+        "publishedAt": "2026-12-07T11:00:00+00:00",
+        "source": "The Rundown AI",
         "topicId": "artificial-intelligence",
         "topicName": "Artificial Intelligence",
         "bulletinRole": "lead"
@@ -543,18 +549,18 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "APOD: 2026 December 7 – Deep Andromeda",
-        "url": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda",
-        "publishedAt": "2026-12-07T05:05:00+00:00",
-        "source": "NASA",
+        "title": "NASA will release the 1st images from the Roman Space Telescope today: Watch it live",
+        "url": "https://www.space.com/astronomy/nasa-will-release-the-1st-images-from-the-roman-space-telescope-today-watch-it-live",
+        "publishedAt": "2026-12-07T11:00:00+00:00",
+        "source": "Space.com",
         "topicId": "international-space",
         "topicName": "International Space",
         "bulletinRole": "lead"
       },
       {
-        "title": "Advancing Canada's naval mine countermeasures capability through Canadian innovation",
-        "url": "https://www.canada.ca/en/department-national-defence/news/2026/12/advancing-canadas-naval-mine-countermeasures-capability-through-canadian-innovation.html",
-        "publishedAt": "2026-12-04T14:33:40+00:00",
+        "title": "Canadian Armed Forces concludes Operation KOBOLD, Canada’s contribution to NATO mission in Kosovo",
+        "url": "https://www.canada.ca/en/department-national-defence/news/2026/12/canadian-armed-forces-concludes-operation-kobold-canadas-contribution-to-nato-mission-in-kosovo.html",
+        "publishedAt": "2026-12-07T11:00:00+00:00",
         "source": "National Defence",
         "topicId": "canadian-defence",
         "topicName": "Canadian Defence",
@@ -579,6 +585,15 @@
         "bulletinRole": "lead"
       },
       {
+        "title": "APOD: 2026 December 7 – Deep Andromeda",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda",
+        "publishedAt": "2026-12-07T05:05:00+00:00",
+        "source": "NASA",
+        "topicId": "international-space",
+        "topicName": "International Space",
+        "bulletinRole": "noteworthy"
+      },
+      {
         "title": "A Greener Anatahan",
         "url": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan",
         "publishedAt": "2026-12-07T05:00:00+00:00",
@@ -588,21 +603,12 @@
         "bulletinRole": "noteworthy"
       },
       {
-        "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-        "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes",
-        "publishedAt": "2026-12-06T20:29:22+00:00",
+        "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+        "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation",
+        "publishedAt": "2026-12-06T21:42:49+00:00",
         "source": "TechCrunch AI",
         "topicId": "artificial-intelligence",
         "topicName": "Artificial Intelligence",
-        "bulletinRole": "noteworthy"
-      },
-      {
-        "title": "'Star Trek VI: The Undiscovered Country' at 35: This Cold War allegory was a fitting send-off for the Enterprise crew",
-        "url": "https://www.space.com/entertainment/space-movies-shows/star-trek-vi-the-undiscovered-country-at-35-this-cold-war-allegory-was-a-fitting-send-off-for-the-enterprise-crew",
-        "publishedAt": "2026-12-06T15:00:00+00:00",
-        "source": "Space.com",
-        "topicId": "international-space",
-        "topicName": "International Space",
         "bulletinRole": "noteworthy"
       }
     ]
