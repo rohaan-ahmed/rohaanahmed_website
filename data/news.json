@@ -1,11 +1,17 @@
 {
-  "generatedAt": "2026-12-08T14:00:35+00:00",
+  "generatedAt": "2026-12-08T15:00:37+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-08T14:00:35+00:00",
+      "updatedAt": "2026-12-08T15:00:37+00:00",
       "stories": [
+        {
+          "title": "Future NASA missions face safety and success risks after Goddard cuts, report says",
+          "url": "https://www.space.com/space-exploration/future-nasa-missions-face-safety-and-success-risks-after-goddard-cuts-report-says",
+          "publishedAt": "2026-12-08T14:00:00+00:00",
+          "source": "Space.com"
+        },
         {
           "title": "James Webb Space Telescope reveals how the universe's most hellish worlds are made",
           "url": "https://www.space.com/astronomy/exoplanets/james-webb-space-telescope-reveals-how-the-universes-most-hellish-worlds-are-made",
@@ -35,12 +41,6 @@
           "url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed",
           "publishedAt": "2026-12-07T23:12:16+00:00",
           "source": "NASA"
-        },
-        {
-          "title": "On this day in space! Dec. 7, 1972: NASA launches Apollo 17 astronauts on the last crewed flight to the moon of the 20th century",
-          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-7-2026",
-          "publishedAt": "2026-12-07T22:09:30+00:00",
-          "source": "Space.com"
         },
         {
           "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
@@ -101,13 +101,19 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-08T14:00:35+00:00",
+      "updatedAt": "2026-12-08T15:00:37+00:00",
       "stories": [
         {
           "title": "Canadensys cryovac facility now testing lunar hardware",
           "url": "https://spaceq.ca/canadensys-cryovac-facility-lunar-hardware",
           "publishedAt": "2026-12-08T12:06:00+00:00",
           "source": "SpaceQ"
+        },
+        {
+          "title": "Canadian Space Agency astronaut Joshua Kutryk connects with students across Canada",
+          "url": "https://www.canada.ca/en/space-agency/news/2026/12/canadian-space-agency-astronaut-joshua-kutryk-connects-with-students-across-canada.html",
+          "publishedAt": "2026-12-08T14:25:08+00:00",
+          "source": "Canadian Space Agency"
         },
         {
           "title": "Hadfield tells MPs to pass the Canadian Space Launch Act now",
@@ -180,8 +186,14 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-08T14:00:35+00:00",
+      "updatedAt": "2026-12-08T15:00:37+00:00",
       "stories": [
+        {
+          "title": "Minister of National Defence presents strategic roadmap for defence infrastructure investments in Canada’s North",
+          "url": "https://www.canada.ca/en/department-national-defence/news/2026/12/minister-of-national-defence-presents-strategic-roadmap-for-defence-infrastructure-investments-in-canadas-north.html",
+          "publishedAt": "2026-12-08T13:38:13+00:00",
+          "source": "National Defence"
+        },
         {
           "title": "Statement from the Canadian Forces Provost Marshal",
           "url": "https://www.canada.ca/en/department-national-defence/news/2026/12/statement-from-the-canadian-forces-provost-marshal1.html",
@@ -223,8 +235,14 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-08T14:00:35+00:00",
+      "updatedAt": "2026-12-08T15:00:37+00:00",
       "stories": [
+        {
+          "title": "To expand defense capabilities by 2035, Gulf nations should look inward: Report",
+          "url": "https://breakingdefense.com/2026/12/to-expand-defense-capabilities-by-2035-gulf-nations-should-look-inward-report",
+          "publishedAt": "2026-12-08T13:59:11+00:00",
+          "source": "Breaking Defense"
+        },
         {
           "title": "Army tests AI targeting system to down drones in CENTCOM",
           "url": "https://breakingdefense.com/2026/12/army-tests-ai-targeting-system-to-down-drones-in-centcom",
@@ -259,12 +277,6 @@
           "title": "New Swedish cabinet sticking to Ukraine support, own military expansion: Official",
           "url": "https://breakingdefense.com/2026/12/new-swedish-cabinet-sticking-to-ukraine-support-own-military-expansion-official",
           "publishedAt": "2026-12-07T18:14:41+00:00",
-          "source": "Breaking Defense"
-        },
-        {
-          "title": "Beyond humanoids: China’s military robotics ambitions",
-          "url": "https://breakingdefense.com/2026/12/beyond-humanoids-chinas-military-robotics-ambitions",
-          "publishedAt": "2026-12-07T17:29:32+00:00",
           "source": "Breaking Defense"
         },
         {
@@ -320,7 +332,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-08T14:00:35+00:00",
+      "updatedAt": "2026-12-08T15:00:37+00:00",
       "stories": [
         {
           "title": "Real-time AI avatar goes viral across the Internet",
@@ -347,6 +359,42 @@
           "source": "TechCrunch AI"
         },
         {
+          "title": "OpenAI routes some Codex users to GPT 6.3 Astra (3 minute read)",
+          "url": "https://www.testingcatalog.com/openai-routes-some-codex-users-to-gpt-6-3-astra",
+          "publishedAt": "2026-12-08T00:00:00+00:00",
+          "source": "TLDR AI"
+        },
+        {
+          "title": "Cohere Transcribe 2 (6 minute read)",
+          "url": "https://cohere.com/blog/transcribe-2",
+          "publishedAt": "2026-12-08T00:00:00+00:00",
+          "source": "TLDR AI"
+        },
+        {
+          "title": "Grok Build Launches Multiplayer Agents (2 minute read)",
+          "url": "https://cursor.com/changelog/multiplayer-slack",
+          "publishedAt": "2026-12-08T00:00:00+00:00",
+          "source": "TLDR AI"
+        },
+        {
+          "title": "“Unverifiable” tasks won't stop AI progress (26 minute read)",
+          "url": "https://benjamintodd.org/p/verifiable-tasks",
+          "publishedAt": "2026-12-08T00:00:00+00:00",
+          "source": "TLDR AI"
+        },
+        {
+          "title": "Nine strange things Qwen4 did on one rented GPU (14 minute read)",
+          "url": "https://siddhantkhare.com/writing/nine-strange-things-qwen4-did",
+          "publishedAt": "2026-12-08T00:00:00+00:00",
+          "source": "TLDR AI"
+        },
+        {
+          "title": "Copilot Fusion: #1 Among Coding Agents (9 minute read)",
+          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+          "publishedAt": "2026-12-08T00:00:00+00:00",
+          "source": "TLDR AI"
+        },
+        {
           "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
           "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents",
           "publishedAt": "2026-12-08T11:00:00+00:00",
@@ -371,42 +419,6 @@
           "source": "The Rundown AI"
         },
         {
-          "title": "OpenAI and Anthropic Joint Statement on Cryptography (2 minute read)",
-          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-          "publishedAt": "2026-12-07T00:00:00+00:00",
-          "source": "TLDR AI"
-        },
-        {
-          "title": "Gemini 4 Neon pushes usage to ‘all-time highs,' Sundar Pichai says (1 minute read)",
-          "url": "https://9to5google.com/2026/12/04/gemini-4-neon-pushes-usage-to-all-time-highs-sundar-pichai-says",
-          "publishedAt": "2026-12-07T00:00:00+00:00",
-          "source": "TLDR AI"
-        },
-        {
-          "title": "Benchmarking the benchmarks (37 minute read)",
-          "url": "https://fidian.ai/blog/benchmarking-the-benchmarks",
-          "publishedAt": "2026-12-07T00:00:00+00:00",
-          "source": "TLDR AI"
-        },
-        {
-          "title": "Inference Routing (30 minute read)",
-          "url": "https://ss.ekzhang.com/p/inference-routing",
-          "publishedAt": "2026-12-07T00:00:00+00:00",
-          "source": "TLDR AI"
-        },
-        {
-          "title": "Google DeepMind's Formal Papers (GitHub Repo)",
-          "url": "https://github.com/google-deepmind/formal-papers",
-          "publishedAt": "2026-12-07T00:00:00+00:00",
-          "source": "TLDR AI"
-        },
-        {
-          "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses (12 minute read)",
-          "url": "https://microsoft.github.io/FreeHand",
-          "publishedAt": "2026-12-07T00:00:00+00:00",
-          "source": "TLDR AI"
-        },
-        {
           "title": "Big Tech sounds encryption alarm after AI discoveries",
           "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
           "publishedAt": "2026-12-04T10:00:00+00:00",
@@ -417,7 +429,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-08T14:00:35+00:00",
+      "updatedAt": "2026-12-08T15:00:37+00:00",
       "stories": [
         {
           "title": "Russia Wants to Protect Its Data Centers from Drone Attacks",
@@ -513,7 +525,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-08T14:00:35+00:00",
+    "updatedAt": "2026-12-08T15:00:37+00:00",
     "stories": [
       {
         "title": "Real-time AI avatar goes viral across the Internet",
@@ -543,27 +555,27 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "James Webb Space Telescope reveals how the universe's most hellish worlds are made",
-        "url": "https://www.space.com/astronomy/exoplanets/james-webb-space-telescope-reveals-how-the-universes-most-hellish-worlds-are-made",
-        "publishedAt": "2026-12-08T13:00:00+00:00",
+        "title": "Future NASA missions face safety and success risks after Goddard cuts, report says",
+        "url": "https://www.space.com/space-exploration/future-nasa-missions-face-safety-and-success-risks-after-goddard-cuts-report-says",
+        "publishedAt": "2026-12-08T14:00:00+00:00",
         "source": "Space.com",
         "topicId": "international-space",
         "topicName": "International Space",
         "bulletinRole": "lead"
       },
       {
-        "title": "Statement from the Canadian Forces Provost Marshal",
-        "url": "https://www.canada.ca/en/department-national-defence/news/2026/12/statement-from-the-canadian-forces-provost-marshal1.html",
-        "publishedAt": "2026-12-07T21:42:09+00:00",
+        "title": "Minister of National Defence presents strategic roadmap for defence infrastructure investments in Canada’s North",
+        "url": "https://www.canada.ca/en/department-national-defence/news/2026/12/minister-of-national-defence-presents-strategic-roadmap-for-defence-infrastructure-investments-in-canadas-north.html",
+        "publishedAt": "2026-12-08T13:38:13+00:00",
         "source": "National Defence",
         "topicId": "canadian-defence",
         "topicName": "Canadian Defence",
         "bulletinRole": "lead"
       },
       {
-        "title": "Army tests AI targeting system to down drones in CENTCOM",
-        "url": "https://breakingdefense.com/2026/12/army-tests-ai-targeting-system-to-down-drones-in-centcom",
-        "publishedAt": "2026-12-08T13:45:00+00:00",
+        "title": "To expand defense capabilities by 2035, Gulf nations should look inward: Report",
+        "url": "https://breakingdefense.com/2026/12/to-expand-defense-capabilities-by-2035-gulf-nations-should-look-inward-report",
+        "publishedAt": "2026-12-08T13:59:11+00:00",
         "source": "Breaking Defense",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
@@ -588,19 +600,19 @@
         "bulletinRole": "noteworthy"
       },
       {
-        "title": "Building space power together",
-        "url": "https://breakingdefense.com/2026/12/building-space-power-together",
-        "publishedAt": "2026-12-08T13:25:00+00:00",
+        "title": "Army tests AI targeting system to down drones in CENTCOM",
+        "url": "https://breakingdefense.com/2026/12/army-tests-ai-targeting-system-to-down-drones-in-centcom",
+        "publishedAt": "2026-12-08T13:45:00+00:00",
         "source": "Breaking Defense",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
         "bulletinRole": "noteworthy"
       },
       {
-        "title": "Germany restores Army air defense unit 14 years after disbanding the branch",
-        "url": "https://www.defensenews.com/global/europe/2026/12/08/germany-restores-army-air-defense-unit-14-years-after-disbanding-the-branch",
-        "publishedAt": "2026-12-08T12:34:01+00:00",
-        "source": "Defense News",
+        "title": "Building space power together",
+        "url": "https://breakingdefense.com/2026/12/building-space-power-together",
+        "publishedAt": "2026-12-08T13:25:00+00:00",
+        "source": "Breaking Defense",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
         "bulletinRole": "noteworthy"
@@ -718,8 +730,8 @@
     }
   ],
   "warnings": [
-    "Ottawa Citizen Defence Watch: 403 Client Error: Forbidden for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
-    "Vanguard: <unknown>:662:33: not well-formed (invalid token)",
-    "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News"
+    "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
+    "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
+    "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
   ]
 }
