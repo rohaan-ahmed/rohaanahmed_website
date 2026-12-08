@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-08T22:28:39+00:00",
+  "generatedAt": "2026-12-08T23:00:48+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-08T22:28:39+00:00",
+      "updatedAt": "2026-12-08T23:00:48+00:00",
       "stories": [
         {
           "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
@@ -31,6 +31,12 @@
           "source": "NASA"
         },
         {
+          "title": "December 2026 Satellite Puzzler",
+          "url": "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler",
+          "publishedAt": "2026-12-08T22:08:54+00:00",
+          "source": "NASA"
+        },
+        {
           "title": "Ripples in spacetime from black hole collisions fail to reveal the secrets of event horizons",
           "url": "https://www.space.com/astronomy/black-holes/ripples-in-spacetime-from-black-hole-collisions-fail-to-reveal-the-secrets-of-event-horizons",
           "publishedAt": "2026-12-08T21:00:00+00:00",
@@ -52,12 +58,6 @@
           "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
           "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon",
           "publishedAt": "2026-12-08T18:04:11+00:00",
-          "source": "NASA"
-        },
-        {
-          "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
-          "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge",
-          "publishedAt": "2026-12-08T18:00:51+00:00",
           "source": "NASA"
         },
         {
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-08T22:28:39+00:00",
+      "updatedAt": "2026-12-08T23:00:48+00:00",
       "stories": [
         {
           "title": "Canadarm3’s $1 billion contract shifts to the lunar surface",
@@ -186,7 +186,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-08T22:28:39+00:00",
+      "updatedAt": "2026-12-08T23:00:48+00:00",
       "stories": [
         {
           "title": "Minister of National Defence presents strategic roadmap for defence infrastructure investments in Canada’s North",
@@ -235,8 +235,14 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-08T22:28:39+00:00",
+      "updatedAt": "2026-12-08T23:00:48+00:00",
       "stories": [
+        {
+          "title": "US Air Force confirms space weapons testing amid China’s own acceleration",
+          "url": "https://www.defensenews.com/global/asia-pacific/2026/12/08/us-air-force-confirms-space-weapons-testing-amid-chinas-own-acceleration",
+          "publishedAt": "2026-12-08T22:29:40+00:00",
+          "source": "Defense News"
+        },
         {
           "title": "Advancing on all fronts: International weapons systems | Defense News Weekly Full Episode 12.8.26",
           "url": "https://www.defensenews.com/video/2026/12/08/advancing-on-all-fronts-international-weapons-systems-defense-news-weekly-full-episode-12-8-26",
@@ -304,12 +310,6 @@
           "source": "DefenseScoop"
         },
         {
-          "title": "Germany restores Army air defense unit 14 years after disbanding the branch",
-          "url": "https://www.defensenews.com/global/europe/2026/12/08/germany-restores-army-air-defense-unit-14-years-after-disbanding-the-branch",
-          "publishedAt": "2026-12-08T12:34:01+00:00",
-          "source": "Defense News"
-        },
-        {
           "title": "Walter Reed Army Institute of Research seeks to develop AI tool to screen for adjustment disorders among troops",
           "url": "https://defensescoop.com/2026/12/07/adjustment-disorder-military-service-members-ai",
           "publishedAt": "2026-12-07T22:44:13+00:00",
@@ -332,7 +332,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-08T22:28:39+00:00",
+      "updatedAt": "2026-12-08T23:00:48+00:00",
       "stories": [
         {
           "title": "Real-time AI avatar goes viral across the Internet",
@@ -429,7 +429,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-08T22:28:39+00:00",
+      "updatedAt": "2026-12-08T23:00:48+00:00",
       "stories": [
         {
           "title": "Burro’s mobile robots finding new fields of work",
@@ -525,7 +525,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-08T22:28:39+00:00",
+    "updatedAt": "2026-12-08T23:00:48+00:00",
     "stories": [
       {
         "title": "Real-time AI avatar goes viral across the Internet",
@@ -573,9 +573,9 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "Advancing on all fronts: International weapons systems | Defense News Weekly Full Episode 12.8.26",
-        "url": "https://www.defensenews.com/video/2026/12/08/advancing-on-all-fronts-international-weapons-systems-defense-news-weekly-full-episode-12-8-26",
-        "publishedAt": "2026-12-08T21:50:00+00:00",
+        "title": "US Air Force confirms space weapons testing amid China’s own acceleration",
+        "url": "https://www.defensenews.com/global/asia-pacific/2026/12/08/us-air-force-confirms-space-weapons-testing-amid-chinas-own-acceleration",
+        "publishedAt": "2026-12-08T22:29:40+00:00",
         "source": "Defense News",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
@@ -609,9 +609,9 @@
         "bulletinRole": "noteworthy"
       },
       {
-        "title": "Autonomous Black Hawk navigates, lands without assistance",
-        "url": "https://www.defensenews.com/industry/2026/12/08/autonomous-black-hawk-navigates-lands-without-assistance",
-        "publishedAt": "2026-12-08T21:28:35+00:00",
+        "title": "Advancing on all fronts: International weapons systems | Defense News Weekly Full Episode 12.8.26",
+        "url": "https://www.defensenews.com/video/2026/12/08/advancing-on-all-fronts-international-weapons-systems-defense-news-weekly-full-episode-12-8-26",
+        "publishedAt": "2026-12-08T21:50:00+00:00",
         "source": "Defense News",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
@@ -731,7 +731,7 @@
   ],
   "warnings": [
     "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
-    "Vanguard: <unknown>:662:33: not well-formed (invalid token)",
-    "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News"
+    "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
+    "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
   ]
 }
