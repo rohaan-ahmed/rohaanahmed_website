@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-08T22:00:32+00:00",
+  "generatedAt": "2026-12-08T22:28:39+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-08T22:00:32+00:00",
+      "updatedAt": "2026-12-08T22:28:39+00:00",
       "stories": [
         {
           "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
@@ -13,10 +13,22 @@
           "source": "SpaceNews"
         },
         {
+          "title": "On this day space! Dec. 8, 1990: NASA's Galileo probe to Jupiter flies by Earth (for the 1st time!) before heading on to the outer solar system",
+          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-8-2026",
+          "publishedAt": "2026-12-08T22:06:32+00:00",
+          "source": "Space.com"
+        },
+        {
           "title": "American satellites capture interior of China's mysterious Shenlong space plane (photos)",
           "url": "https://www.space.com/space-exploration/launches-spacecraft/american-satellites-capture-interior-of-chinas-mysterious-shenlong-space-plane-photos",
           "publishedAt": "2026-12-08T21:37:02+00:00",
           "source": "Space.com"
+        },
+        {
+          "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+          "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat",
+          "publishedAt": "2026-12-08T22:09:10+00:00",
+          "source": "NASA"
         },
         {
           "title": "Ripples in spacetime from black hole collisions fail to reveal the secrets of event horizons",
@@ -37,12 +49,6 @@
           "source": "NASA"
         },
         {
-          "title": "Earth's 'temporary moon' QQ8 drifts away from our planet into deep space",
-          "url": "https://www.space.com/astronomy/earth/earths-temporary-moon-qq8-drifts-away-from-our-planet-into-deep-space",
-          "publishedAt": "2026-12-08T20:00:00+00:00",
-          "source": "Space.com"
-        },
-        {
           "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
           "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon",
           "publishedAt": "2026-12-08T18:04:11+00:00",
@@ -52,12 +58,6 @@
           "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
           "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge",
           "publishedAt": "2026-12-08T18:00:51+00:00",
-          "source": "NASA"
-        },
-        {
-          "title": "NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region",
-          "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region",
-          "publishedAt": "2026-12-08T17:50:34+00:00",
           "source": "NASA"
         },
         {
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-08T22:00:32+00:00",
+      "updatedAt": "2026-12-08T22:28:39+00:00",
       "stories": [
         {
           "title": "Canadarm3’s $1 billion contract shifts to the lunar surface",
@@ -186,7 +186,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-08T22:00:32+00:00",
+      "updatedAt": "2026-12-08T22:28:39+00:00",
       "stories": [
         {
           "title": "Minister of National Defence presents strategic roadmap for defence infrastructure investments in Canada’s North",
@@ -235,7 +235,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-08T22:00:32+00:00",
+      "updatedAt": "2026-12-08T22:28:39+00:00",
       "stories": [
         {
           "title": "Advancing on all fronts: International weapons systems | Defense News Weekly Full Episode 12.8.26",
@@ -332,7 +332,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-08T22:00:32+00:00",
+      "updatedAt": "2026-12-08T22:28:39+00:00",
       "stories": [
         {
           "title": "Real-time AI avatar goes viral across the Internet",
@@ -429,7 +429,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-08T22:00:32+00:00",
+      "updatedAt": "2026-12-08T22:28:39+00:00",
       "stories": [
         {
           "title": "Burro’s mobile robots finding new fields of work",
@@ -525,7 +525,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-08T22:00:32+00:00",
+    "updatedAt": "2026-12-08T22:28:39+00:00",
     "stories": [
       {
         "title": "Real-time AI avatar goes viral across the Internet",
@@ -731,7 +731,7 @@
   ],
   "warnings": [
     "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
-    "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
-    "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
+    "Vanguard: <unknown>:662:33: not well-formed (invalid token)",
+    "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News"
   ]
 }
