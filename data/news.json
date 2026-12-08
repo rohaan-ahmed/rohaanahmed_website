@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-08T12:00:34+00:00",
+  "generatedAt": "2026-12-08T13:00:36+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-08T12:00:34+00:00",
+      "updatedAt": "2026-12-08T13:00:36+00:00",
       "stories": [
         {
           "title": "‘We have a working telescope’: NASA chief says the 1st Roman Space Telescope images are amazing — and a big relief",
@@ -101,8 +101,14 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-08T12:00:34+00:00",
+      "updatedAt": "2026-12-08T13:00:36+00:00",
       "stories": [
+        {
+          "title": "Canadensys cryovac facility now testing lunar hardware",
+          "url": "https://spaceq.ca/canadensys-cryovac-facility-lunar-hardware",
+          "publishedAt": "2026-12-08T12:06:00+00:00",
+          "source": "SpaceQ"
+        },
         {
           "title": "Hadfield tells MPs to pass the Canadian Space Launch Act now",
           "url": "https://spaceq.ca/canadian-space-launch-act-hadfield-tsb-committee",
@@ -158,12 +164,6 @@
           "source": "SpaceQ"
         },
         {
-          "title": "Kutryk tells Winnipeg students a Moon base will need to grow food",
-          "url": "https://spaceq.ca/joshua-kutryk-iss-call-winnipeg-students",
-          "publishedAt": "2026-12-03T16:18:32+00:00",
-          "source": "SpaceQ"
-        },
-        {
           "title": "Canadian youth connect with Canadian Space Agency astronaut through Let’s Talk Science nationwide contest",
           "url": "https://www.canada.ca/en/space-agency/news/2026/12/canadian-youth-connect-with-canadian-space-agency-astronaut-through-lets-talk-science-nationwide-contest.html",
           "publishedAt": "2026-12-02T18:36:27+00:00",
@@ -180,7 +180,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-08T12:00:34+00:00",
+      "updatedAt": "2026-12-08T13:00:36+00:00",
       "stories": [
         {
           "title": "Statement from the Canadian Forces Provost Marshal",
@@ -223,8 +223,14 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-08T12:00:34+00:00",
+      "updatedAt": "2026-12-08T13:00:36+00:00",
       "stories": [
+        {
+          "title": "Germany restores Army air defense unit 14 years after disbanding the branch",
+          "url": "https://www.defensenews.com/global/europe/2026/12/08/germany-restores-army-air-defense-unit-14-years-after-disbanding-the-branch",
+          "publishedAt": "2026-12-08T12:34:01+00:00",
+          "source": "Defense News"
+        },
         {
           "title": "As the space arms race speeds up, UN talks on preventing war in the heavens stall",
           "url": "https://breakingdefense.com/2026/12/as-the-space-arms-race-speeds-up-un-talks-on-preventing-war-in-the-heavens-stall",
@@ -280,12 +286,6 @@
           "source": "Defense News"
         },
         {
-          "title": "Tricare provider directories highly inaccurate | MOAA Headlines",
-          "url": "https://www.defensenews.com/video/2026/12/07/tricare-provider-directories-highly-inaccurate-moaa-headlines",
-          "publishedAt": "2026-12-07T15:45:00+00:00",
-          "source": "Defense News"
-        },
-        {
           "title": "EUCOM deputy commander: Hybrid attacks require ‘unified response’ from NATO allies",
           "url": "https://breakingdefense.com/2026/12/eucom-commander-hybrid-attacks-require-unified-response-from-nato-allies",
           "publishedAt": "2026-12-07T13:00:00+00:00",
@@ -320,7 +320,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-08T12:00:34+00:00",
+      "updatedAt": "2026-12-08T13:00:36+00:00",
       "stories": [
         {
           "title": "Real-time AI avatar goes viral across the Internet",
@@ -417,7 +417,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-08T12:00:34+00:00",
+      "updatedAt": "2026-12-08T13:00:36+00:00",
       "stories": [
         {
           "title": "AMD acquires robotics simulation developer Robotec.ai",
@@ -513,7 +513,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-08T12:00:34+00:00",
+    "updatedAt": "2026-12-08T13:00:36+00:00",
     "stories": [
       {
         "title": "Real-time AI avatar goes viral across the Internet",
@@ -534,9 +534,9 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "Hadfield tells MPs to pass the Canadian Space Launch Act now",
-        "url": "https://spaceq.ca/canadian-space-launch-act-hadfield-tsb-committee",
-        "publishedAt": "2026-12-07T20:21:28+00:00",
+        "title": "Canadensys cryovac facility now testing lunar hardware",
+        "url": "https://spaceq.ca/canadensys-cryovac-facility-lunar-hardware",
+        "publishedAt": "2026-12-08T12:06:00+00:00",
         "source": "SpaceQ",
         "topicId": "canadian-space",
         "topicName": "Canadian Space",
@@ -561,10 +561,10 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "As the space arms race speeds up, UN talks on preventing war in the heavens stall",
-        "url": "https://breakingdefense.com/2026/12/as-the-space-arms-race-speeds-up-un-talks-on-preventing-war-in-the-heavens-stall",
-        "publishedAt": "2026-12-07T20:51:43+00:00",
-        "source": "Breaking Defense",
+        "title": "Germany restores Army air defense unit 14 years after disbanding the branch",
+        "url": "https://www.defensenews.com/global/europe/2026/12/08/germany-restores-army-air-defense-unit-14-years-after-disbanding-the-branch",
+        "publishedAt": "2026-12-08T12:34:01+00:00",
+        "source": "Defense News",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
         "bulletinRole": "lead"
@@ -597,12 +597,12 @@
         "bulletinRole": "noteworthy"
       },
       {
-        "title": "APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope",
-        "url": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope",
-        "publishedAt": "2026-12-08T08:16:43+00:00",
-        "source": "NASA",
-        "topicId": "international-space",
-        "topicName": "International Space",
+        "title": "Hadfield tells MPs to pass the Canadian Space Launch Act now",
+        "url": "https://spaceq.ca/canadian-space-launch-act-hadfield-tsb-committee",
+        "publishedAt": "2026-12-07T20:21:28+00:00",
+        "source": "SpaceQ",
+        "topicId": "canadian-space",
+        "topicName": "Canadian Space",
         "bulletinRole": "noteworthy"
       }
     ]

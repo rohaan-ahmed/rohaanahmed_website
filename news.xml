@@ -5,16 +5,16 @@
     <link>https://rohaanahmed.com/news.html</link>
     <description>An automatically curated news feed built around my areas of interest</description>
     <language>en-ca</language>
-    <lastBuildDate>Tue, 08 Dec 2026 12:00:34 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 13:00:36 +0000</lastBuildDate>
     <atom:link href="https://rohaanahmed.com/news.xml" rel="self" type="application/rss+xml" />
     <item>
-      <guid isPermaLink="false">4eba6bcb45ed0d7f5835a7e3859148a1136a8e8abd7bb8ae079d471e6bdb6e9a</guid>
+      <guid isPermaLink="false">77b218086fb74902e1408d78a76f78832fa047d68a3afdffeb8911e96d47fe67</guid>
       <title>International Space (15 stories)</title>
       <link>https://rohaanahmed.com/news.html#topic-international-space</link>
-      <pubDate>Tue, 08 Dec 2026 12:00:34 +0000</pubDate>
+      <pubDate>Tue, 08 Dec 2026 13:00:36 +0000</pubDate>
       <category>International Space</category>
       <description>Topic: International Space
-Updated: 2026-12-08T12:00:34+00:00
+Updated: 2026-12-08T13:00:36+00:00
 Stories: 15</description>
       <ra:topicId>international-space</ra:topicId>
       <ra:topicName>International Space</ra:topicName>
@@ -48,7 +48,6 @@ Headline: ‘We have a working telescope’: NASA chief says the 1st Roman Space
       <guid isPermaLink="false">913f3455145486d9be63c4b2e2a6445f146cec53c801f67b9cb4b8d439e4f380</guid>
       <pubDate>Tue, 08 Dec 2026 08:16:43 +0000</pubDate>
       <category>International Space</category>
-      <category>Bulletin</category>
       <source url="https://www.nasa.gov/">NASA</source>
       <description>Topic: International Space
 Source: NASA
@@ -58,7 +57,6 @@ Headline: APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Teles
       <ra:topicName>International Space</ra:topicName>
       <ra:topicPosition>1</ra:topicPosition>
       <ra:storyPosition>2</ra:storyPosition>
-      <ra:bulletinPosition>10</ra:bulletinPosition>
       <ra:publishedAt>2026-12-08T08:16:43+00:00</ra:publishedAt>
       <ra:sourceName>NASA</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -311,18 +309,39 @@ Headline: Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enable
       <ra:kind>story</ra:kind>
     </item>
     <item>
-      <guid isPermaLink="false">c75d055c94f62cf9838352cc4bbf958ac1bbcb97e3855f91348d7c4e1f7eb23c</guid>
+      <guid isPermaLink="false">6df49a0d8b2ed6c3db1ce3db4ed99384e2327ad60524ad18b8682573f547a8ee</guid>
       <title>Canadian Space (12 stories)</title>
       <link>https://rohaanahmed.com/news.html#topic-canadian-space</link>
-      <pubDate>Tue, 08 Dec 2026 12:00:34 +0000</pubDate>
+      <pubDate>Tue, 08 Dec 2026 13:00:36 +0000</pubDate>
       <category>Canadian Space</category>
       <description>Topic: Canadian Space
-Updated: 2026-12-08T12:00:34+00:00
+Updated: 2026-12-08T13:00:36+00:00
 Stories: 12</description>
       <ra:topicId>canadian-space</ra:topicId>
       <ra:topicName>Canadian Space</ra:topicName>
       <ra:topicPosition>2</ra:topicPosition>
       <ra:kind>topic</ra:kind>
+    </item>
+    <item>
+      <title>Canadensys cryovac facility now testing lunar hardware</title>
+      <link>https://spaceq.ca/canadensys-cryovac-facility-lunar-hardware</link>
+      <guid isPermaLink="false">c51b1602767c7a4dea08feb52382d0871377c865897f423b35a0a75ab6bda189</guid>
+      <pubDate>Tue, 08 Dec 2026 12:06:00 +0000</pubDate>
+      <category>Canadian Space</category>
+      <category>Bulletin</category>
+      <source url="https://spaceq.ca/">SpaceQ</source>
+      <description>Topic: Canadian Space
+Source: SpaceQ
+Published: 2026-12-08T12:06:00+00:00
+Headline: Canadensys cryovac facility now testing lunar hardware</description>
+      <ra:topicId>canadian-space</ra:topicId>
+      <ra:topicName>Canadian Space</ra:topicName>
+      <ra:topicPosition>2</ra:topicPosition>
+      <ra:storyPosition>1</ra:storyPosition>
+      <ra:bulletinPosition>3</ra:bulletinPosition>
+      <ra:publishedAt>2026-12-08T12:06:00+00:00</ra:publishedAt>
+      <ra:sourceName>SpaceQ</ra:sourceName>
+      <ra:kind>story</ra:kind>
     </item>
     <item>
       <title>Hadfield tells MPs to pass the Canadian Space Launch Act now</title>
@@ -339,8 +358,8 @@ Headline: Hadfield tells MPs to pass the Canadian Space Launch Act now</descript
       <ra:topicId>canadian-space</ra:topicId>
       <ra:topicName>Canadian Space</ra:topicName>
       <ra:topicPosition>2</ra:topicPosition>
-      <ra:storyPosition>1</ra:storyPosition>
-      <ra:bulletinPosition>3</ra:bulletinPosition>
+      <ra:storyPosition>2</ra:storyPosition>
+      <ra:bulletinPosition>10</ra:bulletinPosition>
       <ra:publishedAt>2026-12-07T20:21:28+00:00</ra:publishedAt>
       <ra:sourceName>SpaceQ</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -359,7 +378,7 @@ Headline: Access to Space: The New Litmus Test for Sovereignty</description>
       <ra:topicId>canadian-space</ra:topicId>
       <ra:topicName>Canadian Space</ra:topicName>
       <ra:topicPosition>2</ra:topicPosition>
-      <ra:storyPosition>2</ra:storyPosition>
+      <ra:storyPosition>3</ra:storyPosition>
       <ra:publishedAt>2026-12-07T13:07:00+00:00</ra:publishedAt>
       <ra:sourceName>SpaceQ</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -378,7 +397,7 @@ Headline: In Defence of Canada briefing: Kepler’s $615 million and China’s o
       <ra:topicId>canadian-space</ra:topicId>
       <ra:topicName>Canadian Space</ra:topicName>
       <ra:topicPosition>2</ra:topicPosition>
-      <ra:storyPosition>3</ra:storyPosition>
+      <ra:storyPosition>4</ra:storyPosition>
       <ra:publishedAt>2026-12-07T12:05:00+00:00</ra:publishedAt>
       <ra:sourceName>SpaceQ</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -397,7 +416,7 @@ Headline: Weekly ISS update: Canadarm2 captures Cygnus XL cargo ship</descriptio
       <ra:topicId>canadian-space</ra:topicId>
       <ra:topicName>Canadian Space</ra:topicName>
       <ra:topicPosition>2</ra:topicPosition>
-      <ra:storyPosition>4</ra:storyPosition>
+      <ra:storyPosition>5</ra:storyPosition>
       <ra:publishedAt>2026-12-06T00:01:59+00:00</ra:publishedAt>
       <ra:sourceName>SpaceQ</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -416,7 +435,7 @@ Headline: Calian falls on quarterly profit drop as space index rises 2.4 per cen
       <ra:topicId>canadian-space</ra:topicId>
       <ra:topicName>Canadian Space</ra:topicName>
       <ra:topicPosition>2</ra:topicPosition>
-      <ra:storyPosition>5</ra:storyPosition>
+      <ra:storyPosition>6</ra:storyPosition>
       <ra:publishedAt>2026-12-05T16:46:39+00:00</ra:publishedAt>
       <ra:sourceName>SpaceQ</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -435,7 +454,7 @@ Headline: CSA issues RFP for CubeSat Mission 1 satellite bus</description>
       <ra:topicId>canadian-space</ra:topicId>
       <ra:topicName>Canadian Space</ra:topicName>
       <ra:topicPosition>2</ra:topicPosition>
-      <ra:storyPosition>6</ra:storyPosition>
+      <ra:storyPosition>7</ra:storyPosition>
       <ra:publishedAt>2026-12-04T19:43:02+00:00</ra:publishedAt>
       <ra:sourceName>SpaceQ</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -454,7 +473,7 @@ Headline: MDA CHORUS radar satellites launch on SpaceX Falcon 9</description>
       <ra:topicId>canadian-space</ra:topicId>
       <ra:topicName>Canadian Space</ra:topicName>
       <ra:topicPosition>2</ra:topicPosition>
-      <ra:storyPosition>7</ra:storyPosition>
+      <ra:storyPosition>8</ra:storyPosition>
       <ra:publishedAt>2026-12-04T16:13:39+00:00</ra:publishedAt>
       <ra:sourceName>SpaceQ</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -473,7 +492,7 @@ Headline: Honeywell Carleton University partnership targets HAPS and 6G research
       <ra:topicId>canadian-space</ra:topicId>
       <ra:topicName>Canadian Space</ra:topicName>
       <ra:topicPosition>2</ra:topicPosition>
-      <ra:storyPosition>8</ra:storyPosition>
+      <ra:storyPosition>9</ra:storyPosition>
       <ra:publishedAt>2026-12-04T12:23:00+00:00</ra:publishedAt>
       <ra:sourceName>SpaceQ</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -492,27 +511,8 @@ Headline: Telesat Government Solutions turns to retired Air Force generals for i
       <ra:topicId>canadian-space</ra:topicId>
       <ra:topicName>Canadian Space</ra:topicName>
       <ra:topicPosition>2</ra:topicPosition>
-      <ra:storyPosition>9</ra:storyPosition>
-      <ra:publishedAt>2026-12-03T19:13:46+00:00</ra:publishedAt>
-      <ra:sourceName>SpaceQ</ra:sourceName>
-      <ra:kind>story</ra:kind>
-    </item>
-    <item>
-      <title>Kutryk tells Winnipeg students a Moon base will need to grow food</title>
-      <link>https://spaceq.ca/joshua-kutryk-iss-call-winnipeg-students</link>
-      <guid isPermaLink="false">d654ea9305eef7714feb8a48a1bd047a8989e0558cb66e2e8498c57cfa7b9fda</guid>
-      <pubDate>Thu, 03 Dec 2026 16:18:32 +0000</pubDate>
-      <category>Canadian Space</category>
-      <source url="https://spaceq.ca/">SpaceQ</source>
-      <description>Topic: Canadian Space
-Source: SpaceQ
-Published: 2026-12-03T16:18:32+00:00
-Headline: Kutryk tells Winnipeg students a Moon base will need to grow food</description>
-      <ra:topicId>canadian-space</ra:topicId>
-      <ra:topicName>Canadian Space</ra:topicName>
-      <ra:topicPosition>2</ra:topicPosition>
       <ra:storyPosition>10</ra:storyPosition>
-      <ra:publishedAt>2026-12-03T16:18:32+00:00</ra:publishedAt>
+      <ra:publishedAt>2026-12-03T19:13:46+00:00</ra:publishedAt>
       <ra:sourceName>SpaceQ</ra:sourceName>
       <ra:kind>story</ra:kind>
     </item>
@@ -555,13 +555,13 @@ Headline: Space-to-Earth event in Winnipeg with CSA astronaut Joshua Kutryk</des
       <ra:kind>story</ra:kind>
     </item>
     <item>
-      <guid isPermaLink="false">b8f6a993e84925356f072a8616813cb26647f91e0b4538d6c637d5e8c5f8e815</guid>
+      <guid isPermaLink="false">cc612019ad00bd1f8757828626b34148feb12553bb7c2c4593598716674a7eee</guid>
       <title>Canadian Defence (6 stories)</title>
       <link>https://rohaanahmed.com/news.html#topic-canadian-defence</link>
-      <pubDate>Tue, 08 Dec 2026 12:00:34 +0000</pubDate>
+      <pubDate>Tue, 08 Dec 2026 13:00:36 +0000</pubDate>
       <category>Canadian Defence</category>
       <description>Topic: Canadian Defence
-Updated: 2026-12-08T12:00:34+00:00
+Updated: 2026-12-08T13:00:36+00:00
 Stories: 6</description>
       <ra:topicId>canadian-defence</ra:topicId>
       <ra:topicName>Canadian Defence</ra:topicName>
@@ -685,13 +685,13 @@ Headline: Minister McGuinty to give opening remarks at INCYBER Forum 2026 in Ott
       <ra:kind>story</ra:kind>
     </item>
     <item>
-      <guid isPermaLink="false">12aec2b7e2d945afd93f78a023500c0d8168f1e50dfbaa415eddb23fc0f025b7</guid>
+      <guid isPermaLink="false">5bdd58a11769256929191737bc0b04680a7249ec0c7c17068c90b8b2bd36a8f0</guid>
       <title>International Defence Technology (15 stories)</title>
       <link>https://rohaanahmed.com/news.html#topic-international-defence-technology</link>
-      <pubDate>Tue, 08 Dec 2026 12:00:34 +0000</pubDate>
+      <pubDate>Tue, 08 Dec 2026 13:00:36 +0000</pubDate>
       <category>International Defence Technology</category>
       <description>Topic: International Defence Technology
-Updated: 2026-12-08T12:00:34+00:00
+Updated: 2026-12-08T13:00:36+00:00
 Stories: 15</description>
       <ra:topicId>international-defence-technology</ra:topicId>
       <ra:topicName>International Defence Technology</ra:topicName>
@@ -699,12 +699,32 @@ Stories: 15</description>
       <ra:kind>topic</ra:kind>
     </item>
     <item>
+      <title>Germany restores Army air defense unit 14 years after disbanding the branch</title>
+      <link>https://www.defensenews.com/global/europe/2026/12/08/germany-restores-army-air-defense-unit-14-years-after-disbanding-the-branch</link>
+      <guid isPermaLink="false">47af1ede7945e51137f2f228ec91c3772889252c5c314dc7d96c501838ebe46a</guid>
+      <pubDate>Tue, 08 Dec 2026 12:34:01 +0000</pubDate>
+      <category>International Defence Technology</category>
+      <category>Bulletin</category>
+      <source url="https://www.defensenews.com/">Defense News</source>
+      <description>Topic: International Defence Technology
+Source: Defense News
+Published: 2026-12-08T12:34:01+00:00
+Headline: Germany restores Army air defense unit 14 years after disbanding the branch</description>
+      <ra:topicId>international-defence-technology</ra:topicId>
+      <ra:topicName>International Defence Technology</ra:topicName>
+      <ra:topicPosition>4</ra:topicPosition>
+      <ra:storyPosition>1</ra:storyPosition>
+      <ra:bulletinPosition>6</ra:bulletinPosition>
+      <ra:publishedAt>2026-12-08T12:34:01+00:00</ra:publishedAt>
+      <ra:sourceName>Defense News</ra:sourceName>
+      <ra:kind>story</ra:kind>
+    </item>
+    <item>
       <title>As the space arms race speeds up, UN talks on preventing war in the heavens stall</title>
       <link>https://breakingdefense.com/2026/12/as-the-space-arms-race-speeds-up-un-talks-on-preventing-war-in-the-heavens-stall</link>
       <guid isPermaLink="false">20464bb04cfacbf13dba815246a98a7050ec05c7754af79651e9a19cdab11de7</guid>
       <pubDate>Mon, 07 Dec 2026 20:51:43 +0000</pubDate>
       <category>International Defence Technology</category>
-      <category>Bulletin</category>
       <source url="https://breakingdefense.com/">Breaking Defense</source>
       <description>Topic: International Defence Technology
 Source: Breaking Defense
@@ -713,8 +733,7 @@ Headline: As the space arms race speeds up, UN talks on preventing war in the he
       <ra:topicId>international-defence-technology</ra:topicId>
       <ra:topicName>International Defence Technology</ra:topicName>
       <ra:topicPosition>4</ra:topicPosition>
-      <ra:storyPosition>1</ra:storyPosition>
-      <ra:bulletinPosition>6</ra:bulletinPosition>
+      <ra:storyPosition>2</ra:storyPosition>
       <ra:publishedAt>2026-12-07T20:51:43+00:00</ra:publishedAt>
       <ra:sourceName>Breaking Defense</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -733,7 +752,7 @@ Headline: Walter Reed Army Institute of Research seeks to develop AI tool to scr
       <ra:topicId>international-defence-technology</ra:topicId>
       <ra:topicName>International Defence Technology</ra:topicName>
       <ra:topicPosition>4</ra:topicPosition>
-      <ra:storyPosition>2</ra:storyPosition>
+      <ra:storyPosition>3</ra:storyPosition>
       <ra:publishedAt>2026-12-07T22:44:13+00:00</ra:publishedAt>
       <ra:sourceName>DefenseScoop</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -752,7 +771,7 @@ Headline: New Swedish cabinet sticking to Ukraine support, own military expansio
       <ra:topicId>international-defence-technology</ra:topicId>
       <ra:topicName>International Defence Technology</ra:topicName>
       <ra:topicPosition>4</ra:topicPosition>
-      <ra:storyPosition>3</ra:storyPosition>
+      <ra:storyPosition>4</ra:storyPosition>
       <ra:publishedAt>2026-12-07T18:14:41+00:00</ra:publishedAt>
       <ra:sourceName>Breaking Defense</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -771,7 +790,7 @@ Headline: Beyond humanoids: China’s military robotics ambitions</description>
       <ra:topicId>international-defence-technology</ra:topicId>
       <ra:topicName>International Defence Technology</ra:topicName>
       <ra:topicPosition>4</ra:topicPosition>
-      <ra:storyPosition>4</ra:storyPosition>
+      <ra:storyPosition>5</ra:storyPosition>
       <ra:publishedAt>2026-12-07T17:29:32+00:00</ra:publishedAt>
       <ra:sourceName>Breaking Defense</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -790,7 +809,7 @@ Headline: British Navy to launch Northrop’s ‘Talon’ combat drone from airc
       <ra:topicId>international-defence-technology</ra:topicId>
       <ra:topicName>International Defence Technology</ra:topicName>
       <ra:topicPosition>4</ra:topicPosition>
-      <ra:storyPosition>5</ra:storyPosition>
+      <ra:storyPosition>6</ra:storyPosition>
       <ra:publishedAt>2026-12-07T17:19:32+00:00</ra:publishedAt>
       <ra:sourceName>Defense News</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -809,7 +828,7 @@ Headline: Air Force, DIU usher MMA competition along with 7 new awards</descript
       <ra:topicId>international-defence-technology</ra:topicId>
       <ra:topicName>International Defence Technology</ra:topicName>
       <ra:topicPosition>4</ra:topicPosition>
-      <ra:storyPosition>6</ra:storyPosition>
+      <ra:storyPosition>7</ra:storyPosition>
       <ra:publishedAt>2026-12-07T20:01:16+00:00</ra:publishedAt>
       <ra:sourceName>DefenseScoop</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -828,7 +847,7 @@ Headline: Advancing on all fronts: International weapons systems | Defense News 
       <ra:topicId>international-defence-technology</ra:topicId>
       <ra:topicName>International Defence Technology</ra:topicName>
       <ra:topicPosition>4</ra:topicPosition>
-      <ra:storyPosition>7</ra:storyPosition>
+      <ra:storyPosition>8</ra:storyPosition>
       <ra:publishedAt>2026-12-07T15:50:23+00:00</ra:publishedAt>
       <ra:sourceName>Defense News</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -847,7 +866,7 @@ Headline: Arctic forces prep for high north border defense | Headlines</descript
       <ra:topicId>international-defence-technology</ra:topicId>
       <ra:topicName>International Defence Technology</ra:topicName>
       <ra:topicPosition>4</ra:topicPosition>
-      <ra:storyPosition>8</ra:storyPosition>
+      <ra:storyPosition>9</ra:storyPosition>
       <ra:publishedAt>2026-12-07T15:49:02+00:00</ra:publishedAt>
       <ra:sourceName>Defense News</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -866,27 +885,8 @@ Headline: Refining layered drone defense: commanders discuss how to ‘stop the 
       <ra:topicId>international-defence-technology</ra:topicId>
       <ra:topicName>International Defence Technology</ra:topicName>
       <ra:topicPosition>4</ra:topicPosition>
-      <ra:storyPosition>9</ra:storyPosition>
-      <ra:publishedAt>2026-12-07T15:46:59+00:00</ra:publishedAt>
-      <ra:sourceName>Defense News</ra:sourceName>
-      <ra:kind>story</ra:kind>
-    </item>
-    <item>
-      <title>Tricare provider directories highly inaccurate | MOAA Headlines</title>
-      <link>https://www.defensenews.com/video/2026/12/07/tricare-provider-directories-highly-inaccurate-moaa-headlines</link>
-      <guid isPermaLink="false">37a6af147238778724230c9ea66ced0795dc3b30eb9921c15efd003a2c6e1507</guid>
-      <pubDate>Mon, 07 Dec 2026 15:45:00 +0000</pubDate>
-      <category>International Defence Technology</category>
-      <source url="https://www.defensenews.com/">Defense News</source>
-      <description>Topic: International Defence Technology
-Source: Defense News
-Published: 2026-12-07T15:45:00+00:00
-Headline: Tricare provider directories highly inaccurate | MOAA Headlines</description>
-      <ra:topicId>international-defence-technology</ra:topicId>
-      <ra:topicName>International Defence Technology</ra:topicName>
-      <ra:topicPosition>4</ra:topicPosition>
       <ra:storyPosition>10</ra:storyPosition>
-      <ra:publishedAt>2026-12-07T15:45:00+00:00</ra:publishedAt>
+      <ra:publishedAt>2026-12-07T15:46:59+00:00</ra:publishedAt>
       <ra:sourceName>Defense News</ra:sourceName>
       <ra:kind>story</ra:kind>
     </item>
@@ -986,13 +986,13 @@ Headline: Cyber experts call for accountability following Cloud One breach</desc
       <ra:kind>story</ra:kind>
     </item>
     <item>
-      <guid isPermaLink="false">cc4f63d580f0f82780e8eaeb0c3d7401745578a1d312ab0ac3094c6eeab7d9b0</guid>
+      <guid isPermaLink="false">5c51d1d3c0a8120e7ca6f059c7724605f3a1639b9f91ad10b7660e0c34f989fa</guid>
       <title>Artificial Intelligence (15 stories)</title>
       <link>https://rohaanahmed.com/news.html#topic-artificial-intelligence</link>
-      <pubDate>Tue, 08 Dec 2026 12:00:34 +0000</pubDate>
+      <pubDate>Tue, 08 Dec 2026 13:00:36 +0000</pubDate>
       <category>Artificial Intelligence</category>
       <description>Topic: Artificial Intelligence
-Updated: 2026-12-08T12:00:34+00:00
+Updated: 2026-12-08T13:00:36+00:00
 Stories: 15</description>
       <ra:topicId>artificial-intelligence</ra:topicId>
       <ra:topicName>Artificial Intelligence</ra:topicName>
@@ -1293,13 +1293,13 @@ Headline: Big Tech sounds encryption alarm after AI discoveries</description>
       <ra:kind>story</ra:kind>
     </item>
     <item>
-      <guid isPermaLink="false">f4f4ec6b65ac8e6a67c64935974bff8d4ed14369b467bd2c00e7d3fc49486002</guid>
+      <guid isPermaLink="false">add54db63420c6636df328b749a8b16dfdeb127b9a535446f3070043b3125748</guid>
       <title>Robotics (15 stories)</title>
       <link>https://rohaanahmed.com/news.html#topic-robotics</link>
-      <pubDate>Tue, 08 Dec 2026 12:00:34 +0000</pubDate>
+      <pubDate>Tue, 08 Dec 2026 13:00:36 +0000</pubDate>
       <category>Robotics</category>
       <description>Topic: Robotics
-Updated: 2026-12-08T12:00:34+00:00
+Updated: 2026-12-08T13:00:36+00:00
 Stories: 15</description>
       <ra:topicId>robotics</ra:topicId>
       <ra:topicName>Robotics</ra:topicName>
