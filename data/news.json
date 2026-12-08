@@ -1,11 +1,17 @@
 {
-  "generatedAt": "2026-12-08T00:00:32+00:00",
+  "generatedAt": "2026-12-08T00:44:41+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-08T00:00:32+00:00",
+      "updatedAt": "2026-12-08T00:44:41+00:00",
       "stories": [
+        {
+          "title": "How to watch 'Klara and the Sun' online — stream the Kazuo Ishiguro adaptation from anywhere",
+          "url": "https://www.space.com/entertainment/space-movies-shows/watch-klara-and-the-sun-online-stream-the-kazuo-ishiguro-adaptation-from-anywhere",
+          "publishedAt": "2026-12-08T00:00:00+00:00",
+          "source": "Space.com"
+        },
         {
           "title": "NASA’s Roman Space Telescope First Images Revealed",
           "url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed",
@@ -47,12 +53,6 @@
           "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole",
           "publishedAt": "2026-12-07T20:36:13+00:00",
           "source": "NASA"
-        },
-        {
-          "title": "Watch China's Tianwen-2 asteroid probe collect rare samples from Earth's 'mini-moon' Kamo'oalewa (video)",
-          "url": "https://www.space.com/space-exploration/asteroid-comet-missions/watch-chinas-tianwen-2-asteroid-probe-collect-rare-samples-from-earths-mini-moon-kamooalewa-video",
-          "publishedAt": "2026-12-07T17:19:31+00:00",
-          "source": "Space.com"
         },
         {
           "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-08T00:00:32+00:00",
+      "updatedAt": "2026-12-08T00:44:41+00:00",
       "stories": [
         {
           "title": "Hadfield tells MPs to pass the Canadian Space Launch Act now",
@@ -180,7 +180,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-08T00:00:32+00:00",
+      "updatedAt": "2026-12-08T00:44:41+00:00",
       "stories": [
         {
           "title": "Statement from the Canadian Forces Provost Marshal",
@@ -223,7 +223,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-08T00:00:32+00:00",
+      "updatedAt": "2026-12-08T00:44:41+00:00",
       "stories": [
         {
           "title": "As the space arms race speeds up, UN talks on preventing war in the heavens stall",
@@ -320,7 +320,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-08T00:00:32+00:00",
+      "updatedAt": "2026-12-08T00:44:41+00:00",
       "stories": [
         {
           "title": "Instinct and DoorDash team up for agent-led deliveries",
@@ -417,7 +417,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-08T00:00:32+00:00",
+      "updatedAt": "2026-12-08T00:44:41+00:00",
       "stories": [
         {
           "title": "AMD acquires robotics simulation developer Robotec.ai",
@@ -513,7 +513,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-08T00:00:32+00:00",
+    "updatedAt": "2026-12-08T00:44:41+00:00",
     "stories": [
       {
         "title": "Instinct and DoorDash team up for agent-led deliveries",
@@ -543,10 +543,10 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "NASA’s Roman Space Telescope First Images Revealed",
-        "url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed",
-        "publishedAt": "2026-12-07T23:12:16+00:00",
-        "source": "NASA",
+        "title": "How to watch 'Klara and the Sun' online — stream the Kazuo Ishiguro adaptation from anywhere",
+        "url": "https://www.space.com/entertainment/space-movies-shows/watch-klara-and-the-sun-online-stream-the-kazuo-ishiguro-adaptation-from-anywhere",
+        "publishedAt": "2026-12-08T00:00:00+00:00",
+        "source": "Space.com",
         "topicId": "international-space",
         "topicName": "International Space",
         "bulletinRole": "lead"
@@ -597,10 +597,10 @@
         "bulletinRole": "noteworthy"
       },
       {
-        "title": "On this day in space! Dec. 7, 1972: NASA launches Apollo 17 astronauts on the last crewed flight to the moon of the 20th century",
-        "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-7-2026",
-        "publishedAt": "2026-12-07T22:09:30+00:00",
-        "source": "Space.com",
+        "title": "NASA’s Roman Space Telescope First Images Revealed",
+        "url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed",
+        "publishedAt": "2026-12-07T23:12:16+00:00",
+        "source": "NASA",
         "topicId": "international-space",
         "topicName": "International Space",
         "bulletinRole": "noteworthy"
@@ -718,7 +718,7 @@
     }
   ],
   "warnings": [
-    "Ottawa Citizen Defence Watch: 403 Client Error: Forbidden for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
+    "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
     "Vanguard: <unknown>:662:33: not well-formed (invalid token)",
     "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News"
   ]
