@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-09T10:00:33+00:00",
+  "generatedAt": "2026-12-09T11:00:34+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-09T10:00:33+00:00",
+      "updatedAt": "2026-12-09T11:00:34+00:00",
       "stories": [
         {
           "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-09T10:00:33+00:00",
+      "updatedAt": "2026-12-09T11:00:34+00:00",
       "stories": [
         {
           "title": "Canadarm3’s $1 billion contract shifts to the lunar surface",
@@ -186,7 +186,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-09T10:00:33+00:00",
+      "updatedAt": "2026-12-09T11:00:34+00:00",
       "stories": [
         {
           "title": "Minister of National Defence presents strategic roadmap for defence infrastructure investments in Canada’s North",
@@ -235,8 +235,14 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-09T10:00:33+00:00",
+      "updatedAt": "2026-12-09T11:00:34+00:00",
       "stories": [
+        {
+          "title": "How Lockheed is approaching the growing missile and missile defense market",
+          "url": "https://breakingdefense.com/2026/12/how-lockheed-is-approaching-the-growing-missile-and-missile-defense-market",
+          "publishedAt": "2026-12-09T10:45:00+00:00",
+          "source": "Breaking Defense"
+        },
         {
           "title": "In $1.1T defense policy bill, no Defense Department renaming or Iran restrictions",
           "url": "https://breakingdefense.com/2026/12/in-1-1t-defense-policy-bill-no-defense-department-renaming-or-iran-restrictions",
@@ -286,12 +292,6 @@
           "source": "Breaking Defense"
         },
         {
-          "title": "Trent Kelly lined up for top Republican HASC spot",
-          "url": "https://breakingdefense.com/2026/12/trent-kelly-lined-up-for-top-republican-hasc-spot",
-          "publishedAt": "2026-12-08T19:31:46+00:00",
-          "source": "Breaking Defense"
-        },
-        {
           "title": "‘Integration is harder than invention’: Air Force faces challenges amid push for EMS superiority and software-defined systems",
           "url": "https://defensescoop.com/2026/12/08/air-force-integration-challenges-electronic-warfare",
           "publishedAt": "2026-12-08T21:05:53+00:00",
@@ -332,7 +332,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-09T10:00:33+00:00",
+      "updatedAt": "2026-12-09T11:00:34+00:00",
       "stories": [
         {
           "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
@@ -429,7 +429,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-09T10:00:33+00:00",
+      "updatedAt": "2026-12-09T11:00:34+00:00",
       "stories": [
         {
           "title": "Why biomechanical accuracy matters more than photorealism in humanoid training",
@@ -525,7 +525,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-09T10:00:33+00:00",
+    "updatedAt": "2026-12-09T11:00:34+00:00",
     "stories": [
       {
         "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
@@ -573,9 +573,9 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "In $1.1T defense policy bill, no Defense Department renaming or Iran restrictions",
-        "url": "https://breakingdefense.com/2026/12/in-1-1t-defense-policy-bill-no-defense-department-renaming-or-iran-restrictions",
-        "publishedAt": "2026-12-09T02:20:26+00:00",
+        "title": "How Lockheed is approaching the growing missile and missile defense market",
+        "url": "https://breakingdefense.com/2026/12/how-lockheed-is-approaching-the-growing-missile-and-missile-defense-market",
+        "publishedAt": "2026-12-09T10:45:00+00:00",
         "source": "Breaking Defense",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
@@ -600,18 +600,18 @@
         "bulletinRole": "noteworthy"
       },
       {
-        "title": "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets",
-        "url": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets",
-        "publishedAt": "2026-12-09T05:05:00+00:00",
-        "source": "NASA",
-        "topicId": "international-space",
-        "topicName": "International Space",
+        "title": "In $1.1T defense policy bill, no Defense Department renaming or Iran restrictions",
+        "url": "https://breakingdefense.com/2026/12/in-1-1t-defense-policy-bill-no-defense-department-renaming-or-iran-restrictions",
+        "publishedAt": "2026-12-09T02:20:26+00:00",
+        "source": "Breaking Defense",
+        "topicId": "international-defence-technology",
+        "topicName": "International Defence Technology",
         "bulletinRole": "noteworthy"
       },
       {
-        "title": "Hunting for Hidden Fires in the Amazon",
-        "url": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon",
-        "publishedAt": "2026-12-09T05:01:00+00:00",
+        "title": "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets",
+        "publishedAt": "2026-12-09T05:05:00+00:00",
         "source": "NASA",
         "topicId": "international-space",
         "topicName": "International Space",
