@@ -1,11 +1,17 @@
 {
-  "generatedAt": "2026-12-09T13:00:39+00:00",
+  "generatedAt": "2026-12-09T14:00:32+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-09T13:00:39+00:00",
+      "updatedAt": "2026-12-09T14:00:32+00:00",
       "stories": [
+        {
+          "title": "NASA's Mars Odyssey orbiter ends its record-setting 25-year mission at the Red Planet",
+          "url": "https://www.space.com/space-exploration/mars-rovers/nasas-mars-odyssey-orbiter-ends-its-record-setting-25-year-mission-at-the-red-planet",
+          "publishedAt": "2026-12-09T13:00:00+00:00",
+          "source": "Space.com"
+        },
         {
           "title": "Satellite data reveals a 'somber milestone' about Earth's climate – is it too late? 'It's really the survival of humanity that's at stake'",
           "url": "https://www.space.com/science/climate-change/satellite-data-reveals-a-somber-milestone-about-earths-climate-is-it-too-late-its-really-the-survival-of-humanity-thats-at-stake",
@@ -55,12 +61,6 @@
           "source": "NASA"
         },
         {
-          "title": "Ripples in spacetime from black hole collisions fail to reveal the secrets of event horizons",
-          "url": "https://www.space.com/astronomy/black-holes/ripples-in-spacetime-from-black-hole-collisions-fail-to-reveal-the-secrets-of-event-horizons",
-          "publishedAt": "2026-12-08T21:00:00+00:00",
-          "source": "Space.com"
-        },
-        {
           "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
           "url": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware",
           "publishedAt": "2026-12-03T18:19:00+00:00",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-09T13:00:39+00:00",
+      "updatedAt": "2026-12-09T14:00:32+00:00",
       "stories": [
         {
           "title": "Selling your expertise isn’t giving up",
@@ -186,7 +186,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-09T13:00:39+00:00",
+      "updatedAt": "2026-12-09T14:00:32+00:00",
       "stories": [
         {
           "title": "Minister of National Defence presents strategic roadmap for defence infrastructure investments in Canada’s North",
@@ -235,8 +235,26 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-09T13:00:39+00:00",
+      "updatedAt": "2026-12-09T14:00:32+00:00",
       "stories": [
+        {
+          "title": "New threats don’t always need new hardware",
+          "url": "https://breakingdefense.com/2026/12/new-threats-dont-always-need-new-hardware",
+          "publishedAt": "2026-12-09T13:36:00+00:00",
+          "source": "Breaking Defense"
+        },
+        {
+          "title": "Amid Iranian threat, underwater drones ‘only thing’ clearing mines: Navy secretary",
+          "url": "https://breakingdefense.com/2026/12/amid-iranian-threat-underwater-drones-only-thing-clearing-mines-navy-secretary",
+          "publishedAt": "2026-12-09T13:20:00+00:00",
+          "source": "Breaking Defense"
+        },
+        {
+          "title": "US-Israel integration measures dropped from defense bill, sources say",
+          "url": "https://www.defensenews.com/pentagon/2026/12/09/us-israel-integration-measures-dropped-from-defense-bill-sources-say",
+          "publishedAt": "2026-12-09T13:33:30+00:00",
+          "source": "Defense News"
+        },
         {
           "title": "Romania joins Germany in buying air-defense tech for Black Sea operations",
           "url": "https://www.defensenews.com/global/europe/2026/12/09/romania-joins-germany-in-buying-air-defense-tech-for-black-sea-operations",
@@ -274,12 +292,6 @@
           "source": "Defense News"
         },
         {
-          "title": "Space Force working to speed shift to maneuverable sats: CSO Schiess",
-          "url": "https://breakingdefense.com/2026/12/space-force-working-to-speed-shift-to-maneuverable-sats-cso-schiess",
-          "publishedAt": "2026-12-08T23:04:00+00:00",
-          "source": "Breaking Defense"
-        },
-        {
           "title": "US Air Force confirms space weapons testing amid China’s own acceleration",
           "url": "https://www.defensenews.com/global/asia-pacific/2026/12/08/us-air-force-confirms-space-weapons-testing-amid-chinas-own-acceleration",
           "publishedAt": "2026-12-08T22:29:40+00:00",
@@ -290,18 +302,6 @@
           "url": "https://www.defensenews.com/video/2026/12/08/advancing-on-all-fronts-international-weapons-systems-defense-news-weekly-full-episode-12-8-26",
           "publishedAt": "2026-12-08T21:50:00+00:00",
           "source": "Defense News"
-        },
-        {
-          "title": "Autonomous Black Hawk navigates, lands without assistance",
-          "url": "https://www.defensenews.com/industry/2026/12/08/autonomous-black-hawk-navigates-lands-without-assistance",
-          "publishedAt": "2026-12-08T21:28:35+00:00",
-          "source": "Defense News"
-        },
-        {
-          "title": "DoD acquisition reforms hindered by internal resistance, external limits: GAO",
-          "url": "https://breakingdefense.com/2026/12/dod-acquisition-reforms-hindered-by-internal-resistance-external-limits-gao",
-          "publishedAt": "2026-12-08T20:33:00+00:00",
-          "source": "Breaking Defense"
         },
         {
           "title": "‘Integration is harder than invention’: Air Force faces challenges amid push for EMS superiority and software-defined systems",
@@ -332,7 +332,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-09T13:00:39+00:00",
+      "updatedAt": "2026-12-09T14:00:32+00:00",
       "stories": [
         {
           "title": "Google’s next Banana brings editing to the forefront",
@@ -347,6 +347,12 @@
           "source": "The Rundown AI"
         },
         {
+          "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+          "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device",
+          "publishedAt": "2026-12-09T14:00:00+00:00",
+          "source": "TechCrunch AI"
+        },
+        {
           "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
           "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing",
           "publishedAt": "2026-12-09T12:00:00+00:00",
@@ -356,12 +362,6 @@
           "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
           "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up",
           "publishedAt": "2026-12-08T23:54:44+00:00",
-          "source": "TechCrunch AI"
-        },
-        {
-          "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
-          "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers",
-          "publishedAt": "2026-12-08T23:06:51+00:00",
           "source": "TechCrunch AI"
         },
         {
@@ -429,7 +429,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-09T13:00:39+00:00",
+      "updatedAt": "2026-12-09T14:00:32+00:00",
       "stories": [
         {
           "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
@@ -525,7 +525,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-09T13:00:39+00:00",
+    "updatedAt": "2026-12-09T14:00:32+00:00",
     "stories": [
       {
         "title": "Google’s next Banana brings editing to the forefront",
@@ -555,9 +555,9 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "Satellite data reveals a 'somber milestone' about Earth's climate – is it too late? 'It's really the survival of humanity that's at stake'",
-        "url": "https://www.space.com/science/climate-change/satellite-data-reveals-a-somber-milestone-about-earths-climate-is-it-too-late-its-really-the-survival-of-humanity-thats-at-stake",
-        "publishedAt": "2026-12-09T12:55:11+00:00",
+        "title": "NASA's Mars Odyssey orbiter ends its record-setting 25-year mission at the Red Planet",
+        "url": "https://www.space.com/space-exploration/mars-rovers/nasas-mars-odyssey-orbiter-ends-its-record-setting-25-year-mission-at-the-red-planet",
+        "publishedAt": "2026-12-09T13:00:00+00:00",
         "source": "Space.com",
         "topicId": "international-space",
         "topicName": "International Space",
@@ -573,10 +573,10 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "Romania joins Germany in buying air-defense tech for Black Sea operations",
-        "url": "https://www.defensenews.com/global/europe/2026/12/09/romania-joins-germany-in-buying-air-defense-tech-for-black-sea-operations",
-        "publishedAt": "2026-12-09T12:17:16+00:00",
-        "source": "Defense News",
+        "title": "New threats don’t always need new hardware",
+        "url": "https://breakingdefense.com/2026/12/new-threats-dont-always-need-new-hardware",
+        "publishedAt": "2026-12-09T13:36:00+00:00",
+        "source": "Breaking Defense",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
         "bulletinRole": "lead"
@@ -591,30 +591,30 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "Denmark adjusts defense investments: Fewer tanks, more drones for army and hybrid naval fleet",
-        "url": "https://breakingdefense.com/2026/12/denmark-adjusts-defense-investments-fewer-tanks-more-drones-for-army-and-hybrid-naval-fleet",
-        "publishedAt": "2026-12-09T11:00:00+00:00",
+        "title": "Amid Iranian threat, underwater drones ‘only thing’ clearing mines: Navy secretary",
+        "url": "https://breakingdefense.com/2026/12/amid-iranian-threat-underwater-drones-only-thing-clearing-mines-navy-secretary",
+        "publishedAt": "2026-12-09T13:20:00+00:00",
         "source": "Breaking Defense",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
         "bulletinRole": "noteworthy"
       },
       {
-        "title": "How Lockheed is approaching the growing missile and missile defense market",
-        "url": "https://breakingdefense.com/2026/12/how-lockheed-is-approaching-the-growing-missile-and-missile-defense-market",
-        "publishedAt": "2026-12-09T10:45:00+00:00",
-        "source": "Breaking Defense",
+        "title": "US-Israel integration measures dropped from defense bill, sources say",
+        "url": "https://www.defensenews.com/pentagon/2026/12/09/us-israel-integration-measures-dropped-from-defense-bill-sources-say",
+        "publishedAt": "2026-12-09T13:33:30+00:00",
+        "source": "Defense News",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
         "bulletinRole": "noteworthy"
       },
       {
-        "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
-        "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing",
-        "publishedAt": "2026-12-09T12:00:00+00:00",
-        "source": "TechCrunch AI",
-        "topicId": "artificial-intelligence",
-        "topicName": "Artificial Intelligence",
+        "title": "Romania joins Germany in buying air-defense tech for Black Sea operations",
+        "url": "https://www.defensenews.com/global/europe/2026/12/09/romania-joins-germany-in-buying-air-defense-tech-for-black-sea-operations",
+        "publishedAt": "2026-12-09T12:17:16+00:00",
+        "source": "Defense News",
+        "topicId": "international-defence-technology",
+        "topicName": "International Defence Technology",
         "bulletinRole": "noteworthy"
       }
     ]
