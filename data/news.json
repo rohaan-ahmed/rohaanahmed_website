@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-09T23:00:33+00:00",
+  "generatedAt": "2026-12-10T00:00:37+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-09T23:00:33+00:00",
+      "updatedAt": "2026-12-10T00:00:37+00:00",
       "stories": [
         {
           "title": "Finding the gaps in space situational awareness",
@@ -23,6 +23,12 @@
           "url": "https://www.space.com/entertainment/space-movies-shows/somehow-dark-helmet-has-returned-as-spaceballs-the-new-one-drops-1st-tantalizing-trailer-and-poster-video",
           "publishedAt": "2026-12-09T22:37:30+00:00",
           "source": "Space.com"
+        },
+        {
+          "title": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
+          "url": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life",
+          "publishedAt": "2026-12-09T23:16:19+00:00",
+          "source": "NASA"
         },
         {
           "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
@@ -61,12 +67,6 @@
           "source": "NASA"
         },
         {
-          "title": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
-          "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair",
-          "publishedAt": "2026-12-09T19:46:11+00:00",
-          "source": "NASA"
-        },
-        {
           "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
           "url": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space",
           "publishedAt": "2026-12-08T16:09:19+00:00",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-09T23:00:33+00:00",
+      "updatedAt": "2026-12-10T00:00:37+00:00",
       "stories": [
         {
           "title": "Northern Defence Infrastructure Roadmap sets 20-year plan",
@@ -186,7 +186,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-09T23:00:33+00:00",
+      "updatedAt": "2026-12-10T00:00:37+00:00",
       "stories": [
         {
           "title": "Statement from the Canadian Forces Provost Marshal",
@@ -235,7 +235,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-09T23:00:33+00:00",
+      "updatedAt": "2026-12-10T00:00:37+00:00",
       "stories": [
         {
           "title": "House, Senate lawmakers propose restricting T-7 training over pressing concerns",
@@ -332,7 +332,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-09T23:00:33+00:00",
+      "updatedAt": "2026-12-10T00:00:37+00:00",
       "stories": [
         {
           "title": "Google’s next Banana brings editing to the forefront",
@@ -429,8 +429,14 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-09T23:00:33+00:00",
+      "updatedAt": "2026-12-10T00:00:37+00:00",
       "stories": [
+        {
+          "title": "ARLOG turns AutoStore ports into 24/7 automated picking stations",
+          "url": "https://www.therobotreport.com/arlog-turns-autostore-ports-into-24-7-automated-picking-stations",
+          "publishedAt": "2026-12-09T23:29:14+00:00",
+          "source": "The Robot Report"
+        },
         {
           "title": "Inside Neuralink’s brain-controlled robot arm",
           "url": "https://www.therobotreport.com/inside-neuralinks-brain-controlled-robot-arm",
@@ -504,12 +510,6 @@
           "source": "The Robot Report"
         },
         {
-          "title": "Inbolt 3D vision runs on Universal Robots’ Gen 7 controller",
-          "url": "https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-controller",
-          "publishedAt": "2026-12-04T19:25:21+00:00",
-          "source": "The Robot Report"
-        },
-        {
           "title": "Video Friday: The Robot You’ll Want to Hug",
           "url": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
           "publishedAt": "2026-12-04T17:00:01+00:00",
@@ -525,7 +525,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-09T23:00:33+00:00",
+    "updatedAt": "2026-12-10T00:00:37+00:00",
     "stories": [
       {
         "title": "Google’s next Banana brings editing to the forefront",
@@ -582,9 +582,9 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "Inside Neuralink’s brain-controlled robot arm",
-        "url": "https://www.therobotreport.com/inside-neuralinks-brain-controlled-robot-arm",
-        "publishedAt": "2026-12-09T19:41:35+00:00",
+        "title": "ARLOG turns AutoStore ports into 24/7 automated picking stations",
+        "url": "https://www.therobotreport.com/arlog-turns-autostore-ports-into-24-7-automated-picking-stations",
+        "publishedAt": "2026-12-09T23:29:14+00:00",
         "source": "The Robot Report",
         "topicId": "robotics",
         "topicName": "Robotics",
