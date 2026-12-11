@@ -1,11 +1,17 @@
 {
-  "generatedAt": "2026-12-11T11:00:35+00:00",
+  "generatedAt": "2026-12-11T12:00:35+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-11T11:00:35+00:00",
+      "updatedAt": "2026-12-11T12:00:35+00:00",
       "stories": [
+        {
+          "title": "Processing a 10-billion-pixel picture: How the Roman Space Telescope's gorgeous images are made",
+          "url": "https://www.space.com/astronomy/processing-a-10-billion-pixel-picture-how-the-roman-space-telescopes-gorgeous-images-are-made",
+          "publishedAt": "2026-12-11T11:00:00+00:00",
+          "source": "Space.com"
+        },
         {
           "title": "Space Force targets budget and procurement rules in next phase of reforms",
           "url": "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms",
@@ -55,12 +61,6 @@
           "source": "Space.com"
         },
         {
-          "title": "On this day in space! Dec. 10, 1977: The Soviet Union launches the 1st long-duration crewed spaceflight to the Salyut 6 space station",
-          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-10-2026",
-          "publishedAt": "2026-12-10T21:46:02+00:00",
-          "source": "Space.com"
-        },
-        {
           "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
           "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure",
           "publishedAt": "2026-12-10T16:30:00+00:00",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-11T11:00:35+00:00",
+      "updatedAt": "2026-12-11T12:00:35+00:00",
       "stories": [
         {
           "title": "MacKinnon says security is implicit in Canadian Space Launch Act",
@@ -186,7 +186,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-11T11:00:35+00:00",
+      "updatedAt": "2026-12-11T12:00:35+00:00",
       "stories": [
         {
           "title": "Department of National Defence and Canadian Armed Forces officials to provide technical briefing and media availability on the convening of a Public Board of Inquiry into the fire incident at Canadian Forces Base Wainwright",
@@ -247,7 +247,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-11T11:00:35+00:00",
+      "updatedAt": "2026-12-11T12:00:35+00:00",
       "stories": [
         {
           "title": "Rheinmetall unveils missile vehicle for Germany’s revived Army air defense branch",
@@ -344,8 +344,26 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-11T11:00:35+00:00",
+      "updatedAt": "2026-12-11T12:00:35+00:00",
       "stories": [
+        {
+          "title": "TIME names Dario Amodei Person of the Year",
+          "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei",
+          "publishedAt": "2026-12-11T11:00:00+00:00",
+          "source": "The Rundown AI"
+        },
+        {
+          "title": "Beginner AI tip #3: Get a second AI opinion",
+          "url": "https://www.instagram.com/rowancheung?_bhlid=749f8f0f31b8715fe454f64aef92e38d3e7d510e",
+          "publishedAt": "2026-12-11T11:00:00+00:00",
+          "source": "The Rundown AI"
+        },
+        {
+          "title": "Anthropic’s Claude Duet AI agent goes global",
+          "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+          "publishedAt": "2026-12-11T11:00:00+00:00",
+          "source": "The Rundown AI"
+        },
         {
           "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
           "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal",
@@ -377,40 +395,22 @@
           "source": "TechCrunch AI"
         },
         {
-          "title": "Anthropic launches Explore for sharing Claude creations, claim your username (2 minute read)",
-          "url": "https://9to5mac.com/2026/12/09/anthropic-launches-explore-for-sharing-claude-tools-at-work",
-          "publishedAt": "2026-12-10T00:00:00+00:00",
-          "source": "TLDR AI"
+          "title": "Google engineer resigns over ‘reckless pace of AI development’",
+          "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development",
+          "publishedAt": "2026-12-10T21:14:59+00:00",
+          "source": "TechCrunch AI"
         },
         {
-          "title": "Midjourney V9 Adds Live Previews and Thinking Mode (1 minute read)",
-          "url": "https://x.com/midjourney/status/2130759354194518145",
-          "publishedAt": "2026-12-10T00:00:00+00:00",
-          "source": "TLDR AI"
+          "title": "Gemini in Chrome can now automatically apply saved AI skills",
+          "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills",
+          "publishedAt": "2026-12-10T18:49:39+00:00",
+          "source": "TechCrunch AI"
         },
         {
-          "title": "Using Claude to Find a Dwarf Planet Candidate (10 minute read)",
-          "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
-          "publishedAt": "2026-12-10T00:00:00+00:00",
-          "source": "TLDR AI"
-        },
-        {
-          "title": "Why Is 1M Tokens the New Ceiling? (8 minute read)",
-          "url": "https://wsvincent.com/why-is-1m-tokens-the-new-ceiling",
-          "publishedAt": "2026-12-10T00:00:00+00:00",
-          "source": "TLDR AI"
-        },
-        {
-          "title": "The State of AI Usage in 2026 (8 minute read)",
-          "url": "https://llmgateway.io/blog/state-of-ai-usage-2026",
-          "publishedAt": "2026-12-10T00:00:00+00:00",
-          "source": "TLDR AI"
-        },
-        {
-          "title": "Ideogram 4.6 Dev (8 minute read)",
-          "url": "https://ideogram.ai/models/4.6-dev",
-          "publishedAt": "2026-12-10T00:00:00+00:00",
-          "source": "TLDR AI"
+          "title": "Instinct brings its AI agent to Google Messages with RCS support",
+          "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support",
+          "publishedAt": "2026-12-10T16:39:55+00:00",
+          "source": "TechCrunch AI"
         },
         {
           "title": "Google’s next Banana brings editing to the forefront",
@@ -441,7 +441,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-11T11:00:35+00:00",
+      "updatedAt": "2026-12-11T12:00:35+00:00",
       "stories": [
         {
           "title": "How Hai Robotics doubled its contracted robots in three months",
@@ -537,22 +537,22 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-11T11:00:35+00:00",
+    "updatedAt": "2026-12-11T12:00:35+00:00",
     "stories": [
       {
-        "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-        "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal",
-        "publishedAt": "2026-12-11T07:41:20+00:00",
-        "source": "TechCrunch AI",
+        "title": "TIME names Dario Amodei Person of the Year",
+        "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei",
+        "publishedAt": "2026-12-11T11:00:00+00:00",
+        "source": "The Rundown AI",
         "topicId": "artificial-intelligence",
         "topicName": "Artificial Intelligence",
         "bulletinRole": "lead"
       },
       {
-        "title": "Nvidia’s stock gives back its Huang bump entirely",
-        "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely",
-        "publishedAt": "2026-12-11T00:55:42+00:00",
-        "source": "TechCrunch AI",
+        "title": "Beginner AI tip #3: Get a second AI opinion",
+        "url": "https://www.instagram.com/rowancheung?_bhlid=749f8f0f31b8715fe454f64aef92e38d3e7d510e",
+        "publishedAt": "2026-12-11T11:00:00+00:00",
+        "source": "The Rundown AI",
         "topicId": "artificial-intelligence",
         "topicName": "Artificial Intelligence",
         "bulletinRole": "lead"
@@ -567,10 +567,10 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "Space Force targets budget and procurement rules in next phase of reforms",
-        "url": "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms",
-        "publishedAt": "2026-12-10T15:36:06+00:00",
-        "source": "SpaceNews",
+        "title": "Processing a 10-billion-pixel picture: How the Roman Space Telescope's gorgeous images are made",
+        "url": "https://www.space.com/astronomy/processing-a-10-billion-pixel-picture-how-the-roman-space-telescopes-gorgeous-images-are-made",
+        "publishedAt": "2026-12-11T11:00:00+00:00",
+        "source": "Space.com",
         "topicId": "international-space",
         "topicName": "International Space",
         "bulletinRole": "lead"
@@ -603,30 +603,30 @@
         "bulletinRole": "lead"
       },
       {
+        "title": "Anthropic’s Claude Duet AI agent goes global",
+        "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+        "publishedAt": "2026-12-11T11:00:00+00:00",
+        "source": "The Rundown AI",
+        "topicId": "artificial-intelligence",
+        "topicName": "Artificial Intelligence",
+        "bulletinRole": "noteworthy"
+      },
+      {
+        "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+        "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal",
+        "publishedAt": "2026-12-11T07:41:20+00:00",
+        "source": "TechCrunch AI",
+        "topicId": "artificial-intelligence",
+        "topicName": "Artificial Intelligence",
+        "bulletinRole": "noteworthy"
+      },
+      {
         "title": "NATO DIANA 2027 cohort includes 16 Canadian companies",
         "url": "https://spaceq.ca/nato-diana-2027-cohort-16-canadian-companies",
         "publishedAt": "2026-12-10T17:46:08+00:00",
         "source": "SpaceQ",
         "topicId": "canadian-space",
         "topicName": "Canadian Space",
-        "bulletinRole": "noteworthy"
-      },
-      {
-        "title": "C-CORE gets $10 million for DREAM satellites and ground stations",
-        "url": "https://spaceq.ca/c-core-dream-satellites-10-million",
-        "publishedAt": "2026-12-10T16:58:41+00:00",
-        "source": "SpaceQ",
-        "topicId": "canadian-space",
-        "topicName": "Canadian Space",
-        "bulletinRole": "noteworthy"
-      },
-      {
-        "title": "A new test for Space Force acquisition",
-        "url": "https://spacenews.com/a-new-test-for-space-force-acquisition",
-        "publishedAt": "2026-12-10T15:03:03+00:00",
-        "source": "SpaceNews",
-        "topicId": "international-space",
-        "topicName": "International Space",
         "bulletinRole": "noteworthy"
       }
     ]
@@ -742,8 +742,9 @@
     }
   ],
   "warnings": [
-    "Ottawa Citizen Defence Watch: 403 Client Error: Forbidden for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
+    "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
     "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
-    "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
+    "Vanguard: <unknown>:662:33: not well-formed (invalid token)",
+    "TLDR AI: 404 Client Error: Not Found for url: https://tldr.tech/ai/2026-11-25"
   ]
 }
