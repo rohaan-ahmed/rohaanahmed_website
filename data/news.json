@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-10T23:00:33+00:00",
+  "generatedAt": "2026-12-11T00:00:40+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-10T23:00:33+00:00",
+      "updatedAt": "2026-12-11T00:00:40+00:00",
       "stories": [
         {
           "title": "Space Force targets budget and procurement rules in next phase of reforms",
@@ -23,6 +23,12 @@
           "url": "https://www.space.com/entertainment/space-movies-shows/spaceballs-the-new-one-20-movie-references-and-callbacks-we-spotted-in-the-hilarious-new-trailer",
           "publishedAt": "2026-12-10T22:34:43+00:00",
           "source": "Space.com"
+        },
+        {
+          "title": "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
+          "url": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers",
+          "publishedAt": "2026-12-10T22:55:00+00:00",
+          "source": "NASA"
         },
         {
           "title": "The mystery of a distant 'dead' galaxy deepens as its cause of death is called into question",
@@ -67,12 +73,6 @@
           "source": "SpaceNews"
         },
         {
-          "title": "APOD: 2026 December 10 – Toward the Galactic Center Roman",
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman",
-          "publishedAt": "2026-12-10T05:05:00+00:00",
-          "source": "NASA"
-        },
-        {
           "title": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale",
           "url": "https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale",
           "publishedAt": "2026-12-09T14:00:00+00:00",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-10T23:00:33+00:00",
+      "updatedAt": "2026-12-11T00:00:40+00:00",
       "stories": [
         {
           "title": "MacKinnon says security is implicit in Canadian Space Launch Act",
@@ -186,7 +186,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-10T23:00:33+00:00",
+      "updatedAt": "2026-12-11T00:00:40+00:00",
       "stories": [
         {
           "title": "Statement from the Canadian Forces Provost Marshal",
@@ -235,7 +235,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-10T23:00:33+00:00",
+      "updatedAt": "2026-12-11T00:00:40+00:00",
       "stories": [
         {
           "title": "NORTHCOM nominee grilled over handling of attacks on US forces in Middle East",
@@ -254,6 +254,18 @@
           "url": "https://breakingdefense.com/2026/12/airbus-pushes-drone-killer-role-for-tiger-helo-after-french-success-in-middle-east",
           "publishedAt": "2026-12-10T19:47:06+00:00",
           "source": "Breaking Defense"
+        },
+        {
+          "title": "Space Command nominee confronts senators’ concerns over SpaceX reliance",
+          "url": "https://defensescoop.com/2026/12/10/space-command-spacex-lt-gen-david-miller",
+          "publishedAt": "2026-12-10T23:21:28+00:00",
+          "source": "DefenseScoop"
+        },
+        {
+          "title": "NDAA proposals would require DOD to reveal unsafe and unintended AI incidents",
+          "url": "https://defensescoop.com/2026/12/10/ndaa-proposals-for-dod-reporting-unsafe-ai-incidents",
+          "publishedAt": "2026-12-10T23:04:56+00:00",
+          "source": "DefenseScoop"
         },
         {
           "title": "Why it’s risky for the Pentagon to get into the shipbuilding business, according to Rep. Joe Courtney",
@@ -314,25 +326,13 @@
           "url": "https://defensescoop.com/2026/12/09/air-force-dji-drones-nuclear-security-training-operations",
           "publishedAt": "2026-12-09T12:00:00+00:00",
           "source": "DefenseScoop"
-        },
-        {
-          "title": "‘Integration is harder than invention’: Air Force faces challenges amid push for EMS superiority and software-defined systems",
-          "url": "https://defensescoop.com/2026/12/08/air-force-integration-challenges-electronic-warfare",
-          "publishedAt": "2026-12-08T21:05:53+00:00",
-          "source": "DefenseScoop"
-        },
-        {
-          "title": "DOD buys Casepoint software products to enhance UAP disclosure",
-          "url": "https://defensescoop.com/2026/12/08/dod-buys-casepoint-software-products-uap-disclosure",
-          "publishedAt": "2026-12-08T17:01:18+00:00",
-          "source": "DefenseScoop"
         }
       ]
     },
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-10T23:00:33+00:00",
+      "updatedAt": "2026-12-11T00:00:40+00:00",
       "stories": [
         {
           "title": "OpenAI enters AI’s water fight with its own numbers",
@@ -429,8 +429,14 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-10T23:00:33+00:00",
+      "updatedAt": "2026-12-11T00:00:40+00:00",
       "stories": [
+        {
+          "title": "How Hai Robotics doubled its contracted robots in three months",
+          "url": "https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months",
+          "publishedAt": "2026-12-10T23:49:12+00:00",
+          "source": "The Robot Report"
+        },
         {
           "title": "Black Forest Labs acquires mimic robotics",
           "url": "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics",
@@ -498,12 +504,6 @@
           "source": "The Robot Report"
         },
         {
-          "title": "Inside Motional’s road to driverless robotaxis with Uber",
-          "url": "https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber",
-          "publishedAt": "2026-12-07T18:53:47+00:00",
-          "source": "The Robot Report"
-        },
-        {
           "title": "The Ups and Downs of Robot Sounds",
           "url": "https://spectrum.ieee.org/robot-sounds",
           "publishedAt": "2026-12-05T14:00:01+00:00",
@@ -525,7 +525,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-10T23:00:33+00:00",
+    "updatedAt": "2026-12-11T00:00:40+00:00",
     "stories": [
       {
         "title": "OpenAI enters AI’s water fight with its own numbers",
@@ -582,9 +582,9 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "Black Forest Labs acquires mimic robotics",
-        "url": "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics",
-        "publishedAt": "2026-12-10T21:46:09+00:00",
+        "title": "How Hai Robotics doubled its contracted robots in three months",
+        "url": "https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months",
+        "publishedAt": "2026-12-10T23:49:12+00:00",
         "source": "The Robot Report",
         "topicId": "robotics",
         "topicName": "Robotics",
