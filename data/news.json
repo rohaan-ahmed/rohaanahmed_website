@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-11T22:00:37+00:00",
+  "generatedAt": "2026-12-11T23:00:38+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-11T22:00:37+00:00",
+      "updatedAt": "2026-12-11T23:00:38+00:00",
       "stories": [
         {
           "title": "On this day in space! Dec. 11, 1972: NASA's Apollo 17 astronauts land on the moon, the last crewed lunar landing of the 20st century",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-11T22:00:37+00:00",
+      "updatedAt": "2026-12-11T23:00:38+00:00",
       "stories": [
         {
           "title": "CSA seeks a CubeSat Mission 1 launch with options for four more",
@@ -186,8 +186,14 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-11T22:00:37+00:00",
+      "updatedAt": "2026-12-11T23:00:38+00:00",
       "stories": [
+        {
+          "title": "Minister McGuinty to announce defence critical minerals initiative and highlight Defence Industrial Strategy in Sudbury",
+          "url": "https://www.canada.ca/en/department-national-defence/news/2026/12/minister-mcguinty-to-announce-defence-critical-minerals-initiative-and-highlight-defence-industrial-strategy-in-sudbury.html",
+          "publishedAt": "2026-12-11T22:30:32+00:00",
+          "source": "National Defence"
+        },
         {
           "title": "Statement from the President of the Public Board of Inquiry into the training area fire at Canadian Forces Base Wainwright",
           "url": "https://www.canada.ca/en/department-national-defence/news/2026/12/statement-from-the-president-of-the-public-board-of-inquiry-into-the-training-area-fire-at-canadian-forces-base-wainwright.html",
@@ -253,7 +259,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-11T22:00:37+00:00",
+      "updatedAt": "2026-12-11T23:00:38+00:00",
       "stories": [
         {
           "title": "Adversary drone cooperation expands amid new, higher casualty numbers",
@@ -350,7 +356,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-11T22:00:37+00:00",
+      "updatedAt": "2026-12-11T23:00:38+00:00",
       "stories": [
         {
           "title": "TIME names Dario Amodei Person of the Year",
@@ -447,7 +453,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-11T22:00:37+00:00",
+      "updatedAt": "2026-12-11T23:00:38+00:00",
       "stories": [
         {
           "title": "Why cataract surgery is an eye-opening challenge for robots",
@@ -543,7 +549,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-11T22:00:37+00:00",
+    "updatedAt": "2026-12-11T23:00:38+00:00",
     "stories": [
       {
         "title": "TIME names Dario Amodei Person of the Year",
@@ -582,9 +588,9 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "Statement from the President of the Public Board of Inquiry into the training area fire at Canadian Forces Base Wainwright",
-        "url": "https://www.canada.ca/en/department-national-defence/news/2026/12/statement-from-the-president-of-the-public-board-of-inquiry-into-the-training-area-fire-at-canadian-forces-base-wainwright.html",
-        "publishedAt": "2026-12-11T17:17:47+00:00",
+        "title": "Minister McGuinty to announce defence critical minerals initiative and highlight Defence Industrial Strategy in Sudbury",
+        "url": "https://www.canada.ca/en/department-national-defence/news/2026/12/minister-mcguinty-to-announce-defence-critical-minerals-initiative-and-highlight-defence-industrial-strategy-in-sudbury.html",
+        "publishedAt": "2026-12-11T22:30:32+00:00",
         "source": "National Defence",
         "topicId": "canadian-defence",
         "topicName": "Canadian Defence",
@@ -748,7 +754,7 @@
     }
   ],
   "warnings": [
-    "Ottawa Citizen Defence Watch: 403 Client Error: Forbidden for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
+    "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
     "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
     "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
   ]
