@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-11T20:00:31+00:00",
+  "generatedAt": "2026-12-11T20:12:10+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-11T20:00:31+00:00",
+      "updatedAt": "2026-12-11T20:12:10+00:00",
       "stories": [
         {
           "title": "Hannukah in space! NASA astronaut spins a dreidel aboard the International Space Station (video)",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-11T20:00:31+00:00",
+      "updatedAt": "2026-12-11T20:12:10+00:00",
       "stories": [
         {
           "title": "CSA seeks a CubeSat Mission 1 launch with options for four more",
@@ -186,7 +186,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-11T20:00:31+00:00",
+      "updatedAt": "2026-12-11T20:12:10+00:00",
       "stories": [
         {
           "title": "Statement from the President of the Public Board of Inquiry into the training area fire at Canadian Forces Base Wainwright",
@@ -253,8 +253,14 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-11T20:00:31+00:00",
+      "updatedAt": "2026-12-11T20:12:10+00:00",
       "stories": [
+        {
+          "title": "Army awards Carnegie Robotics $606M to develop autonomous logistics vehicles",
+          "url": "https://breakingdefense.com/2026/12/army-awards-carnegie-robotics-606m-to-develop-autonomous-logistics-vehicles",
+          "publishedAt": "2026-12-11T19:58:00+00:00",
+          "source": "Breaking Defense"
+        },
         {
           "title": "From orbit to operations: Turning space intelligence into actionable insights",
           "url": "https://breakingdefense.com/2026/12/from-orbit-to-operations-turning-space-intelligence-into-actionable-insights",
@@ -286,10 +292,10 @@
           "source": "Breaking Defense"
         },
         {
-          "title": "The Army’s wheeled fleet needs Congress’s help",
-          "url": "https://breakingdefense.com/2026/12/the-armys-wheeled-fleet-needs-congresss-help",
-          "publishedAt": "2026-12-11T16:23:10+00:00",
-          "source": "Breaking Defense"
+          "title": "Congress calls for new IC-led ‘China-Taiwan Warning Strategy’ as ‘Davidson Window’ nears its close",
+          "url": "https://defensescoop.com/2026/12/11/intelligence-community-china-taiwan-warning-strategy",
+          "publishedAt": "2026-12-11T20:10:34+00:00",
+          "source": "DefenseScoop"
         },
         {
           "title": "Italy weighs sovereignty fallout of Iceye’s bid for Avio; Leonardo to up its stake",
@@ -338,19 +344,13 @@
           "url": "https://defensescoop.com/2026/12/09/air-force-pushes-megatron-rfp-to-early-2027",
           "publishedAt": "2026-12-09T21:39:17+00:00",
           "source": "DefenseScoop"
-        },
-        {
-          "title": "Pentagon ExCom to oversee ‘kill chain’ analysis to identify capability gaps for electronic warfare",
-          "url": "https://defensescoop.com/2026/12/09/electronic-warfare-modernization-emso-capabilities",
-          "publishedAt": "2026-12-09T20:47:21+00:00",
-          "source": "DefenseScoop"
         }
       ]
     },
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-11T20:00:31+00:00",
+      "updatedAt": "2026-12-11T20:12:10+00:00",
       "stories": [
         {
           "title": "TIME names Dario Amodei Person of the Year",
@@ -447,7 +447,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-11T20:00:31+00:00",
+      "updatedAt": "2026-12-11T20:12:10+00:00",
       "stories": [
         {
           "title": "Why cataract surgery is an eye-opening challenge for robots",
@@ -543,7 +543,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-11T20:00:31+00:00",
+    "updatedAt": "2026-12-11T20:12:10+00:00",
     "stories": [
       {
         "title": "TIME names Dario Amodei Person of the Year",
@@ -591,9 +591,9 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "From orbit to operations: Turning space intelligence into actionable insights",
-        "url": "https://breakingdefense.com/2026/12/from-orbit-to-operations-turning-space-intelligence-into-actionable-insights",
-        "publishedAt": "2026-12-11T19:11:00+00:00",
+        "title": "Army awards Carnegie Robotics $606M to develop autonomous logistics vehicles",
+        "url": "https://breakingdefense.com/2026/12/army-awards-carnegie-robotics-606m-to-develop-autonomous-logistics-vehicles",
+        "publishedAt": "2026-12-11T19:58:00+00:00",
         "source": "Breaking Defense",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
@@ -627,12 +627,12 @@
         "bulletinRole": "noteworthy"
       },
       {
-        "title": "Anthropic’s Claude Duet AI agent goes global",
-        "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
-        "publishedAt": "2026-12-11T11:00:00+00:00",
-        "source": "The Rundown AI",
-        "topicId": "artificial-intelligence",
-        "topicName": "Artificial Intelligence",
+        "title": "From orbit to operations: Turning space intelligence into actionable insights",
+        "url": "https://breakingdefense.com/2026/12/from-orbit-to-operations-turning-space-intelligence-into-actionable-insights",
+        "publishedAt": "2026-12-11T19:11:00+00:00",
+        "source": "Breaking Defense",
+        "topicId": "international-defence-technology",
+        "topicName": "International Defence Technology",
         "bulletinRole": "noteworthy"
       }
     ]
@@ -748,8 +748,8 @@
     }
   ],
   "warnings": [
+    "Ottawa Citizen Defence Watch: 403 Client Error: Forbidden for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
     "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
-    "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
     "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
   ]
 }
