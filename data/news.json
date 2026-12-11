@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-11T20:12:10+00:00",
+  "generatedAt": "2026-12-11T21:00:33+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-11T20:12:10+00:00",
+      "updatedAt": "2026-12-11T21:00:33+00:00",
       "stories": [
         {
           "title": "Hannukah in space! NASA astronaut spins a dreidel aboard the International Space Station (video)",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-11T20:12:10+00:00",
+      "updatedAt": "2026-12-11T21:00:33+00:00",
       "stories": [
         {
           "title": "CSA seeks a CubeSat Mission 1 launch with options for four more",
@@ -186,7 +186,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-11T20:12:10+00:00",
+      "updatedAt": "2026-12-11T21:00:33+00:00",
       "stories": [
         {
           "title": "Statement from the President of the Public Board of Inquiry into the training area fire at Canadian Forces Base Wainwright",
@@ -253,7 +253,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-11T20:12:10+00:00",
+      "updatedAt": "2026-12-11T21:00:33+00:00",
       "stories": [
         {
           "title": "Army awards Carnegie Robotics $606M to develop autonomous logistics vehicles",
@@ -350,7 +350,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-11T20:12:10+00:00",
+      "updatedAt": "2026-12-11T21:00:33+00:00",
       "stories": [
         {
           "title": "TIME names Dario Amodei Person of the Year",
@@ -371,6 +371,12 @@
           "source": "The Rundown AI"
         },
         {
+          "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+          "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints",
+          "publishedAt": "2026-12-11T20:57:05+00:00",
+          "source": "TechCrunch AI"
+        },
+        {
           "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
           "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers",
           "publishedAt": "2026-12-11T16:10:27+00:00",
@@ -380,12 +386,6 @@
           "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
           "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai",
           "publishedAt": "2026-12-11T16:05:06+00:00",
-          "source": "TechCrunch AI"
-        },
-        {
-          "title": "Jensen Huang had another bad day in Congress",
-          "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress",
-          "publishedAt": "2026-12-11T15:59:27+00:00",
           "source": "TechCrunch AI"
         },
         {
@@ -447,7 +447,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-11T20:12:10+00:00",
+      "updatedAt": "2026-12-11T21:00:33+00:00",
       "stories": [
         {
           "title": "Why cataract surgery is an eye-opening challenge for robots",
@@ -522,6 +522,12 @@
           "source": "IEEE Spectrum Robotics"
         },
         {
+          "title": "AMD acquires robotics simulation developer Robotec.ai",
+          "url": "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai",
+          "publishedAt": "2026-12-07T22:08:42+00:00",
+          "source": "The Robot Report"
+        },
+        {
           "title": "The Ups and Downs of Robot Sounds",
           "url": "https://spectrum.ieee.org/robot-sounds",
           "publishedAt": "2026-12-05T14:00:01+00:00",
@@ -532,18 +538,12 @@
           "url": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
           "publishedAt": "2026-12-04T17:00:01+00:00",
           "source": "IEEE Spectrum Robotics"
-        },
-        {
-          "title": "There’s a lot of open-source robotics data all of a sudden",
-          "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden",
-          "publishedAt": "2026-12-01T20:50:04+00:00",
-          "source": "TechCrunch Robotics"
         }
       ]
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-11T20:12:10+00:00",
+    "updatedAt": "2026-12-11T21:00:33+00:00",
     "stories": [
       {
         "title": "TIME names Dario Amodei Person of the Year",
@@ -748,7 +748,7 @@
     }
   ],
   "warnings": [
-    "Ottawa Citizen Defence Watch: 403 Client Error: Forbidden for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
+    "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
     "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
     "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
   ]
