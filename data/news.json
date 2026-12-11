@@ -1,40 +1,40 @@
 {
-  "generatedAt": "2026-12-11T16:00:33+00:00",
+  "generatedAt": "2026-12-11T17:00:32+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-11T16:00:33+00:00",
+      "updatedAt": "2026-12-11T17:00:32+00:00",
       "stories": [
+        {
+          "title": "What is Weight?",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/what-is-weight",
+          "publishedAt": "2026-12-11T16:59:22+00:00",
+          "source": "NASA"
+        },
+        {
+          "title": "What is Lift?",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/what-is-lift",
+          "publishedAt": "2026-12-11T16:59:08+00:00",
+          "source": "NASA"
+        },
+        {
+          "title": "What is Drag?",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/what-is-drag",
+          "publishedAt": "2026-12-11T16:58:52+00:00",
+          "source": "NASA"
+        },
+        {
+          "title": "What is Thrust",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/what-is-thrust",
+          "publishedAt": "2026-12-11T16:58:36+00:00",
+          "source": "NASA"
+        },
         {
           "title": "NASA's Voyager 1 probe phones home from interstellar space after 4 weeks of silence",
           "url": "https://www.space.com/space-exploration/voyager/nasas-voyager-1-probe-phones-home-from-interstellar-space-after-4-weeks-of-silence",
           "publishedAt": "2026-12-11T15:33:42+00:00",
           "source": "Space.com"
-        },
-        {
-          "title": "Propeller Analysis",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/propeller-analysis",
-          "publishedAt": "2026-12-11T15:59:35+00:00",
-          "source": "NASA"
-        },
-        {
-          "title": "Power Turbine Thermodynamics",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/power-turbine-thermo",
-          "publishedAt": "2026-12-11T15:58:39+00:00",
-          "source": "NASA"
-        },
-        {
-          "title": "Interactive Nozzle",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/interactive-nozzle",
-          "publishedAt": "2026-12-11T15:58:02+00:00",
-          "source": "NASA"
-        },
-        {
-          "title": "Let’s Be Specific!",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/lets-be-specific",
-          "publishedAt": "2026-12-11T15:57:10+00:00",
-          "source": "NASA"
         },
         {
           "title": "This next-gen ‘holographic’ 3D star projector took me on a journey to the far reaches of the universe, my full review",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-11T16:00:33+00:00",
+      "updatedAt": "2026-12-11T17:00:32+00:00",
       "stories": [
         {
           "title": "Kepler and SES link satellites by laser across orbits in SDA test",
@@ -186,7 +186,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-11T16:00:33+00:00",
+      "updatedAt": "2026-12-11T17:00:32+00:00",
       "stories": [
         {
           "title": "Department of National Defence and Canadian Armed Forces officials to provide technical briefing and media availability on the convening of a Public Board of Inquiry into the fire incident at Canadian Forces Base Wainwright",
@@ -241,8 +241,20 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-11T16:00:33+00:00",
+      "updatedAt": "2026-12-11T17:00:32+00:00",
       "stories": [
+        {
+          "title": "The Army’s wheeled fleet needs Congress’s help",
+          "url": "https://breakingdefense.com/2026/12/the-armys-wheeled-fleet-needs-congresss-help",
+          "publishedAt": "2026-12-11T16:23:10+00:00",
+          "source": "Breaking Defense"
+        },
+        {
+          "title": "German parliament approves €3 billion in military purchases, mostly Patriot missiles",
+          "url": "https://www.defensenews.com/global/europe/2026/12/11/german-parliament-approves-e3-billion-in-military-purchases-mostly-patriot-missiles",
+          "publishedAt": "2026-12-11T16:07:28+00:00",
+          "source": "Defense News"
+        },
         {
           "title": "Lockheed demonstrates drone swarm autonomy, guided test of potential Stinger replacement",
           "url": "https://www.defensenews.com/industry/techwatch/2026/12/11/lockheed-demonstrates-drone-swarm-autonomy-guided-test-of-potential-stinger-replacement",
@@ -268,6 +280,12 @@
           "source": "Breaking Defense"
         },
         {
+          "title": "National Academies report comes out against establishing a new cyber-focused military service",
+          "url": "https://defensescoop.com/2026/12/11/national-academies-report-cyber-force-models",
+          "publishedAt": "2026-12-11T16:16:20+00:00",
+          "source": "DefenseScoop"
+        },
+        {
           "title": "Estonia selects CSG to build nation’s explosives plant",
           "url": "https://www.defensenews.com/global/europe/2026/12/11/estonia-selects-csg-to-build-nations-explosives-plant",
           "publishedAt": "2026-12-11T12:36:16+00:00",
@@ -280,12 +298,6 @@
           "source": "Defense News"
         },
         {
-          "title": "BAE wins 10-year, £3.85 billion contract to sustain UK’s Typhoon fleet",
-          "url": "https://www.defensenews.com/global/europe/2026/12/10/bae-wins-10-year-3-85-billion-contract-to-sustain-uks-typhoon-fleet",
-          "publishedAt": "2026-12-11T00:01:00+00:00",
-          "source": "Defense News"
-        },
-        {
           "title": "NORTHCOM nominee grilled over handling of attacks on US forces in Middle East",
           "url": "https://breakingdefense.com/2026/12/northcom-nominee-grilled-over-handling-of-attacks-on-us-forces-in-middle-east",
           "publishedAt": "2026-12-10T21:26:20+00:00",
@@ -295,12 +307,6 @@
           "title": "EU lawmakers reach agreement to create a military Schengen zone in case of war",
           "url": "https://breakingdefense.com/2026/12/eu-lawmakers-reach-agreement-to-create-a-military-schengen-zone-in-case-of-war",
           "publishedAt": "2026-12-10T20:56:38+00:00",
-          "source": "Breaking Defense"
-        },
-        {
-          "title": "Airbus pushes drone-killer role for Tiger helo after French success in Middle East",
-          "url": "https://breakingdefense.com/2026/12/airbus-pushes-drone-killer-role-for-tiger-helo-after-french-success-in-middle-east",
-          "publishedAt": "2026-12-10T19:47:06+00:00",
           "source": "Breaking Defense"
         },
         {
@@ -326,19 +332,13 @@
           "url": "https://defensescoop.com/2026/12/09/electronic-warfare-modernization-emso-capabilities",
           "publishedAt": "2026-12-09T20:47:21+00:00",
           "source": "DefenseScoop"
-        },
-        {
-          "title": "Air Force moves to buy Chinese-made DJI drones to inform nuclear security training ops",
-          "url": "https://defensescoop.com/2026/12/09/air-force-dji-drones-nuclear-security-training-operations",
-          "publishedAt": "2026-12-09T12:00:00+00:00",
-          "source": "DefenseScoop"
         }
       ]
     },
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-11T16:00:33+00:00",
+      "updatedAt": "2026-12-11T17:00:32+00:00",
       "stories": [
         {
           "title": "TIME names Dario Amodei Person of the Year",
@@ -357,6 +357,18 @@
           "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
           "publishedAt": "2026-12-11T11:00:00+00:00",
           "source": "The Rundown AI"
+        },
+        {
+          "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+          "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers",
+          "publishedAt": "2026-12-11T16:10:27+00:00",
+          "source": "TechCrunch AI"
+        },
+        {
+          "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+          "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai",
+          "publishedAt": "2026-12-11T16:05:06+00:00",
+          "source": "TechCrunch AI"
         },
         {
           "title": "Jensen Huang had another bad day in Congress",
@@ -401,18 +413,6 @@
           "source": "TLDR AI"
         },
         {
-          "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-          "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal",
-          "publishedAt": "2026-12-11T07:41:20+00:00",
-          "source": "TechCrunch AI"
-        },
-        {
-          "title": "Nvidia’s stock gives back its Huang bump entirely",
-          "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely",
-          "publishedAt": "2026-12-11T00:55:42+00:00",
-          "source": "TechCrunch AI"
-        },
-        {
           "title": "OpenAI enters AI’s water fight with its own numbers",
           "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
           "publishedAt": "2026-12-10T11:00:00+00:00",
@@ -435,7 +435,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-11T16:00:33+00:00",
+      "updatedAt": "2026-12-11T17:00:32+00:00",
       "stories": [
         {
           "title": "How Hai Robotics doubled its contracted robots in three months",
@@ -531,7 +531,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-11T16:00:33+00:00",
+    "updatedAt": "2026-12-11T17:00:32+00:00",
     "stories": [
       {
         "title": "TIME names Dario Amodei Person of the Year",
@@ -561,10 +561,10 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "NASA's Voyager 1 probe phones home from interstellar space after 4 weeks of silence",
-        "url": "https://www.space.com/space-exploration/voyager/nasas-voyager-1-probe-phones-home-from-interstellar-space-after-4-weeks-of-silence",
-        "publishedAt": "2026-12-11T15:33:42+00:00",
-        "source": "Space.com",
+        "title": "What is Weight?",
+        "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/what-is-weight",
+        "publishedAt": "2026-12-11T16:59:22+00:00",
+        "source": "NASA",
         "topicId": "international-space",
         "topicName": "International Space",
         "bulletinRole": "lead"
@@ -579,10 +579,10 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "Lockheed demonstrates drone swarm autonomy, guided test of potential Stinger replacement",
-        "url": "https://www.defensenews.com/industry/techwatch/2026/12/11/lockheed-demonstrates-drone-swarm-autonomy-guided-test-of-potential-stinger-replacement",
-        "publishedAt": "2026-12-11T15:37:12+00:00",
-        "source": "Defense News",
+        "title": "The Army’s wheeled fleet needs Congress’s help",
+        "url": "https://breakingdefense.com/2026/12/the-armys-wheeled-fleet-needs-congresss-help",
+        "publishedAt": "2026-12-11T16:23:10+00:00",
+        "source": "Breaking Defense",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
         "bulletinRole": "lead"
@@ -615,9 +615,9 @@
         "bulletinRole": "noteworthy"
       },
       {
-        "title": "Replacing Trump-class battleships with destroyers would save $66 billion: CBO",
-        "url": "https://www.defensenews.com/naval/2026/12/11/replacing-trump-class-battleships-with-destroyers-would-save-66-billion-cbo",
-        "publishedAt": "2026-12-11T15:02:41+00:00",
+        "title": "German parliament approves €3 billion in military purchases, mostly Patriot missiles",
+        "url": "https://www.defensenews.com/global/europe/2026/12/11/german-parliament-approves-e3-billion-in-military-purchases-mostly-patriot-missiles",
+        "publishedAt": "2026-12-11T16:07:28+00:00",
         "source": "Defense News",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
