@@ -1,16 +1,22 @@
 {
-  "generatedAt": "2026-12-12T11:00:39+00:00",
+  "generatedAt": "2026-12-12T12:00:30+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-12T11:00:39+00:00",
+      "updatedAt": "2026-12-12T12:00:30+00:00",
       "stories": [
         {
           "title": "What comes next for the Space Development Agency",
           "url": "https://spacenews.com/what-comes-next-for-the-space-development-agency",
           "publishedAt": "2026-12-12T01:10:18+00:00",
           "source": "SpaceNews"
+        },
+        {
+          "title": "The Geminid meteor shower peaks Dec. 13-14 with up to 150 meteors per hour: Here's how to see it",
+          "url": "https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-peaks-dec-13-14-with-up-to-150-meteors-per-hour-heres-how-to-see-it",
+          "publishedAt": "2026-12-12T11:00:00+00:00",
+          "source": "Space.com"
         },
         {
           "title": "APOD: 2026 December 12 – Phaethon’s Brood",
@@ -41,12 +47,6 @@
           "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery",
           "publishedAt": "2026-12-11T19:22:28+00:00",
           "source": "NASA"
-        },
-        {
-          "title": "Watch the Geminid meteor shower peak online with these free livestreams",
-          "url": "https://www.space.com/stargazing/meteor-showers/watch-the-geminid-meteor-shower-peak-online-with-these-free-livestreams",
-          "publishedAt": "2026-12-11T18:00:00+00:00",
-          "source": "Space.com"
         },
         {
           "title": "Basic Object Motion",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-12T11:00:39+00:00",
+      "updatedAt": "2026-12-12T12:00:30+00:00",
       "stories": [
         {
           "title": "CSA seeks a CubeSat Mission 1 launch with options for four more",
@@ -186,7 +186,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-12T11:00:39+00:00",
+      "updatedAt": "2026-12-12T12:00:30+00:00",
       "stories": [
         {
           "title": "Minister McGuinty to announce defence critical minerals initiative and highlight Defence Industrial Strategy in Sudbury",
@@ -259,7 +259,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-12T11:00:39+00:00",
+      "updatedAt": "2026-12-12T12:00:30+00:00",
       "stories": [
         {
           "title": "Senate averts shutdown, passes funding stopgap with money for DoD AI, shipbuilding",
@@ -356,7 +356,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-12T11:00:39+00:00",
+      "updatedAt": "2026-12-12T12:00:30+00:00",
       "stories": [
         {
           "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
@@ -453,7 +453,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-12T11:00:39+00:00",
+      "updatedAt": "2026-12-12T12:00:30+00:00",
       "stories": [
         {
           "title": "The hidden data problem holding back physical AI",
@@ -549,7 +549,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-12T11:00:39+00:00",
+    "updatedAt": "2026-12-12T12:00:30+00:00",
     "stories": [
       {
         "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
@@ -615,6 +615,15 @@
         "bulletinRole": "lead"
       },
       {
+        "title": "The Geminid meteor shower peaks Dec. 13-14 with up to 150 meteors per hour: Here's how to see it",
+        "url": "https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-peaks-dec-13-14-with-up-to-150-meteors-per-hour-heres-how-to-see-it",
+        "publishedAt": "2026-12-12T11:00:00+00:00",
+        "source": "Space.com",
+        "topicId": "international-space",
+        "topicName": "International Space",
+        "bulletinRole": "noteworthy"
+      },
+      {
         "title": "APOD: 2026 December 12 – Phaethon’s Brood",
         "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood",
         "publishedAt": "2026-12-12T05:05:00+00:00",
@@ -627,15 +636,6 @@
         "title": "Kepler and SES link satellites by laser across orbits in SDA test",
         "url": "https://spaceq.ca/kepler-ses-laser-link-sda-test",
         "publishedAt": "2026-12-11T15:05:00+00:00",
-        "source": "SpaceQ",
-        "topicId": "canadian-space",
-        "topicName": "Canadian Space",
-        "bulletinRole": "noteworthy"
-      },
-      {
-        "title": "NordSpace sells payload space on four Wayfinder satellites",
-        "url": "https://spaceq.ca/nordspace-payload-space-wayfinder-satellites",
-        "publishedAt": "2026-12-11T12:23:00+00:00",
         "source": "SpaceQ",
         "topicId": "canadian-space",
         "topicName": "Canadian Space",
