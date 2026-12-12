@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-11T23:00:38+00:00",
+  "generatedAt": "2026-12-12T00:00:33+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-11T23:00:38+00:00",
+      "updatedAt": "2026-12-12T00:00:33+00:00",
       "stories": [
         {
           "title": "On this day in space! Dec. 11, 1972: NASA's Apollo 17 astronauts land on the moon, the last crewed lunar landing of the 20st century",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-11T23:00:38+00:00",
+      "updatedAt": "2026-12-12T00:00:33+00:00",
       "stories": [
         {
           "title": "CSA seeks a CubeSat Mission 1 launch with options for four more",
@@ -186,7 +186,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-11T23:00:38+00:00",
+      "updatedAt": "2026-12-12T00:00:33+00:00",
       "stories": [
         {
           "title": "Minister McGuinty to announce defence critical minerals initiative and highlight Defence Industrial Strategy in Sudbury",
@@ -259,7 +259,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-11T23:00:38+00:00",
+      "updatedAt": "2026-12-12T00:00:33+00:00",
       "stories": [
         {
           "title": "Adversary drone cooperation expands amid new, higher casualty numbers",
@@ -356,7 +356,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-11T23:00:38+00:00",
+      "updatedAt": "2026-12-12T00:00:33+00:00",
       "stories": [
         {
           "title": "TIME names Dario Amodei Person of the Year",
@@ -453,8 +453,14 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-11T23:00:38+00:00",
+      "updatedAt": "2026-12-12T00:00:33+00:00",
       "stories": [
+        {
+          "title": "The hidden data problem holding back physical AI",
+          "url": "https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai",
+          "publishedAt": "2026-12-11T22:37:08+00:00",
+          "source": "The Robot Report"
+        },
         {
           "title": "Why cataract surgery is an eye-opening challenge for robots",
           "url": "https://www.therobotreport.com/why-cataract-surgery-is-an-eye-opening-challenge-for-robots",
@@ -528,12 +534,6 @@
           "source": "IEEE Spectrum Robotics"
         },
         {
-          "title": "AMD acquires robotics simulation developer Robotec.ai",
-          "url": "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai",
-          "publishedAt": "2026-12-07T22:08:42+00:00",
-          "source": "The Robot Report"
-        },
-        {
           "title": "The Ups and Downs of Robot Sounds",
           "url": "https://spectrum.ieee.org/robot-sounds",
           "publishedAt": "2026-12-05T14:00:01+00:00",
@@ -549,7 +549,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-11T23:00:38+00:00",
+    "updatedAt": "2026-12-12T00:00:33+00:00",
     "stories": [
       {
         "title": "TIME names Dario Amodei Person of the Year",
@@ -606,9 +606,9 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "Why cataract surgery is an eye-opening challenge for robots",
-        "url": "https://www.therobotreport.com/why-cataract-surgery-is-an-eye-opening-challenge-for-robots",
-        "publishedAt": "2026-12-11T18:52:13+00:00",
+        "title": "The hidden data problem holding back physical AI",
+        "url": "https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai",
+        "publishedAt": "2026-12-11T22:37:08+00:00",
         "source": "The Robot Report",
         "topicId": "robotics",
         "topicName": "Robotics",
