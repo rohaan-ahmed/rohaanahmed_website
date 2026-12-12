@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-12T20:00:31+00:00",
+  "generatedAt": "2026-12-12T21:00:35+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-12T20:00:31+00:00",
+      "updatedAt": "2026-12-12T21:00:35+00:00",
       "stories": [
         {
           "title": "Geminid meteor shower weather forecast: Will skies be clear across the US on Dec. 13-14?",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-12T20:00:31+00:00",
+      "updatedAt": "2026-12-12T21:00:35+00:00",
       "stories": [
         {
           "title": "CSA seeks a CubeSat Mission 1 launch with options for four more",
@@ -180,7 +180,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-12T20:00:31+00:00",
+      "updatedAt": "2026-12-12T21:00:35+00:00",
       "stories": [
         {
           "title": "Minister McGuinty to announce defence critical minerals initiative and highlight Defence Industrial Strategy in Sudbury",
@@ -241,19 +241,13 @@
           "url": "https://www.canada.ca/en/department-national-defence/news/2026/12/minister-mcguinty-announces-17-million-contract-to-canadian-defence-company-dominion-dynamics-to-build-remote-marine-drone-technology-for-the-royal.html",
           "publishedAt": "2026-12-04T14:33:31+00:00",
           "source": "National Defence"
-        },
-        {
-          "title": "Minister McGuinty to announce investment in Canada’s naval mine countermeasures capability",
-          "url": "https://www.canada.ca/en/department-national-defence/news/2026/12/minister-mcguinty-to-announce-investment-in-canadas-naval-mine-countermeasures-capability.html",
-          "publishedAt": "2026-12-02T20:20:30+00:00",
-          "source": "National Defence"
         }
       ]
     },
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-12T20:00:31+00:00",
+      "updatedAt": "2026-12-12T21:00:35+00:00",
       "stories": [
         {
           "title": "Senate averts shutdown, passes funding stopgap with money for DoD AI, shipbuilding",
@@ -350,8 +344,14 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-12T20:00:31+00:00",
+      "updatedAt": "2026-12-12T21:00:35+00:00",
       "stories": [
+        {
+          "title": "Google may have paused its work with data labeling startup Mercor",
+          "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor",
+          "publishedAt": "2026-12-12T20:50:56+00:00",
+          "source": "TechCrunch AI"
+        },
         {
           "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
           "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
@@ -362,12 +362,6 @@
           "title": "OpenAI reportedly sees major revenue slowdown",
           "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
           "publishedAt": "2026-12-12T17:27:55+00:00",
-          "source": "TechCrunch AI"
-        },
-        {
-          "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-          "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot",
-          "publishedAt": "2026-12-12T00:11:21+00:00",
           "source": "TechCrunch AI"
         },
         {
@@ -447,7 +441,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-12T20:00:31+00:00",
+      "updatedAt": "2026-12-12T21:00:35+00:00",
       "stories": [
         {
           "title": "The hidden data problem holding back physical AI",
@@ -543,21 +537,21 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-12T20:00:31+00:00",
+    "updatedAt": "2026-12-12T21:00:35+00:00",
     "stories": [
       {
-        "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-        "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
-        "publishedAt": "2026-12-12T18:00:00+00:00",
+        "title": "Google may have paused its work with data labeling startup Mercor",
+        "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor",
+        "publishedAt": "2026-12-12T20:50:56+00:00",
         "source": "TechCrunch AI",
         "topicId": "artificial-intelligence",
         "topicName": "Artificial Intelligence",
         "bulletinRole": "lead"
       },
       {
-        "title": "OpenAI reportedly sees major revenue slowdown",
-        "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
-        "publishedAt": "2026-12-12T17:27:55+00:00",
+        "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+        "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
+        "publishedAt": "2026-12-12T18:00:00+00:00",
         "source": "TechCrunch AI",
         "topicId": "artificial-intelligence",
         "topicName": "Artificial Intelligence",
@@ -609,6 +603,15 @@
         "bulletinRole": "lead"
       },
       {
+        "title": "OpenAI reportedly sees major revenue slowdown",
+        "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
+        "publishedAt": "2026-12-12T17:27:55+00:00",
+        "source": "TechCrunch AI",
+        "topicId": "artificial-intelligence",
+        "topicName": "Artificial Intelligence",
+        "bulletinRole": "noteworthy"
+      },
+      {
         "title": "What comes next for the Space Development Agency",
         "url": "https://spacenews.com/what-comes-next-for-the-space-development-agency",
         "publishedAt": "2026-12-12T01:10:18+00:00",
@@ -621,15 +624,6 @@
         "title": "On this day in space! Dec. 12, 1967: NASA preps Pioneer 8 spacecraft to launch on a mission to study the sun",
         "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-12-2026",
         "publishedAt": "2026-12-12T14:28:24+00:00",
-        "source": "Space.com",
-        "topicId": "international-space",
-        "topicName": "International Space",
-        "bulletinRole": "noteworthy"
-      },
-      {
-        "title": "Watch an exclusive clip from NOVA's new Vera C. Rubin Telescope special, 'Universe in Motion' (video)",
-        "url": "https://www.space.com/astronomy/watch-an-exclusive-clip-from-novas-new-vera-c-rubin-telescope-special-universe-in-motion-video",
-        "publishedAt": "2026-12-12T13:00:00+00:00",
         "source": "Space.com",
         "topicId": "international-space",
         "topicName": "International Space",
@@ -748,8 +742,8 @@
     }
   ],
   "warnings": [
+    "Ottawa Citizen Defence Watch: 403 Client Error: Forbidden for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
     "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
-    "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
     "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
   ]
 }
