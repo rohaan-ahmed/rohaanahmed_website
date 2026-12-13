@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-13T21:00:32+00:00",
+  "generatedAt": "2026-12-13T22:00:31+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-13T21:00:32+00:00",
+      "updatedAt": "2026-12-13T22:00:31+00:00",
       "stories": [
         {
           "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
@@ -101,8 +101,14 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-13T21:00:32+00:00",
+      "updatedAt": "2026-12-13T22:00:31+00:00",
       "stories": [
+        {
+          "title": "Weekly ISS update: Kutryk tests moon dust foam for lunar bases",
+          "url": "https://spaceq.ca/weekly-iss-update-kutryk-tests-moon-dust-foam",
+          "publishedAt": "2026-12-13T21:07:46+00:00",
+          "source": "SpaceQ"
+        },
         {
           "title": "Canadarm3 heads for the Moon as the Canadian Space Index falls 5.8 per cent",
           "url": "https://spaceq.ca/the-weekly-close-december-11-2026",
@@ -164,12 +170,6 @@
           "source": "SpaceQ"
         },
         {
-          "title": "CSA seeks teams for lunar surface logistics study",
-          "url": "https://spaceq.ca/csa-lunar-surface-logistics-study",
-          "publishedAt": "2026-12-09T14:20:00+00:00",
-          "source": "SpaceQ"
-        },
-        {
           "title": "Canadian Space Agency astronaut Joshua Kutryk connects with students across Canada",
           "url": "https://www.canada.ca/en/space-agency/news/2026/12/canadian-space-agency-astronaut-joshua-kutryk-connects-with-students-across-canada.html",
           "publishedAt": "2026-12-08T14:25:08+00:00",
@@ -180,7 +180,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-13T21:00:32+00:00",
+      "updatedAt": "2026-12-13T22:00:31+00:00",
       "stories": [
         {
           "title": "Minister McGuinty to announce defence critical minerals initiative and highlight Defence Industrial Strategy in Sudbury",
@@ -247,7 +247,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-13T21:00:32+00:00",
+      "updatedAt": "2026-12-13T22:00:31+00:00",
       "stories": [
         {
           "title": "Senate averts shutdown, passes funding stopgap with money for DoD AI, shipbuilding",
@@ -344,8 +344,14 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-13T21:00:32+00:00",
+      "updatedAt": "2026-12-13T22:00:31+00:00",
       "stories": [
+        {
+          "title": "Next year, Apple could launch smart glasses and so many iPhones",
+          "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones",
+          "publishedAt": "2026-12-13T21:51:05+00:00",
+          "source": "TechCrunch AI"
+        },
         {
           "title": "Claude users’ biggest request is AI safety",
           "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
@@ -356,12 +362,6 @@
           "title": "There’s more to the AI viking slop that’s circulating the internet",
           "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet",
           "publishedAt": "2026-12-13T16:00:00+00:00",
-          "source": "TechCrunch AI"
-        },
-        {
-          "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-          "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks",
-          "publishedAt": "2026-12-13T15:00:00+00:00",
           "source": "TechCrunch AI"
         },
         {
@@ -441,7 +441,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-13T21:00:32+00:00",
+      "updatedAt": "2026-12-13T22:00:31+00:00",
       "stories": [
         {
           "title": "The hidden data problem holding back physical AI",
@@ -537,8 +537,17 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-13T21:00:32+00:00",
+    "updatedAt": "2026-12-13T22:00:31+00:00",
     "stories": [
+      {
+        "title": "Next year, Apple could launch smart glasses and so many iPhones",
+        "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones",
+        "publishedAt": "2026-12-13T21:51:05+00:00",
+        "source": "TechCrunch AI",
+        "topicId": "artificial-intelligence",
+        "topicName": "Artificial Intelligence",
+        "bulletinRole": "lead"
+      },
       {
         "title": "Claude users’ biggest request is AI safety",
         "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
@@ -549,18 +558,9 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "There’s more to the AI viking slop that’s circulating the internet",
-        "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet",
-        "publishedAt": "2026-12-13T16:00:00+00:00",
-        "source": "TechCrunch AI",
-        "topicId": "artificial-intelligence",
-        "topicName": "Artificial Intelligence",
-        "bulletinRole": "lead"
-      },
-      {
-        "title": "Canadarm3 heads for the Moon as the Canadian Space Index falls 5.8 per cent",
-        "url": "https://spaceq.ca/the-weekly-close-december-11-2026",
-        "publishedAt": "2026-12-13T20:35:48+00:00",
+        "title": "Weekly ISS update: Kutryk tests moon dust foam for lunar bases",
+        "url": "https://spaceq.ca/weekly-iss-update-kutryk-tests-moon-dust-foam",
+        "publishedAt": "2026-12-13T21:07:46+00:00",
         "source": "SpaceQ",
         "topicId": "canadian-space",
         "topicName": "Canadian Space",
@@ -603,6 +603,15 @@
         "bulletinRole": "lead"
       },
       {
+        "title": "Canadarm3 heads for the Moon as the Canadian Space Index falls 5.8 per cent",
+        "url": "https://spaceq.ca/the-weekly-close-december-11-2026",
+        "publishedAt": "2026-12-13T20:35:48+00:00",
+        "source": "SpaceQ",
+        "topicId": "canadian-space",
+        "topicName": "Canadian Space",
+        "bulletinRole": "noteworthy"
+      },
+      {
         "title": "On this day in space! Dec. 13, 2012: China's Chang'e-2 spacecraft flies by asteroid Toutatis",
         "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-13-2026",
         "publishedAt": "2026-12-13T15:32:31+00:00",
@@ -612,18 +621,9 @@
         "bulletinRole": "noteworthy"
       },
       {
-        "title": "As AI advances, can we still rely on encryption to secure satellite communications? (op-ed)",
-        "url": "https://www.space.com/space-exploration/satellites/as-ai-advances-can-we-still-rely-on-encryption-to-secure-satellite-communications-op-ed",
-        "publishedAt": "2026-12-13T15:00:00+00:00",
-        "source": "Space.com",
-        "topicId": "international-space",
-        "topicName": "International Space",
-        "bulletinRole": "noteworthy"
-      },
-      {
-        "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-        "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks",
-        "publishedAt": "2026-12-13T15:00:00+00:00",
+        "title": "There’s more to the AI viking slop that’s circulating the internet",
+        "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet",
+        "publishedAt": "2026-12-13T16:00:00+00:00",
         "source": "TechCrunch AI",
         "topicId": "artificial-intelligence",
         "topicName": "Artificial Intelligence",
@@ -742,7 +742,7 @@
     }
   ],
   "warnings": [
-    "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
+    "Ottawa Citizen Defence Watch: 403 Client Error: Forbidden for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
     "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
     "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
   ]
