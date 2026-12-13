@@ -1,11 +1,17 @@
 {
-  "generatedAt": "2026-12-13T10:00:32+00:00",
+  "generatedAt": "2026-12-13T11:00:30+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-13T10:00:32+00:00",
+      "updatedAt": "2026-12-13T11:00:30+00:00",
       "stories": [
+        {
+          "title": "A distant star's dusty disk may hold a portrait of our solar system as a baby",
+          "url": "https://www.space.com/astronomy/exoplanets/a-distant-stars-dusty-disk-may-hold-a-portrait-of-our-solar-system-as-a-baby",
+          "publishedAt": "2026-12-13T11:00:00+00:00",
+          "source": "Space.com"
+        },
         {
           "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
           "url": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes",
@@ -34,12 +40,6 @@
           "title": "Watch an exclusive clip from NOVA's new Vera C. Rubin Telescope special, 'Universe in Motion' (video)",
           "url": "https://www.space.com/astronomy/watch-an-exclusive-clip-from-novas-new-vera-c-rubin-telescope-special-universe-in-motion-video",
           "publishedAt": "2026-12-12T13:00:00+00:00",
-          "source": "Space.com"
-        },
-        {
-          "title": "The Geminid meteor shower peaks Dec. 13-14 with up to 150 meteors per hour: Here's how to see it",
-          "url": "https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-peaks-dec-13-14-with-up-to-150-meteors-per-hour-heres-how-to-see-it",
-          "publishedAt": "2026-12-12T11:00:00+00:00",
           "source": "Space.com"
         },
         {
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-13T10:00:32+00:00",
+      "updatedAt": "2026-12-13T11:00:30+00:00",
       "stories": [
         {
           "title": "CSA seeks a CubeSat Mission 1 launch with options for four more",
@@ -180,7 +180,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-13T10:00:32+00:00",
+      "updatedAt": "2026-12-13T11:00:30+00:00",
       "stories": [
         {
           "title": "Minister McGuinty to announce defence critical minerals initiative and highlight Defence Industrial Strategy in Sudbury",
@@ -247,7 +247,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-13T10:00:32+00:00",
+      "updatedAt": "2026-12-13T11:00:30+00:00",
       "stories": [
         {
           "title": "Senate averts shutdown, passes funding stopgap with money for DoD AI, shipbuilding",
@@ -344,7 +344,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-13T10:00:32+00:00",
+      "updatedAt": "2026-12-13T11:00:30+00:00",
       "stories": [
         {
           "title": "Google may have paused its work with data labeling startup Mercor",
@@ -441,7 +441,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-13T10:00:32+00:00",
+      "updatedAt": "2026-12-13T11:00:30+00:00",
       "stories": [
         {
           "title": "The hidden data problem holding back physical AI",
@@ -537,7 +537,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-13T10:00:32+00:00",
+    "updatedAt": "2026-12-13T11:00:30+00:00",
     "stories": [
       {
         "title": "Google may have paused its work with data labeling startup Mercor",
@@ -567,10 +567,10 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
-        "url": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes",
-        "publishedAt": "2026-12-13T05:05:00+00:00",
-        "source": "NASA",
+        "title": "A distant star's dusty disk may hold a portrait of our solar system as a baby",
+        "url": "https://www.space.com/astronomy/exoplanets/a-distant-stars-dusty-disk-may-hold-a-portrait-of-our-solar-system-as-a-baby",
+        "publishedAt": "2026-12-13T11:00:00+00:00",
+        "source": "Space.com",
         "topicId": "international-space",
         "topicName": "International Space",
         "bulletinRole": "lead"
@@ -603,6 +603,15 @@
         "bulletinRole": "lead"
       },
       {
+        "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes",
+        "publishedAt": "2026-12-13T05:05:00+00:00",
+        "source": "NASA",
+        "topicId": "international-space",
+        "topicName": "International Space",
+        "bulletinRole": "noteworthy"
+      },
+      {
         "title": "OpenAI reportedly sees major revenue slowdown",
         "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
         "publishedAt": "2026-12-12T17:27:55+00:00",
@@ -616,15 +625,6 @@
         "url": "https://www.space.com/stargazing/meteor-showers/geminid-meteor-shower-weather-forecast-will-skies-be-clear-across-the-us-on-dec-13-14",
         "publishedAt": "2026-12-12T15:00:00+00:00",
         "source": "Space.com",
-        "topicId": "international-space",
-        "topicName": "International Space",
-        "bulletinRole": "noteworthy"
-      },
-      {
-        "title": "What comes next for the Space Development Agency",
-        "url": "https://spacenews.com/what-comes-next-for-the-space-development-agency",
-        "publishedAt": "2026-12-12T01:10:18+00:00",
-        "source": "SpaceNews",
         "topicId": "international-space",
         "topicName": "International Space",
         "bulletinRole": "noteworthy"
