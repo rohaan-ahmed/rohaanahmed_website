@@ -1,11 +1,17 @@
 {
-  "generatedAt": "2026-12-13T05:00:34+00:00",
+  "generatedAt": "2026-12-13T06:00:32+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-13T05:00:34+00:00",
+      "updatedAt": "2026-12-13T06:00:32+00:00",
       "stories": [
+        {
+          "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes",
+          "publishedAt": "2026-12-13T05:05:00+00:00",
+          "source": "NASA"
+        },
         {
           "title": "Geminid meteor shower weather forecast: Will skies be clear across the US on Dec. 13-14?",
           "url": "https://www.space.com/stargazing/meteor-showers/geminid-meteor-shower-weather-forecast-will-skies-be-clear-across-the-us-on-dec-13-14",
@@ -55,12 +61,6 @@
           "source": "NASA"
         },
         {
-          "title": "Motion of Free Falling Object",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object",
-          "publishedAt": "2026-12-11T17:04:57+00:00",
-          "source": "NASA"
-        },
-        {
           "title": "Space Force targets budget and procurement rules in next phase of reforms",
           "url": "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms",
           "publishedAt": "2026-12-10T15:36:06+00:00",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-13T05:00:34+00:00",
+      "updatedAt": "2026-12-13T06:00:32+00:00",
       "stories": [
         {
           "title": "CSA seeks a CubeSat Mission 1 launch with options for four more",
@@ -180,7 +180,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-13T05:00:34+00:00",
+      "updatedAt": "2026-12-13T06:00:32+00:00",
       "stories": [
         {
           "title": "Minister McGuinty to announce defence critical minerals initiative and highlight Defence Industrial Strategy in Sudbury",
@@ -247,7 +247,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-13T05:00:34+00:00",
+      "updatedAt": "2026-12-13T06:00:32+00:00",
       "stories": [
         {
           "title": "Senate averts shutdown, passes funding stopgap with money for DoD AI, shipbuilding",
@@ -344,7 +344,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-13T05:00:34+00:00",
+      "updatedAt": "2026-12-13T06:00:32+00:00",
       "stories": [
         {
           "title": "Google may have paused its work with data labeling startup Mercor",
@@ -441,7 +441,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-13T05:00:34+00:00",
+      "updatedAt": "2026-12-13T06:00:32+00:00",
       "stories": [
         {
           "title": "The hidden data problem holding back physical AI",
@@ -537,7 +537,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-13T05:00:34+00:00",
+    "updatedAt": "2026-12-13T06:00:32+00:00",
     "stories": [
       {
         "title": "Google may have paused its work with data labeling startup Mercor",
@@ -567,10 +567,10 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "Geminid meteor shower weather forecast: Will skies be clear across the US on Dec. 13-14?",
-        "url": "https://www.space.com/stargazing/meteor-showers/geminid-meteor-shower-weather-forecast-will-skies-be-clear-across-the-us-on-dec-13-14",
-        "publishedAt": "2026-12-12T15:00:00+00:00",
-        "source": "Space.com",
+        "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes",
+        "publishedAt": "2026-12-13T05:05:00+00:00",
+        "source": "NASA",
         "topicId": "international-space",
         "topicName": "International Space",
         "bulletinRole": "lead"
@@ -612,19 +612,19 @@
         "bulletinRole": "noteworthy"
       },
       {
-        "title": "What comes next for the Space Development Agency",
-        "url": "https://spacenews.com/what-comes-next-for-the-space-development-agency",
-        "publishedAt": "2026-12-12T01:10:18+00:00",
-        "source": "SpaceNews",
+        "title": "Geminid meteor shower weather forecast: Will skies be clear across the US on Dec. 13-14?",
+        "url": "https://www.space.com/stargazing/meteor-showers/geminid-meteor-shower-weather-forecast-will-skies-be-clear-across-the-us-on-dec-13-14",
+        "publishedAt": "2026-12-12T15:00:00+00:00",
+        "source": "Space.com",
         "topicId": "international-space",
         "topicName": "International Space",
         "bulletinRole": "noteworthy"
       },
       {
-        "title": "On this day in space! Dec. 12, 1967: NASA preps Pioneer 8 spacecraft to launch on a mission to study the sun",
-        "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-12-2026",
-        "publishedAt": "2026-12-12T14:28:24+00:00",
-        "source": "Space.com",
+        "title": "What comes next for the Space Development Agency",
+        "url": "https://spacenews.com/what-comes-next-for-the-space-development-agency",
+        "publishedAt": "2026-12-12T01:10:18+00:00",
+        "source": "SpaceNews",
         "topicId": "international-space",
         "topicName": "International Space",
         "bulletinRole": "noteworthy"
@@ -742,8 +742,8 @@
     }
   ],
   "warnings": [
-    "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
     "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
+    "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
     "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
   ]
 }
