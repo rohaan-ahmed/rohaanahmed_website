@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-13T20:00:43+00:00",
+  "generatedAt": "2026-12-13T21:00:32+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-13T20:00:43+00:00",
+      "updatedAt": "2026-12-13T21:00:32+00:00",
       "stories": [
         {
           "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
@@ -101,8 +101,14 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-13T20:00:43+00:00",
+      "updatedAt": "2026-12-13T21:00:32+00:00",
       "stories": [
+        {
+          "title": "Canadarm3 heads for the Moon as the Canadian Space Index falls 5.8 per cent",
+          "url": "https://spaceq.ca/the-weekly-close-december-11-2026",
+          "publishedAt": "2026-12-13T20:35:48+00:00",
+          "source": "SpaceQ"
+        },
         {
           "title": "CSA seeks a CubeSat Mission 1 launch with options for four more",
           "url": "https://spaceq.ca/csa-cubesat-mission-1-launch-rfp",
@@ -164,12 +170,6 @@
           "source": "SpaceQ"
         },
         {
-          "title": "Selling your expertise isn’t giving up",
-          "url": "https://spaceq.ca/selling-your-expertise-isnt-giving-up",
-          "publishedAt": "2026-12-09T12:12:00+00:00",
-          "source": "SpaceQ"
-        },
-        {
           "title": "Canadian Space Agency astronaut Joshua Kutryk connects with students across Canada",
           "url": "https://www.canada.ca/en/space-agency/news/2026/12/canadian-space-agency-astronaut-joshua-kutryk-connects-with-students-across-canada.html",
           "publishedAt": "2026-12-08T14:25:08+00:00",
@@ -180,7 +180,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-13T20:00:43+00:00",
+      "updatedAt": "2026-12-13T21:00:32+00:00",
       "stories": [
         {
           "title": "Minister McGuinty to announce defence critical minerals initiative and highlight Defence Industrial Strategy in Sudbury",
@@ -247,7 +247,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-13T20:00:43+00:00",
+      "updatedAt": "2026-12-13T21:00:32+00:00",
       "stories": [
         {
           "title": "Senate averts shutdown, passes funding stopgap with money for DoD AI, shipbuilding",
@@ -344,7 +344,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-13T20:00:43+00:00",
+      "updatedAt": "2026-12-13T21:00:32+00:00",
       "stories": [
         {
           "title": "Claude users’ biggest request is AI safety",
@@ -441,7 +441,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-13T20:00:43+00:00",
+      "updatedAt": "2026-12-13T21:00:32+00:00",
       "stories": [
         {
           "title": "The hidden data problem holding back physical AI",
@@ -537,7 +537,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-13T20:00:43+00:00",
+    "updatedAt": "2026-12-13T21:00:32+00:00",
     "stories": [
       {
         "title": "Claude users’ biggest request is AI safety",
@@ -558,9 +558,9 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "CSA seeks a CubeSat Mission 1 launch with options for four more",
-        "url": "https://spaceq.ca/csa-cubesat-mission-1-launch-rfp",
-        "publishedAt": "2026-12-11T18:45:37+00:00",
+        "title": "Canadarm3 heads for the Moon as the Canadian Space Index falls 5.8 per cent",
+        "url": "https://spaceq.ca/the-weekly-close-december-11-2026",
+        "publishedAt": "2026-12-13T20:35:48+00:00",
         "source": "SpaceQ",
         "topicId": "canadian-space",
         "topicName": "Canadian Space",
@@ -742,8 +742,8 @@
     }
   ],
   "warnings": [
-    "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
     "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
+    "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
     "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
   ]
 }
