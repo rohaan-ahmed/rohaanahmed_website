@@ -1,11 +1,17 @@
 {
-  "generatedAt": "2026-12-14T12:00:44+00:00",
+  "generatedAt": "2026-12-14T13:00:35+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-14T12:00:44+00:00",
+      "updatedAt": "2026-12-14T13:00:35+00:00",
       "stories": [
+        {
+          "title": "What causes the mysterious flashes of light seen in the moon's Aristarchus crater?",
+          "url": "https://www.space.com/astronomy/moon/what-causes-the-mysterious-flashes-of-light-seen-in-the-moons-aristarchus-crater",
+          "publishedAt": "2026-12-14T13:00:00+00:00",
+          "source": "Space.com"
+        },
         {
           "title": "Geminid meteor shower 2026 puts on a spectacular show worldwide (photos)",
           "url": "https://www.space.com/stargazing/meteor-showers/geminid-meteor-shower-2026-puts-on-a-spectacular-show-worldwide-photos",
@@ -19,7 +25,7 @@
           "source": "Space.com"
         },
         {
-          "title": "SpaceX launches classified Space Force mission from California (photos)",
+          "title": "SpaceX launches classified Space Force mission from California (video, photos)",
           "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-classified-space-force-launch-ussf-321",
           "publishedAt": "2026-12-14T04:25:23+00:00",
           "source": "Space.com"
@@ -46,12 +52,6 @@
           "title": "On this day in space! Dec. 13, 2012: China's Chang'e-2 spacecraft flies by asteroid Toutatis",
           "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-13-2026",
           "publishedAt": "2026-12-13T15:32:31+00:00",
-          "source": "Space.com"
-        },
-        {
-          "title": "As AI advances, can we still rely on encryption to secure satellite communications? (op-ed)",
-          "url": "https://www.space.com/space-exploration/satellites/as-ai-advances-can-we-still-rely-on-encryption-to-secure-satellite-communications-op-ed",
-          "publishedAt": "2026-12-13T15:00:00+00:00",
           "source": "Space.com"
         },
         {
@@ -101,8 +101,14 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-14T12:00:44+00:00",
+      "updatedAt": "2026-12-14T13:00:35+00:00",
       "stories": [
+        {
+          "title": "CSA and ISRO sign letter of intent, building on March space pledge",
+          "url": "https://spaceq.ca/csa-isro-letter-of-intent-modi-visit",
+          "publishedAt": "2026-12-14T12:08:00+00:00",
+          "source": "SpaceQ"
+        },
         {
           "title": "Weekly ISS update: Kutryk tests moon dust foam for lunar bases",
           "url": "https://spaceq.ca/weekly-iss-update-kutryk-tests-moon-dust-foam",
@@ -164,12 +170,6 @@
           "source": "SpaceQ"
         },
         {
-          "title": "CSA seeks a Connected Care Medical Module to test on the ISS",
-          "url": "https://spaceq.ca/csa-connected-care-medical-module-iss-rfp",
-          "publishedAt": "2026-12-09T17:44:34+00:00",
-          "source": "SpaceQ"
-        },
-        {
           "title": "Canadian Space Agency astronaut Joshua Kutryk connects with students across Canada",
           "url": "https://www.canada.ca/en/space-agency/news/2026/12/canadian-space-agency-astronaut-joshua-kutryk-connects-with-students-across-canada.html",
           "publishedAt": "2026-12-08T14:25:08+00:00",
@@ -180,7 +180,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-14T12:00:44+00:00",
+      "updatedAt": "2026-12-14T13:00:35+00:00",
       "stories": [
         {
           "title": "Minister McGuinty to announce defence critical minerals initiative and highlight Defence Industrial Strategy in Sudbury",
@@ -247,7 +247,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-14T12:00:44+00:00",
+      "updatedAt": "2026-12-14T13:00:35+00:00",
       "stories": [
         {
           "title": "China shows stealth jets, copters, drones at in-your-face air show for the world",
@@ -344,7 +344,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-14T12:00:44+00:00",
+      "updatedAt": "2026-12-14T13:00:35+00:00",
       "stories": [
         {
           "title": "GPT-6.3 Astra wins back the crowd",
@@ -441,7 +441,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-14T12:00:44+00:00",
+      "updatedAt": "2026-12-14T13:00:35+00:00",
       "stories": [
         {
           "title": "The hidden data problem holding back physical AI",
@@ -537,7 +537,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-14T12:00:44+00:00",
+    "updatedAt": "2026-12-14T13:00:35+00:00",
     "stories": [
       {
         "title": "GPT-6.3 Astra wins back the crowd",
@@ -558,18 +558,18 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "Weekly ISS update: Kutryk tests moon dust foam for lunar bases",
-        "url": "https://spaceq.ca/weekly-iss-update-kutryk-tests-moon-dust-foam",
-        "publishedAt": "2026-12-13T21:07:46+00:00",
+        "title": "CSA and ISRO sign letter of intent, building on March space pledge",
+        "url": "https://spaceq.ca/csa-isro-letter-of-intent-modi-visit",
+        "publishedAt": "2026-12-14T12:08:00+00:00",
         "source": "SpaceQ",
         "topicId": "canadian-space",
         "topicName": "Canadian Space",
         "bulletinRole": "lead"
       },
       {
-        "title": "Geminid meteor shower 2026 puts on a spectacular show worldwide (photos)",
-        "url": "https://www.space.com/stargazing/meteor-showers/geminid-meteor-shower-2026-puts-on-a-spectacular-show-worldwide-photos",
-        "publishedAt": "2026-12-14T11:03:32+00:00",
+        "title": "What causes the mysterious flashes of light seen in the moon's Aristarchus crater?",
+        "url": "https://www.space.com/astronomy/moon/what-causes-the-mysterious-flashes-of-light-seen-in-the-moons-aristarchus-crater",
+        "publishedAt": "2026-12-14T13:00:00+00:00",
         "source": "Space.com",
         "topicId": "international-space",
         "topicName": "International Space",
@@ -603,6 +603,15 @@
         "bulletinRole": "lead"
       },
       {
+        "title": "Geminid meteor shower 2026 puts on a spectacular show worldwide (photos)",
+        "url": "https://www.space.com/stargazing/meteor-showers/geminid-meteor-shower-2026-puts-on-a-spectacular-show-worldwide-photos",
+        "publishedAt": "2026-12-14T11:03:32+00:00",
+        "source": "Space.com",
+        "topicId": "international-space",
+        "topicName": "International Space",
+        "bulletinRole": "noteworthy"
+      },
+      {
         "title": "NASA maps previously unknown structures at the most distant edges of our solar system",
         "url": "https://www.space.com/astronomy/solar-system/nasa-maps-previously-unknown-structures-at-the-most-distant-edges-of-our-solar-system",
         "publishedAt": "2026-12-14T11:00:00+00:00",
@@ -612,21 +621,12 @@
         "bulletinRole": "noteworthy"
       },
       {
-        "title": "Canadarm3 heads for the Moon as the Canadian Space Index falls 5.8 per cent",
-        "url": "https://spaceq.ca/the-weekly-close-december-11-2026",
-        "publishedAt": "2026-12-13T20:35:48+00:00",
+        "title": "Weekly ISS update: Kutryk tests moon dust foam for lunar bases",
+        "url": "https://spaceq.ca/weekly-iss-update-kutryk-tests-moon-dust-foam",
+        "publishedAt": "2026-12-13T21:07:46+00:00",
         "source": "SpaceQ",
         "topicId": "canadian-space",
         "topicName": "Canadian Space",
-        "bulletinRole": "noteworthy"
-      },
-      {
-        "title": "SpaceX launches classified Space Force mission from California (photos)",
-        "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-classified-space-force-launch-ussf-321",
-        "publishedAt": "2026-12-14T04:25:23+00:00",
-        "source": "Space.com",
-        "topicId": "international-space",
-        "topicName": "International Space",
         "bulletinRole": "noteworthy"
       }
     ]
