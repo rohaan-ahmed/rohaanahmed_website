@@ -1,11 +1,23 @@
 {
-  "generatedAt": "2026-12-14T11:00:37+00:00",
+  "generatedAt": "2026-12-14T12:00:44+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-14T11:00:37+00:00",
+      "updatedAt": "2026-12-14T12:00:44+00:00",
       "stories": [
+        {
+          "title": "Geminid meteor shower 2026 puts on a spectacular show worldwide (photos)",
+          "url": "https://www.space.com/stargazing/meteor-showers/geminid-meteor-shower-2026-puts-on-a-spectacular-show-worldwide-photos",
+          "publishedAt": "2026-12-14T11:03:32+00:00",
+          "source": "Space.com"
+        },
+        {
+          "title": "NASA maps previously unknown structures at the most distant edges of our solar system",
+          "url": "https://www.space.com/astronomy/solar-system/nasa-maps-previously-unknown-structures-at-the-most-distant-edges-of-our-solar-system",
+          "publishedAt": "2026-12-14T11:00:00+00:00",
+          "source": "Space.com"
+        },
         {
           "title": "SpaceX launches classified Space Force mission from California (photos)",
           "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-classified-space-force-launch-ussf-321",
@@ -40,18 +52,6 @@
           "title": "As AI advances, can we still rely on encryption to secure satellite communications? (op-ed)",
           "url": "https://www.space.com/space-exploration/satellites/as-ai-advances-can-we-still-rely-on-encryption-to-secure-satellite-communications-op-ed",
           "publishedAt": "2026-12-13T15:00:00+00:00",
-          "source": "Space.com"
-        },
-        {
-          "title": "'Mars Attacks!' at 30: Why Tim Burton's box-office bomb is actually a blast",
-          "url": "https://www.space.com/entertainment/space-movies-shows/mars-attacks-at-30-why-tim-burtons-box-office-bomb-is-actually-a-blast",
-          "publishedAt": "2026-12-13T13:00:00+00:00",
-          "source": "Space.com"
-        },
-        {
-          "title": "A distant star's dusty disk may hold a portrait of our solar system as a baby",
-          "url": "https://www.space.com/astronomy/exoplanets/a-distant-stars-dusty-disk-may-hold-a-portrait-of-our-solar-system-as-a-baby",
-          "publishedAt": "2026-12-13T11:00:00+00:00",
           "source": "Space.com"
         },
         {
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-14T11:00:37+00:00",
+      "updatedAt": "2026-12-14T12:00:44+00:00",
       "stories": [
         {
           "title": "Weekly ISS update: Kutryk tests moon dust foam for lunar bases",
@@ -180,7 +180,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-14T11:00:37+00:00",
+      "updatedAt": "2026-12-14T12:00:44+00:00",
       "stories": [
         {
           "title": "Minister McGuinty to announce defence critical minerals initiative and highlight Defence Industrial Strategy in Sudbury",
@@ -247,8 +247,14 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-14T11:00:37+00:00",
+      "updatedAt": "2026-12-14T12:00:44+00:00",
       "stories": [
+        {
+          "title": "China shows stealth jets, copters, drones at in-your-face air show for the world",
+          "url": "https://www.defensenews.com/global/asia-pacific/2026/12/14/china-shows-stealth-jets-copters-drones-at-in-your-face-air-show-for-the-world",
+          "publishedAt": "2026-12-14T11:34:35+00:00",
+          "source": "Defense News"
+        },
         {
           "title": "Senate averts shutdown, passes funding stopgap with money for DoD AI, shipbuilding",
           "url": "https://breakingdefense.com/2026/12/senate-averts-shutdown-passes-funding-stopgap-with-money-for-dod-ai-shipbuilding",
@@ -316,12 +322,6 @@
           "source": "Defense News"
         },
         {
-          "title": "Lockheed demonstrates drone swarm autonomy, guided test of potential Stinger replacement",
-          "url": "https://www.defensenews.com/industry/techwatch/2026/12/11/lockheed-demonstrates-drone-swarm-autonomy-guided-test-of-potential-stinger-replacement",
-          "publishedAt": "2026-12-11T15:37:12+00:00",
-          "source": "Defense News"
-        },
-        {
           "title": "National Academies report comes out against establishing a new cyber-focused military service",
           "url": "https://defensescoop.com/2026/12/11/national-academies-report-cyber-force-models",
           "publishedAt": "2026-12-11T16:16:20+00:00",
@@ -344,7 +344,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-14T11:00:37+00:00",
+      "updatedAt": "2026-12-14T12:00:44+00:00",
       "stories": [
         {
           "title": "GPT-6.3 Astra wins back the crowd",
@@ -441,7 +441,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-14T11:00:37+00:00",
+      "updatedAt": "2026-12-14T12:00:44+00:00",
       "stories": [
         {
           "title": "The hidden data problem holding back physical AI",
@@ -537,7 +537,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-14T11:00:37+00:00",
+    "updatedAt": "2026-12-14T12:00:44+00:00",
     "stories": [
       {
         "title": "GPT-6.3 Astra wins back the crowd",
@@ -567,9 +567,9 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "SpaceX launches classified Space Force mission from California (photos)",
-        "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-classified-space-force-launch-ussf-321",
-        "publishedAt": "2026-12-14T04:25:23+00:00",
+        "title": "Geminid meteor shower 2026 puts on a spectacular show worldwide (photos)",
+        "url": "https://www.space.com/stargazing/meteor-showers/geminid-meteor-shower-2026-puts-on-a-spectacular-show-worldwide-photos",
+        "publishedAt": "2026-12-14T11:03:32+00:00",
         "source": "Space.com",
         "topicId": "international-space",
         "topicName": "International Space",
@@ -585,10 +585,10 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "Senate averts shutdown, passes funding stopgap with money for DoD AI, shipbuilding",
-        "url": "https://breakingdefense.com/2026/12/senate-averts-shutdown-passes-funding-stopgap-with-money-for-dod-ai-shipbuilding",
-        "publishedAt": "2026-12-12T02:01:21+00:00",
-        "source": "Breaking Defense",
+        "title": "China shows stealth jets, copters, drones at in-your-face air show for the world",
+        "url": "https://www.defensenews.com/global/asia-pacific/2026/12/14/china-shows-stealth-jets-copters-drones-at-in-your-face-air-show-for-the-world",
+        "publishedAt": "2026-12-14T11:34:35+00:00",
+        "source": "Defense News",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
         "bulletinRole": "lead"
@@ -603,6 +603,15 @@
         "bulletinRole": "lead"
       },
       {
+        "title": "NASA maps previously unknown structures at the most distant edges of our solar system",
+        "url": "https://www.space.com/astronomy/solar-system/nasa-maps-previously-unknown-structures-at-the-most-distant-edges-of-our-solar-system",
+        "publishedAt": "2026-12-14T11:00:00+00:00",
+        "source": "Space.com",
+        "topicId": "international-space",
+        "topicName": "International Space",
+        "bulletinRole": "noteworthy"
+      },
+      {
         "title": "Canadarm3 heads for the Moon as the Canadian Space Index falls 5.8 per cent",
         "url": "https://spaceq.ca/the-weekly-close-december-11-2026",
         "publishedAt": "2026-12-13T20:35:48+00:00",
@@ -612,19 +621,10 @@
         "bulletinRole": "noteworthy"
       },
       {
-        "title": "APOD: 2026 December 14 – Wings of the Seagull Nebula",
-        "url": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula",
-        "publishedAt": "2026-12-14T05:05:00+00:00",
-        "source": "NASA",
-        "topicId": "international-space",
-        "topicName": "International Space",
-        "bulletinRole": "noteworthy"
-      },
-      {
-        "title": "Record Heat in California’s Coastal Waters",
-        "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters",
-        "publishedAt": "2026-12-14T05:01:00+00:00",
-        "source": "NASA",
+        "title": "SpaceX launches classified Space Force mission from California (photos)",
+        "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-classified-space-force-launch-ussf-321",
+        "publishedAt": "2026-12-14T04:25:23+00:00",
+        "source": "Space.com",
         "topicId": "international-space",
         "topicName": "International Space",
         "bulletinRole": "noteworthy"
@@ -742,8 +742,8 @@
     }
   ],
   "warnings": [
-    "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
     "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
+    "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
     "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
   ]
 }
