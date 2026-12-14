@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-14T13:00:35+00:00",
+  "generatedAt": "2026-12-14T14:00:39+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-14T13:00:35+00:00",
+      "updatedAt": "2026-12-14T14:00:39+00:00",
       "stories": [
         {
           "title": "What causes the mysterious flashes of light seen in the moon's Aristarchus crater?",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-14T13:00:35+00:00",
+      "updatedAt": "2026-12-14T14:00:39+00:00",
       "stories": [
         {
           "title": "CSA and ISRO sign letter of intent, building on March space pledge",
@@ -180,7 +180,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-14T13:00:35+00:00",
+      "updatedAt": "2026-12-14T14:00:39+00:00",
       "stories": [
         {
           "title": "Minister McGuinty to announce defence critical minerals initiative and highlight Defence Industrial Strategy in Sudbury",
@@ -247,8 +247,20 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-14T13:00:35+00:00",
+      "updatedAt": "2026-12-14T14:00:39+00:00",
       "stories": [
+        {
+          "title": "Beyond the tyranny of distance: Rethinking military readiness in the Pacific",
+          "url": "https://breakingdefense.com/2026/12/beyond-the-tyranny-of-distance-rethinking-military-readiness-in-the-pacific",
+          "publishedAt": "2026-12-14T13:50:00+00:00",
+          "source": "Breaking Defense"
+        },
+        {
+          "title": "Defense tech industry bracing for funding contraction",
+          "url": "https://breakingdefense.com/2026/12/defense-tech-industry-bracing-for-funding-contraction",
+          "publishedAt": "2026-12-14T13:30:00+00:00",
+          "source": "Breaking Defense"
+        },
         {
           "title": "China shows stealth jets, copters, drones at in-your-face air show for the world",
           "url": "https://www.defensenews.com/global/asia-pacific/2026/12/14/china-shows-stealth-jets-copters-drones-at-in-your-face-air-show-for-the-world",
@@ -280,22 +292,10 @@
           "source": "Breaking Defense"
         },
         {
-          "title": "Over 20 companies demoed EW manpacks for Army in start of rolling evaluations: Official",
-          "url": "https://breakingdefense.com/2026/12/over-20-companies-demoed-ew-manpacks-for-army-in-start-of-rolling-evaluations-official",
-          "publishedAt": "2026-12-11T19:00:00+00:00",
-          "source": "Breaking Defense"
-        },
-        {
           "title": "Troops’ pay raises outlined as Congress debates budget | Headlines",
           "url": "https://www.defensenews.com/video/2026/12/11/troops-pay-raises-outlined-as-congress-debates-budget-headlines",
           "publishedAt": "2026-12-11T19:16:12+00:00",
           "source": "Defense News"
-        },
-        {
-          "title": "Space Force leaders say ties with Canada, closest allies remain strong despite political turmoil",
-          "url": "https://breakingdefense.com/2026/12/space-force-leaders-say-ties-with-canada-closest-allies-remain-strong-despite-political-turmoil",
-          "publishedAt": "2026-12-11T18:13:22+00:00",
-          "source": "Breaking Defense"
         },
         {
           "title": "Congressional authorizers shield MQ-9 Reaper from cuts amid MMA advancement",
@@ -344,7 +344,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-14T13:00:35+00:00",
+      "updatedAt": "2026-12-14T14:00:39+00:00",
       "stories": [
         {
           "title": "GPT-6.3 Astra wins back the crowd",
@@ -441,7 +441,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-14T13:00:35+00:00",
+      "updatedAt": "2026-12-14T14:00:39+00:00",
       "stories": [
         {
           "title": "The hidden data problem holding back physical AI",
@@ -537,7 +537,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-14T13:00:35+00:00",
+    "updatedAt": "2026-12-14T14:00:39+00:00",
     "stories": [
       {
         "title": "GPT-6.3 Astra wins back the crowd",
@@ -585,10 +585,10 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "China shows stealth jets, copters, drones at in-your-face air show for the world",
-        "url": "https://www.defensenews.com/global/asia-pacific/2026/12/14/china-shows-stealth-jets-copters-drones-at-in-your-face-air-show-for-the-world",
-        "publishedAt": "2026-12-14T11:34:35+00:00",
-        "source": "Defense News",
+        "title": "Beyond the tyranny of distance: Rethinking military readiness in the Pacific",
+        "url": "https://breakingdefense.com/2026/12/beyond-the-tyranny-of-distance-rethinking-military-readiness-in-the-pacific",
+        "publishedAt": "2026-12-14T13:50:00+00:00",
+        "source": "Breaking Defense",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
         "bulletinRole": "lead"
@@ -603,30 +603,30 @@
         "bulletinRole": "lead"
       },
       {
+        "title": "Defense tech industry bracing for funding contraction",
+        "url": "https://breakingdefense.com/2026/12/defense-tech-industry-bracing-for-funding-contraction",
+        "publishedAt": "2026-12-14T13:30:00+00:00",
+        "source": "Breaking Defense",
+        "topicId": "international-defence-technology",
+        "topicName": "International Defence Technology",
+        "bulletinRole": "noteworthy"
+      },
+      {
+        "title": "China shows stealth jets, copters, drones at in-your-face air show for the world",
+        "url": "https://www.defensenews.com/global/asia-pacific/2026/12/14/china-shows-stealth-jets-copters-drones-at-in-your-face-air-show-for-the-world",
+        "publishedAt": "2026-12-14T11:34:35+00:00",
+        "source": "Defense News",
+        "topicId": "international-defence-technology",
+        "topicName": "International Defence Technology",
+        "bulletinRole": "noteworthy"
+      },
+      {
         "title": "Geminid meteor shower 2026 puts on a spectacular show worldwide (photos)",
         "url": "https://www.space.com/stargazing/meteor-showers/geminid-meteor-shower-2026-puts-on-a-spectacular-show-worldwide-photos",
         "publishedAt": "2026-12-14T11:03:32+00:00",
         "source": "Space.com",
         "topicId": "international-space",
         "topicName": "International Space",
-        "bulletinRole": "noteworthy"
-      },
-      {
-        "title": "NASA maps previously unknown structures at the most distant edges of our solar system",
-        "url": "https://www.space.com/astronomy/solar-system/nasa-maps-previously-unknown-structures-at-the-most-distant-edges-of-our-solar-system",
-        "publishedAt": "2026-12-14T11:00:00+00:00",
-        "source": "Space.com",
-        "topicId": "international-space",
-        "topicName": "International Space",
-        "bulletinRole": "noteworthy"
-      },
-      {
-        "title": "Weekly ISS update: Kutryk tests moon dust foam for lunar bases",
-        "url": "https://spaceq.ca/weekly-iss-update-kutryk-tests-moon-dust-foam",
-        "publishedAt": "2026-12-13T21:07:46+00:00",
-        "source": "SpaceQ",
-        "topicId": "canadian-space",
-        "topicName": "Canadian Space",
         "bulletinRole": "noteworthy"
       }
     ]
@@ -742,8 +742,8 @@
     }
   ],
   "warnings": [
-    "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
     "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
+    "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
     "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
   ]
 }
