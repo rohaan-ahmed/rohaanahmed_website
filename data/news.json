@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-15T10:00:36+00:00",
+  "generatedAt": "2026-12-15T11:00:34+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-15T10:00:36+00:00",
+      "updatedAt": "2026-12-15T11:00:34+00:00",
       "stories": [
         {
           "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-15T10:00:36+00:00",
+      "updatedAt": "2026-12-15T11:00:34+00:00",
       "stories": [
         {
           "title": "In Defence of Canada briefing: MacKinnon says security is implicit in launch act",
@@ -186,7 +186,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-15T10:00:36+00:00",
+      "updatedAt": "2026-12-15T11:00:34+00:00",
       "stories": [
         {
           "title": "Government of Canada announces first-ever Defence Critical Minerals Framework",
@@ -247,7 +247,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-15T10:00:36+00:00",
+      "updatedAt": "2026-12-15T11:00:34+00:00",
       "stories": [
         {
           "title": "Four European nations order Patriot interceptors worth $2.6 billion made in Bavaria",
@@ -344,8 +344,20 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-15T10:00:36+00:00",
+      "updatedAt": "2026-12-15T11:00:34+00:00",
       "stories": [
+        {
+          "title": "OpenAI’s Skydive previews the future of computer use",
+          "url": "https://openai.com/index/meet-skydive",
+          "publishedAt": "2026-12-15T10:00:00+00:00",
+          "source": "The Rundown AI"
+        },
+        {
+          "title": "Anthropic lets Claude build your phone’s widgets",
+          "url": "https://claude.com/resources/articles/make-widgets",
+          "publishedAt": "2026-12-15T10:00:00+00:00",
+          "source": "The Rundown AI"
+        },
         {
           "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
           "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
@@ -423,25 +435,13 @@
           "url": "https://www.instagram.com/rowancheung?_bhlid=749f8f0f31b8715fe454f64aef92e38d3e7d510e",
           "publishedAt": "2026-12-11T11:00:00+00:00",
           "source": "The Rundown AI"
-        },
-        {
-          "title": "Anthropic’s Claude Duet AI agent goes global",
-          "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
-          "publishedAt": "2026-12-11T11:00:00+00:00",
-          "source": "The Rundown AI"
-        },
-        {
-          "title": "OpenAI enters AI’s water fight with its own numbers",
-          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-          "publishedAt": "2026-12-10T11:00:00+00:00",
-          "source": "The Rundown AI"
         }
       ]
     },
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-15T10:00:36+00:00",
+      "updatedAt": "2026-12-15T11:00:34+00:00",
       "stories": [
         {
           "title": "Video Friday: Kangaroo Hit the Beach for Some Fun in the Sun",
@@ -477,21 +477,21 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-15T10:00:36+00:00",
+    "updatedAt": "2026-12-15T11:00:34+00:00",
     "stories": [
       {
-        "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
-        "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
-        "publishedAt": "2026-12-15T00:46:47+00:00",
-        "source": "TechCrunch AI",
+        "title": "OpenAI’s Skydive previews the future of computer use",
+        "url": "https://openai.com/index/meet-skydive",
+        "publishedAt": "2026-12-15T10:00:00+00:00",
+        "source": "The Rundown AI",
         "topicId": "artificial-intelligence",
         "topicName": "Artificial Intelligence",
         "bulletinRole": "lead"
       },
       {
-        "title": "GPT-6.3 Astra wins back the crowd",
-        "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-        "publishedAt": "2026-12-14T10:00:00+00:00",
+        "title": "Anthropic lets Claude build your phone’s widgets",
+        "url": "https://claude.com/resources/articles/make-widgets",
+        "publishedAt": "2026-12-15T10:00:00+00:00",
         "source": "The Rundown AI",
         "topicId": "artificial-intelligence",
         "topicName": "Artificial Intelligence",
@@ -682,8 +682,8 @@
     }
   ],
   "warnings": [
-    "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
     "The Robot Report: 403 Client Error: Forbidden for url: https://www.therobotreport.com/feed/",
+    "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
     "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
     "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
   ]
