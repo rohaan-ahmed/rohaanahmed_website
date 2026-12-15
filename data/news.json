@@ -1,11 +1,17 @@
 {
-  "generatedAt": "2026-12-15T11:00:34+00:00",
+  "generatedAt": "2026-12-15T12:00:36+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-15T11:00:34+00:00",
+      "updatedAt": "2026-12-15T12:00:36+00:00",
       "stories": [
+        {
+          "title": "Astronomers discover 2 supermassive black holes are locked in a record-breaking cosmic embrace",
+          "url": "https://www.space.com/astronomy/black-holes/astronomers-discover-2-supermassive-black-holes-are-locked-in-a-record-breaking-cosmic-embrace",
+          "publishedAt": "2026-12-15T11:00:00+00:00",
+          "source": "Space.com"
+        },
         {
           "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
           "url": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun",
@@ -55,12 +61,6 @@
           "source": "Space.com"
         },
         {
-          "title": "Venus may have once been habitable — but for 10 times shorter than we thought",
-          "url": "https://www.space.com/astronomy/venus/venus-may-have-once-been-habitable-but-for-10-times-shorter-than-we-thought",
-          "publishedAt": "2026-12-14T17:00:00+00:00",
-          "source": "Space.com"
-        },
-        {
           "title": "What comes next for the Space Development Agency",
           "url": "https://spacenews.com/what-comes-next-for-the-space-development-agency",
           "publishedAt": "2026-12-12T01:10:18+00:00",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-15T11:00:34+00:00",
+      "updatedAt": "2026-12-15T12:00:36+00:00",
       "stories": [
         {
           "title": "In Defence of Canada briefing: MacKinnon says security is implicit in launch act",
@@ -186,7 +186,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-15T11:00:34+00:00",
+      "updatedAt": "2026-12-15T12:00:36+00:00",
       "stories": [
         {
           "title": "Government of Canada announces first-ever Defence Critical Minerals Framework",
@@ -247,7 +247,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-15T11:00:34+00:00",
+      "updatedAt": "2026-12-15T12:00:36+00:00",
       "stories": [
         {
           "title": "Four European nations order Patriot interceptors worth $2.6 billion made in Bavaria",
@@ -344,7 +344,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-15T11:00:34+00:00",
+      "updatedAt": "2026-12-15T12:00:36+00:00",
       "stories": [
         {
           "title": "OpenAI’s Skydive previews the future of computer use",
@@ -441,7 +441,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-15T11:00:34+00:00",
+      "updatedAt": "2026-12-15T12:00:36+00:00",
       "stories": [
         {
           "title": "Video Friday: Kangaroo Hit the Beach for Some Fun in the Sun",
@@ -477,7 +477,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-15T11:00:34+00:00",
+    "updatedAt": "2026-12-15T12:00:36+00:00",
     "stories": [
       {
         "title": "OpenAI’s Skydive previews the future of computer use",
@@ -507,10 +507,10 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
-        "url": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun",
-        "publishedAt": "2026-12-15T05:05:00+00:00",
-        "source": "NASA",
+        "title": "Astronomers discover 2 supermassive black holes are locked in a record-breaking cosmic embrace",
+        "url": "https://www.space.com/astronomy/black-holes/astronomers-discover-2-supermassive-black-holes-are-locked-in-a-record-breaking-cosmic-embrace",
+        "publishedAt": "2026-12-15T11:00:00+00:00",
+        "source": "Space.com",
         "topicId": "international-space",
         "topicName": "International Space",
         "bulletinRole": "lead"
@@ -552,21 +552,21 @@
         "bulletinRole": "noteworthy"
       },
       {
-        "title": "Many Shades of Lake Magadi",
-        "url": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi",
-        "publishedAt": "2026-12-15T05:01:00+00:00",
+        "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun",
+        "publishedAt": "2026-12-15T05:05:00+00:00",
         "source": "NASA",
         "topicId": "international-space",
         "topicName": "International Space",
         "bulletinRole": "noteworthy"
       },
       {
-        "title": "NorthStar hires MDA Space’s Shereen Zahawi for investor relations",
-        "url": "https://spaceq.ca/northstar-investor-relations-shereen-zahawi",
-        "publishedAt": "2026-12-14T12:09:00+00:00",
-        "source": "SpaceQ",
-        "topicId": "canadian-space",
-        "topicName": "Canadian Space",
+        "title": "Many Shades of Lake Magadi",
+        "url": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi",
+        "publishedAt": "2026-12-15T05:01:00+00:00",
+        "source": "NASA",
+        "topicId": "international-space",
+        "topicName": "International Space",
         "bulletinRole": "noteworthy"
       }
     ]
