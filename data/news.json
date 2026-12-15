@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-15T22:03:28+00:00",
+  "generatedAt": "2026-12-15T23:00:34+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-15T22:03:28+00:00",
+      "updatedAt": "2026-12-15T23:00:34+00:00",
       "stories": [
         {
           "title": "A dead NASA Mars orbiter could help find a 'holy grail' in the search for Red Planet life",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-15T22:03:28+00:00",
+      "updatedAt": "2026-12-15T23:00:34+00:00",
       "stories": [
         {
           "title": "MacDonald signals Canadian interest in ESA human spaceflight",
@@ -192,7 +192,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-15T22:03:28+00:00",
+      "updatedAt": "2026-12-15T23:00:34+00:00",
       "stories": [
         {
           "title": "His Majesty’s Canadian Ship Regina returns from Operations HORIZON and NEON",
@@ -265,8 +265,14 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-15T22:03:28+00:00",
+      "updatedAt": "2026-12-15T23:00:34+00:00",
       "stories": [
+        {
+          "title": "House scuttles rule to advance $1.1T defense policy bill",
+          "url": "https://breakingdefense.com/2026/12/house-scuttles-rule-to-advance-1-1t-defense-policy-bill",
+          "publishedAt": "2026-12-15T22:20:09+00:00",
+          "source": "Breaking Defense"
+        },
         {
           "title": "Estonian defense plan delays ballistic missile push, outlines CV90 future",
           "url": "https://breakingdefense.com/2026/12/estonian-defense-plan-delays-ballistic-missile-push-outlines-cv90-future",
@@ -301,12 +307,6 @@
           "title": "LaNeve’s Army Chief nomination hits Senate roadblock amid bipartisan concerns",
           "url": "https://breakingdefense.com/2026/12/laneves-army-chief-nomination-hits-senate-roadblock-amid-bipartisan-concerns",
           "publishedAt": "2026-12-15T17:35:00+00:00",
-          "source": "Breaking Defense"
-        },
-        {
-          "title": "General Atomics reopens Reaper production, pushing back on DoD replacement plans",
-          "url": "https://breakingdefense.com/2026/12/general-atomics-reopens-reaper-production-pushing-back-on-dod-replacement-plans",
-          "publishedAt": "2026-12-15T17:17:52+00:00",
           "source": "Breaking Defense"
         },
         {
@@ -362,7 +362,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-15T22:03:28+00:00",
+      "updatedAt": "2026-12-15T23:00:34+00:00",
       "stories": [
         {
           "title": "OpenAI’s Skydive previews the future of computer use",
@@ -459,7 +459,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-15T22:03:28+00:00",
+      "updatedAt": "2026-12-15T23:00:34+00:00",
       "stories": [
         {
           "title": "Will a cuter robot get physical AI into homes faster?",
@@ -501,7 +501,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-15T22:03:28+00:00",
+    "updatedAt": "2026-12-15T23:00:34+00:00",
     "stories": [
       {
         "title": "OpenAI’s Skydive previews the future of computer use",
@@ -549,9 +549,9 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "Estonian defense plan delays ballistic missile push, outlines CV90 future",
-        "url": "https://breakingdefense.com/2026/12/estonian-defense-plan-delays-ballistic-missile-push-outlines-cv90-future",
-        "publishedAt": "2026-12-15T21:30:56+00:00",
+        "title": "House scuttles rule to advance $1.1T defense policy bill",
+        "url": "https://breakingdefense.com/2026/12/house-scuttles-rule-to-advance-1-1t-defense-policy-bill",
+        "publishedAt": "2026-12-15T22:20:09+00:00",
         "source": "Breaking Defense",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
@@ -585,9 +585,9 @@
         "bulletinRole": "noteworthy"
       },
       {
-        "title": "SPACECOM looking to allies to fill ‘gaps’ in space capabilities: Whiting",
-        "url": "https://breakingdefense.com/2026/12/spacecom-looking-to-allies-to-fill-gaps-in-space-capabilities-whiting",
-        "publishedAt": "2026-12-15T19:40:00+00:00",
+        "title": "Estonian defense plan delays ballistic missile push, outlines CV90 future",
+        "url": "https://breakingdefense.com/2026/12/estonian-defense-plan-delays-ballistic-missile-push-outlines-cv90-future",
+        "publishedAt": "2026-12-15T21:30:56+00:00",
         "source": "Breaking Defense",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
@@ -706,9 +706,9 @@
     }
   ],
   "warnings": [
-    "Ottawa Citizen Defence Watch: 403 Client Error: Forbidden for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
-    "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
     "The Robot Report: 403 Client Error: Forbidden for url: https://www.therobotreport.com/feed/",
+    "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
+    "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
     "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
   ]
 }
