@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-15T00:00:38+00:00",
+  "generatedAt": "2026-12-15T01:00:44+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-15T00:00:38+00:00",
+      "updatedAt": "2026-12-15T01:00:44+00:00",
       "stories": [
         {
           "title": "NASA Invites Media to Boeing’s Starliner Launch",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-15T00:00:38+00:00",
+      "updatedAt": "2026-12-15T01:00:44+00:00",
       "stories": [
         {
           "title": "In Defence of Canada briefing: MacKinnon says security is implicit in launch act",
@@ -186,7 +186,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-15T00:00:38+00:00",
+      "updatedAt": "2026-12-15T01:00:44+00:00",
       "stories": [
         {
           "title": "Government of Canada announces first-ever Defence Critical Minerals Framework",
@@ -247,7 +247,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-15T00:00:38+00:00",
+      "updatedAt": "2026-12-15T01:00:44+00:00",
       "stories": [
         {
           "title": "EU backs visa ban for foreign personnel who served with Russian military",
@@ -344,8 +344,14 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-15T00:00:38+00:00",
+      "updatedAt": "2026-12-15T01:00:44+00:00",
       "stories": [
+        {
+          "title": "Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out",
+          "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
+          "publishedAt": "2026-12-15T00:46:47+00:00",
+          "source": "TechCrunch AI"
+        },
         {
           "title": "GPT-6.3 Astra wins back the crowd",
           "url": "https://openai.com/index/introducing-gpt-6-3-astra",
@@ -359,7 +365,7 @@
           "source": "The Rundown AI"
         },
         {
-          "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+          "title": "Perplexity raises at $35B valuation with participation from Nvidia",
           "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia",
           "publishedAt": "2026-12-14T20:41:52+00:00",
           "source": "TechCrunch AI"
@@ -371,28 +377,40 @@
           "source": "TechCrunch AI"
         },
         {
-          "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-          "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update",
-          "publishedAt": "2026-12-14T19:32:28+00:00",
-          "source": "TechCrunch AI"
+          "title": "Inkling 2 Mini Base (7 minute read)",
+          "url": "https://thinkingmachines.ai/news/inkling-2-mini-base",
+          "publishedAt": "2026-12-14T00:00:00+00:00",
+          "source": "TLDR AI"
         },
         {
-          "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-          "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds",
-          "publishedAt": "2026-12-14T17:00:00+00:00",
-          "source": "TechCrunch AI"
+          "title": "Can You Recover a Base Model From Its Chat Model? (15 minute read)",
+          "url": "https://www.lesswrong.com/posts/DFQyysDAnMuhKm4ck/base-model-reversion-can-you-really-recover-a-base-model",
+          "publishedAt": "2026-12-14T00:00:00+00:00",
+          "source": "TLDR AI"
         },
         {
-          "title": "Google’s new Gemini agent takes on Muse and Instinct",
-          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct",
-          "publishedAt": "2026-12-14T17:00:00+00:00",
-          "source": "TechCrunch AI"
+          "title": "The Superpowers plugin is probably making your AI coding agent worse (4 minute read)",
+          "url": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent",
+          "publishedAt": "2026-12-14T00:00:00+00:00",
+          "source": "TLDR AI"
         },
         {
-          "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-          "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones",
-          "publishedAt": "2026-12-13T21:51:05+00:00",
-          "source": "TechCrunch AI"
+          "title": "PSIVal: Measuring Personal Superintelligence Over Long Horizons (36 minute read)",
+          "url": "https://research.meta.ai/blog/psival",
+          "publishedAt": "2026-12-14T00:00:00+00:00",
+          "source": "TLDR AI"
+        },
+        {
+          "title": "Introducing Phonon Nano (11 minute read)",
+          "url": "https://www.fermionresearch.com/research/phonon-nano",
+          "publishedAt": "2026-12-14T00:00:00+00:00",
+          "source": "TLDR AI"
+        },
+        {
+          "title": "OpenAI Presents a Proposed Proof of the ABC Conjecture (120 minute read)",
+          "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+          "publishedAt": "2026-12-14T00:00:00+00:00",
+          "source": "TLDR AI"
         },
         {
           "title": "TIME names Dario Amodei Person of the Year",
@@ -417,80 +435,14 @@
           "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
           "publishedAt": "2026-12-10T11:00:00+00:00",
           "source": "The Rundown AI"
-        },
-        {
-          "title": "Google’s Gemini agent gets coworkers of its own",
-          "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion",
-          "publishedAt": "2026-12-10T11:00:00+00:00",
-          "source": "The Rundown AI"
-        },
-        {
-          "title": "Google’s next Banana brings editing to the forefront",
-          "url": "https://deepmind.google/models/model-cards/nano-banana-3",
-          "publishedAt": "2026-12-09T11:00:00+00:00",
-          "source": "The Rundown AI"
-        },
-        {
-          "title": "Microsoft lobbies Washington for a stop button on AI",
-          "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait",
-          "publishedAt": "2026-12-09T11:00:00+00:00",
-          "source": "The Rundown AI"
         }
       ]
     },
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-15T00:00:38+00:00",
+      "updatedAt": "2026-12-15T01:00:44+00:00",
       "stories": [
-        {
-          "title": "Meet the robots helping FedEx deliver packages through the holidays",
-          "url": "https://www.therobotreport.com/meet-the-robots-helping-fedex-deliver-packages-through-the-holidays",
-          "publishedAt": "2026-12-14T21:06:41+00:00",
-          "source": "The Robot Report"
-        },
-        {
-          "title": "The hidden data problem holding back physical AI",
-          "url": "https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai",
-          "publishedAt": "2026-12-11T22:37:08+00:00",
-          "source": "The Robot Report"
-        },
-        {
-          "title": "Why cataract surgery is an eye-opening challenge for robots",
-          "url": "https://www.therobotreport.com/why-cataract-surgery-is-an-eye-opening-challenge-for-robots",
-          "publishedAt": "2026-12-11T18:52:13+00:00",
-          "source": "The Robot Report"
-        },
-        {
-          "title": "How Hai Robotics doubled its contracted robots in three months",
-          "url": "https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months",
-          "publishedAt": "2026-12-10T23:49:12+00:00",
-          "source": "The Robot Report"
-        },
-        {
-          "title": "Black Forest Labs acquires mimic robotics",
-          "url": "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics",
-          "publishedAt": "2026-12-10T21:46:09+00:00",
-          "source": "The Robot Report"
-        },
-        {
-          "title": "Teradyne Robotics sues China’s Dobot over cobot patents",
-          "url": "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents",
-          "publishedAt": "2026-12-10T16:27:27+00:00",
-          "source": "The Robot Report"
-        },
-        {
-          "title": "ARLOG turns AutoStore ports into 24/7 automated picking stations",
-          "url": "https://www.therobotreport.com/arlog-turns-autostore-ports-into-24-7-automated-picking-stations",
-          "publishedAt": "2026-12-09T23:29:14+00:00",
-          "source": "The Robot Report"
-        },
-        {
-          "title": "Inside Neuralink’s brain-controlled robot arm",
-          "url": "https://www.therobotreport.com/inside-neuralinks-brain-controlled-robot-arm",
-          "publishedAt": "2026-12-09T19:41:35+00:00",
-          "source": "The Robot Report"
-        },
         {
           "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
           "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots",
@@ -498,28 +450,10 @@
           "source": "TechCrunch Robotics"
         },
         {
-          "title": "A surgeon’s take on J&J’s Monarch robot for kidney stones",
-          "url": "https://www.therobotreport.com/a-surgeons-take-on-jjs-monarch-robot-for-kidney-stones",
-          "publishedAt": "2026-12-09T15:40:38+00:00",
-          "source": "The Robot Report"
-        },
-        {
           "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
           "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing",
           "publishedAt": "2026-12-09T12:00:00+00:00",
           "source": "TechCrunch Robotics"
-        },
-        {
-          "title": "Why biomechanical accuracy matters more than photorealism in humanoid training",
-          "url": "https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training",
-          "publishedAt": "2026-12-09T00:01:30+00:00",
-          "source": "The Robot Report"
-        },
-        {
-          "title": "Burro’s mobile robots finding new fields of work",
-          "url": "https://www.therobotreport.com/burro-mobile-robots-finding-new-fields-of-work",
-          "publishedAt": "2026-12-08T18:44:41+00:00",
-          "source": "The Robot Report"
         },
         {
           "title": "Russia Wants to Protect Its Data Centers From Drone Attacks",
@@ -537,20 +471,20 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-15T00:00:38+00:00",
+    "updatedAt": "2026-12-15T01:00:44+00:00",
     "stories": [
       {
-        "title": "GPT-6.3 Astra wins back the crowd",
-        "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-        "publishedAt": "2026-12-14T10:00:00+00:00",
-        "source": "The Rundown AI",
+        "title": "Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out",
+        "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
+        "publishedAt": "2026-12-15T00:46:47+00:00",
+        "source": "TechCrunch AI",
         "topicId": "artificial-intelligence",
         "topicName": "Artificial Intelligence",
         "bulletinRole": "lead"
       },
       {
-        "title": "Meta’s brain AI pulls movie clips from MRI scans",
-        "url": "https://aidemos.atmeta.com/universal-brain/blog",
+        "title": "GPT-6.3 Astra wins back the crowd",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra",
         "publishedAt": "2026-12-14T10:00:00+00:00",
         "source": "The Rundown AI",
         "topicId": "artificial-intelligence",
@@ -594,10 +528,10 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "Meet the robots helping FedEx deliver packages through the holidays",
-        "url": "https://www.therobotreport.com/meet-the-robots-helping-fedex-deliver-packages-through-the-holidays",
-        "publishedAt": "2026-12-14T21:06:41+00:00",
-        "source": "The Robot Report",
+        "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+        "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots",
+        "publishedAt": "2026-12-09T21:17:22+00:00",
+        "source": "TechCrunch Robotics",
         "topicId": "robotics",
         "topicName": "Robotics",
         "bulletinRole": "lead"
@@ -742,9 +676,9 @@
     }
   ],
   "warnings": [
-    "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
     "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
-    "Vanguard: <unknown>:662:33: not well-formed (invalid token)",
-    "TLDR AI: 404 Client Error: Not Found for url: https://tldr.tech/ai/2026-11-23"
+    "The Robot Report: 403 Client Error: Forbidden for url: https://www.therobotreport.com/feed/",
+    "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
+    "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
   ]
 }
