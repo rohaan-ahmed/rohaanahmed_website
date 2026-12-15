@@ -1,11 +1,23 @@
 {
-  "generatedAt": "2026-12-15T13:00:35+00:00",
+  "generatedAt": "2026-12-15T14:00:35+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-15T13:00:35+00:00",
+      "updatedAt": "2026-12-15T14:00:35+00:00",
       "stories": [
+        {
+          "title": "Kazakhstan, home of Baikonur Cosmodrome, signs US-led Artemis Accords for moon exploration",
+          "url": "https://www.space.com/space-exploration/artemis/kazakhstan-home-of-baikonur-cosmodrome-signs-us-led-artemis-accords-for-moon-exploration",
+          "publishedAt": "2026-12-15T13:00:00+00:00",
+          "source": "Space.com"
+        },
+        {
+          "title": "Hubble Reveals the Darker Side of Star Formation",
+          "url": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation",
+          "publishedAt": "2026-12-15T13:25:33+00:00",
+          "source": "NASA"
+        },
         {
           "title": "Astronomers discover 2 supermassive black holes are locked in a record-breaking cosmic embrace",
           "url": "https://www.space.com/astronomy/black-holes/astronomers-discover-2-supermassive-black-holes-are-locked-in-a-record-breaking-cosmic-embrace",
@@ -49,18 +61,6 @@
           "source": "Space.com"
         },
         {
-          "title": "Cyclones Spinning in Opposite Directions",
-          "url": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions",
-          "publishedAt": "2026-12-14T19:08:48+00:00",
-          "source": "NASA"
-        },
-        {
-          "title": "Surprise! Rocket Lab launches mystery satellite for confidential customer (photo)",
-          "url": "https://www.space.com/space-exploration/launches-spacecraft/rocket-lab-electron-surprise-launch-confidential-customer-insight-in-shining-armor",
-          "publishedAt": "2026-12-14T17:06:23+00:00",
-          "source": "Space.com"
-        },
-        {
           "title": "What comes next for the Space Development Agency",
           "url": "https://spacenews.com/what-comes-next-for-the-space-development-agency",
           "publishedAt": "2026-12-12T01:10:18+00:00",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-15T13:00:35+00:00",
+      "updatedAt": "2026-12-15T14:00:35+00:00",
       "stories": [
         {
           "title": "Canada’s astronaut year: Hansen to the moon, Kutryk to the ISS",
@@ -186,7 +186,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-15T13:00:35+00:00",
+      "updatedAt": "2026-12-15T14:00:35+00:00",
       "stories": [
         {
           "title": "Government of Canada announces first-ever Defence Critical Minerals Framework",
@@ -247,7 +247,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-15T13:00:35+00:00",
+      "updatedAt": "2026-12-15T14:00:35+00:00",
       "stories": [
         {
           "title": "Four European nations order Patriot interceptors worth $2.6 billion made in Bavaria",
@@ -344,7 +344,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-15T13:00:35+00:00",
+      "updatedAt": "2026-12-15T14:00:35+00:00",
       "stories": [
         {
           "title": "OpenAI’s Skydive previews the future of computer use",
@@ -441,7 +441,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-15T13:00:35+00:00",
+      "updatedAt": "2026-12-15T14:00:35+00:00",
       "stories": [
         {
           "title": "Video Friday: Kangaroo Hit the Beach for Some Fun in the Sun",
@@ -466,18 +466,12 @@
           "url": "https://spectrum.ieee.org/russian-data-centers-drone-attacks",
           "publishedAt": "2026-12-08T13:00:01+00:00",
           "source": "IEEE Spectrum Robotics"
-        },
-        {
-          "title": "The Ups and Downs of Robot Sounds",
-          "url": "https://spectrum.ieee.org/robot-sounds",
-          "publishedAt": "2026-12-05T14:00:01+00:00",
-          "source": "IEEE Spectrum Robotics"
         }
       ]
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-15T13:00:35+00:00",
+    "updatedAt": "2026-12-15T14:00:35+00:00",
     "stories": [
       {
         "title": "OpenAI’s Skydive previews the future of computer use",
@@ -507,9 +501,9 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "Astronomers discover 2 supermassive black holes are locked in a record-breaking cosmic embrace",
-        "url": "https://www.space.com/astronomy/black-holes/astronomers-discover-2-supermassive-black-holes-are-locked-in-a-record-breaking-cosmic-embrace",
-        "publishedAt": "2026-12-15T11:00:00+00:00",
+        "title": "Kazakhstan, home of Baikonur Cosmodrome, signs US-led Artemis Accords for moon exploration",
+        "url": "https://www.space.com/space-exploration/artemis/kazakhstan-home-of-baikonur-cosmodrome-signs-us-led-artemis-accords-for-moon-exploration",
+        "publishedAt": "2026-12-15T13:00:00+00:00",
         "source": "Space.com",
         "topicId": "international-space",
         "topicName": "International Space",
@@ -543,6 +537,15 @@
         "bulletinRole": "lead"
       },
       {
+        "title": "Hubble Reveals the Darker Side of Star Formation",
+        "url": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation",
+        "publishedAt": "2026-12-15T13:25:33+00:00",
+        "source": "NASA",
+        "topicId": "international-space",
+        "topicName": "International Space",
+        "bulletinRole": "noteworthy"
+      },
+      {
         "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
         "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct",
         "publishedAt": "2026-12-15T12:41:58+00:00",
@@ -555,15 +558,6 @@
         "title": "Claude now lets you create widgets on iOS and Android",
         "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android",
         "publishedAt": "2026-12-15T12:24:20+00:00",
-        "source": "TechCrunch AI",
-        "topicId": "artificial-intelligence",
-        "topicName": "Artificial Intelligence",
-        "bulletinRole": "noteworthy"
-      },
-      {
-        "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-        "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how",
-        "publishedAt": "2026-12-15T12:00:00+00:00",
         "source": "TechCrunch AI",
         "topicId": "artificial-intelligence",
         "topicName": "Artificial Intelligence",
@@ -684,7 +678,7 @@
   "warnings": [
     "The Robot Report: 403 Client Error: Forbidden for url: https://www.therobotreport.com/feed/",
     "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
-    "Vanguard: <unknown>:662:33: not well-formed (invalid token)",
-    "Ottawa Citizen Defence Watch: 403 Client Error: Forbidden for url: https://ottawacitizen.com/tag/defence-watch/feed.xml"
+    "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
+    "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
   ]
 }
