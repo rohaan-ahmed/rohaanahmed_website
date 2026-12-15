@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-15T09:00:32+00:00",
+  "generatedAt": "2026-12-15T10:00:36+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-15T09:00:32+00:00",
+      "updatedAt": "2026-12-15T10:00:36+00:00",
       "stories": [
         {
           "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-15T09:00:32+00:00",
+      "updatedAt": "2026-12-15T10:00:36+00:00",
       "stories": [
         {
           "title": "In Defence of Canada briefing: MacKinnon says security is implicit in launch act",
@@ -186,7 +186,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-15T09:00:32+00:00",
+      "updatedAt": "2026-12-15T10:00:36+00:00",
       "stories": [
         {
           "title": "Government of Canada announces first-ever Defence Critical Minerals Framework",
@@ -247,8 +247,14 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-15T09:00:32+00:00",
+      "updatedAt": "2026-12-15T10:00:36+00:00",
       "stories": [
+        {
+          "title": "Four European nations order Patriot interceptors worth $2.6 billion made in Bavaria",
+          "url": "https://www.defensenews.com/global/europe/2026/12/15/four-european-nations-order-patriot-interceptors-worth-2-6-billion-made-in-bavaria",
+          "publishedAt": "2026-12-15T09:43:30+00:00",
+          "source": "Defense News"
+        },
         {
           "title": "Trump says Turkey made a deal to get rid of Russian S-400 missile defenses",
           "url": "https://www.defensenews.com/air/2026/12/15/trump-says-turkey-made-a-deal-to-get-rid-of-russian-s-400-missile-defenses",
@@ -316,12 +322,6 @@
           "source": "Breaking Defense"
         },
         {
-          "title": "Buzz off: US Army wants uniforms to repel insects",
-          "url": "https://www.defensenews.com/industry/techwatch/2026/12/14/buzz-off-us-army-wants-uniforms-to-repel-insects",
-          "publishedAt": "2026-12-14T15:56:37+00:00",
-          "source": "Defense News"
-        },
-        {
           "title": "Congressional authorizers shield MQ-9 Reaper from cuts amid MMA advancement",
           "url": "https://defensescoop.com/2026/12/11/congress-ndaa-mq-9-reaper-mma-drone-programs",
           "publishedAt": "2026-12-11T21:11:16+00:00",
@@ -344,7 +344,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-15T09:00:32+00:00",
+      "updatedAt": "2026-12-15T10:00:36+00:00",
       "stories": [
         {
           "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
@@ -441,7 +441,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-15T09:00:32+00:00",
+      "updatedAt": "2026-12-15T10:00:36+00:00",
       "stories": [
         {
           "title": "Video Friday: Kangaroo Hit the Beach for Some Fun in the Sun",
@@ -477,7 +477,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-15T09:00:32+00:00",
+    "updatedAt": "2026-12-15T10:00:36+00:00",
     "stories": [
       {
         "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
@@ -525,9 +525,9 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "Trump says Turkey made a deal to get rid of Russian S-400 missile defenses",
-        "url": "https://www.defensenews.com/air/2026/12/15/trump-says-turkey-made-a-deal-to-get-rid-of-russian-s-400-missile-defenses",
-        "publishedAt": "2026-12-15T08:52:47+00:00",
+        "title": "Four European nations order Patriot interceptors worth $2.6 billion made in Bavaria",
+        "url": "https://www.defensenews.com/global/europe/2026/12/15/four-european-nations-order-patriot-interceptors-worth-2-6-billion-made-in-bavaria",
+        "publishedAt": "2026-12-15T09:43:30+00:00",
         "source": "Defense News",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
@@ -543,6 +543,15 @@
         "bulletinRole": "lead"
       },
       {
+        "title": "Trump says Turkey made a deal to get rid of Russian S-400 missile defenses",
+        "url": "https://www.defensenews.com/air/2026/12/15/trump-says-turkey-made-a-deal-to-get-rid-of-russian-s-400-missile-defenses",
+        "publishedAt": "2026-12-15T08:52:47+00:00",
+        "source": "Defense News",
+        "topicId": "international-defence-technology",
+        "topicName": "International Defence Technology",
+        "bulletinRole": "noteworthy"
+      },
+      {
         "title": "Many Shades of Lake Magadi",
         "url": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi",
         "publishedAt": "2026-12-15T05:01:00+00:00",
@@ -555,15 +564,6 @@
         "title": "NorthStar hires MDA Space’s Shereen Zahawi for investor relations",
         "url": "https://spaceq.ca/northstar-investor-relations-shereen-zahawi",
         "publishedAt": "2026-12-14T12:09:00+00:00",
-        "source": "SpaceQ",
-        "topicId": "canadian-space",
-        "topicName": "Canadian Space",
-        "bulletinRole": "noteworthy"
-      },
-      {
-        "title": "CSA and ISRO sign letter of intent, building on March space pledge",
-        "url": "https://spaceq.ca/csa-isro-letter-of-intent-modi-visit",
-        "publishedAt": "2026-12-14T12:08:00+00:00",
         "source": "SpaceQ",
         "topicId": "canadian-space",
         "topicName": "Canadian Space",
@@ -682,8 +682,8 @@
     }
   ],
   "warnings": [
-    "The Robot Report: 403 Client Error: Forbidden for url: https://www.therobotreport.com/feed/",
     "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
+    "The Robot Report: 403 Client Error: Forbidden for url: https://www.therobotreport.com/feed/",
     "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
     "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
   ]
