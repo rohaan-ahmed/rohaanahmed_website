@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-15T21:00:44+00:00",
+  "generatedAt": "2026-12-15T22:00:34+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-15T21:00:44+00:00",
+      "updatedAt": "2026-12-15T22:00:34+00:00",
       "stories": [
         {
           "title": "'Fallout' season 3 teaser trailer shows off the series' iconic giant robot, Liberty Prime (video)",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-15T21:00:44+00:00",
+      "updatedAt": "2026-12-15T22:00:34+00:00",
       "stories": [
         {
           "title": "MacDonald signals Canadian interest in ESA human spaceflight",
@@ -192,7 +192,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-15T21:00:44+00:00",
+      "updatedAt": "2026-12-15T22:00:34+00:00",
       "stories": [
         {
           "title": "His Majesty’s Canadian Ship Regina returns from Operations HORIZON and NEON",
@@ -265,8 +265,14 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-15T21:00:44+00:00",
+      "updatedAt": "2026-12-15T22:00:34+00:00",
       "stories": [
+        {
+          "title": "Estonian defense plan delays ballistic missile push, outlines CV90 future",
+          "url": "https://breakingdefense.com/2026/12/estonian-defense-plan-delays-ballistic-missile-push-outlines-cv90-future",
+          "publishedAt": "2026-12-15T21:30:56+00:00",
+          "source": "Breaking Defense"
+        },
         {
           "title": "SPACECOM looking to allies to fill ‘gaps’ in space capabilities: Whiting",
           "url": "https://breakingdefense.com/2026/12/spacecom-looking-to-allies-to-fill-gaps-in-space-capabilities-whiting",
@@ -308,12 +314,6 @@
           "url": "https://www.defensenews.com/video/2026/12/15/automatic-draft-registration-set-to-begin",
           "publishedAt": "2026-12-15T18:03:17+00:00",
           "source": "Defense News"
-        },
-        {
-          "title": "NATO places $2.7 billion order for Patriot interceptors from RTX, MBDA joint venture",
-          "url": "https://breakingdefense.com/2026/12/nato-places-2-7-billion-order-for-patriot-interceptors-from-rtx-mbda-joint-venture",
-          "publishedAt": "2026-12-15T15:59:06+00:00",
-          "source": "Breaking Defense"
         },
         {
           "title": "4 vendors win drone ‘bomber’ competition as Pentagon prepares to buy new robotic attack capabilities",
@@ -362,7 +362,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-15T21:00:44+00:00",
+      "updatedAt": "2026-12-15T22:00:34+00:00",
       "stories": [
         {
           "title": "OpenAI’s Skydive previews the future of computer use",
@@ -377,6 +377,12 @@
           "source": "The Rundown AI"
         },
         {
+          "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+          "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model",
+          "publishedAt": "2026-12-15T21:34:10+00:00",
+          "source": "TechCrunch AI"
+        },
+        {
           "title": "A new kind of cyberattack is targeting coding agents",
           "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents",
           "publishedAt": "2026-12-15T20:49:47+00:00",
@@ -386,12 +392,6 @@
           "title": "Will a cuter robot get physical AI into homes faster?",
           "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster",
           "publishedAt": "2026-12-15T20:28:45+00:00",
-          "source": "TechCrunch AI"
-        },
-        {
-          "title": "AI agents are running into a busywork problem",
-          "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem",
-          "publishedAt": "2026-12-15T19:48:51+00:00",
           "source": "TechCrunch AI"
         },
         {
@@ -459,7 +459,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-15T21:00:44+00:00",
+      "updatedAt": "2026-12-15T22:00:34+00:00",
       "stories": [
         {
           "title": "Will a cuter robot get physical AI into homes faster?",
@@ -501,7 +501,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-15T21:00:44+00:00",
+    "updatedAt": "2026-12-15T22:00:34+00:00",
     "stories": [
       {
         "title": "OpenAI’s Skydive previews the future of computer use",
@@ -549,9 +549,9 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "SPACECOM looking to allies to fill ‘gaps’ in space capabilities: Whiting",
-        "url": "https://breakingdefense.com/2026/12/spacecom-looking-to-allies-to-fill-gaps-in-space-capabilities-whiting",
-        "publishedAt": "2026-12-15T19:40:00+00:00",
+        "title": "Estonian defense plan delays ballistic missile push, outlines CV90 future",
+        "url": "https://breakingdefense.com/2026/12/estonian-defense-plan-delays-ballistic-missile-push-outlines-cv90-future",
+        "publishedAt": "2026-12-15T21:30:56+00:00",
         "source": "Breaking Defense",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
@@ -585,10 +585,10 @@
         "bulletinRole": "noteworthy"
       },
       {
-        "title": "Pilot program will test firefighting drone aircraft at military bases",
-        "url": "https://www.defensenews.com/congress/2026/12/15/pilot-program-will-test-firefighting-drone-aircraft-at-military-bases",
-        "publishedAt": "2026-12-15T20:26:25+00:00",
-        "source": "Defense News",
+        "title": "SPACECOM looking to allies to fill ‘gaps’ in space capabilities: Whiting",
+        "url": "https://breakingdefense.com/2026/12/spacecom-looking-to-allies-to-fill-gaps-in-space-capabilities-whiting",
+        "publishedAt": "2026-12-15T19:40:00+00:00",
+        "source": "Breaking Defense",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
         "bulletinRole": "noteworthy"
@@ -706,9 +706,9 @@
     }
   ],
   "warnings": [
-    "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
+    "Ottawa Citizen Defence Watch: 403 Client Error: Forbidden for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
     "The Robot Report: 403 Client Error: Forbidden for url: https://www.therobotreport.com/feed/",
-    "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
+    "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
     "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
   ]
 }
