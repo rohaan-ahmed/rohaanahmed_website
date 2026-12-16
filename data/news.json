@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-15T23:00:34+00:00",
+  "generatedAt": "2026-12-16T00:00:44+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-15T23:00:34+00:00",
+      "updatedAt": "2026-12-16T00:00:44+00:00",
       "stories": [
         {
           "title": "A dead NASA Mars orbiter could help find a 'holy grail' in the search for Red Planet life",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-15T23:00:34+00:00",
+      "updatedAt": "2026-12-16T00:00:44+00:00",
       "stories": [
         {
           "title": "MacDonald signals Canadian interest in ESA human spaceflight",
@@ -192,7 +192,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-15T23:00:34+00:00",
+      "updatedAt": "2026-12-16T00:00:44+00:00",
       "stories": [
         {
           "title": "His Majesty’s Canadian Ship Regina returns from Operations HORIZON and NEON",
@@ -265,7 +265,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-15T23:00:34+00:00",
+      "updatedAt": "2026-12-16T00:00:44+00:00",
       "stories": [
         {
           "title": "House scuttles rule to advance $1.1T defense policy bill",
@@ -278,6 +278,12 @@
           "url": "https://breakingdefense.com/2026/12/estonian-defense-plan-delays-ballistic-missile-push-outlines-cv90-future",
           "publishedAt": "2026-12-15T21:30:56+00:00",
           "source": "Breaking Defense"
+        },
+        {
+          "title": "DOD-led industry day, new Hegseth memo reflect Trump administration’s latest plans for new Autonomous Warfare Command",
+          "url": "https://defensescoop.com/2026/12/15/autonomous-warfare-command-hegseth-industry-day",
+          "publishedAt": "2026-12-15T23:54:01+00:00",
+          "source": "DefenseScoop"
         },
         {
           "title": "SPACECOM looking to allies to fill ‘gaps’ in space capabilities: Whiting",
@@ -350,20 +356,26 @@
           "url": "https://defensescoop.com/2026/12/14/f-15-tasks-anduril-cca-drone-missile-live-fire-program-first",
           "publishedAt": "2026-12-14T21:09:20+00:00",
           "source": "DefenseScoop"
-        },
-        {
-          "title": "Congressional authorizers shield MQ-9 Reaper from cuts amid MMA advancement",
-          "url": "https://defensescoop.com/2026/12/11/congress-ndaa-mq-9-reaper-mma-drone-programs",
-          "publishedAt": "2026-12-11T21:11:16+00:00",
-          "source": "DefenseScoop"
         }
       ]
     },
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-15T23:00:34+00:00",
+      "updatedAt": "2026-12-16T00:00:44+00:00",
       "stories": [
+        {
+          "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+          "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks",
+          "publishedAt": "2026-12-15T23:48:41+00:00",
+          "source": "TechCrunch AI"
+        },
+        {
+          "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+          "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation",
+          "publishedAt": "2026-12-15T23:35:00+00:00",
+          "source": "TechCrunch AI"
+        },
         {
           "title": "OpenAI’s Skydive previews the future of computer use",
           "url": "https://openai.com/index/meet-skydive",
@@ -380,18 +392,6 @@
           "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
           "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model",
           "publishedAt": "2026-12-15T21:34:10+00:00",
-          "source": "TechCrunch AI"
-        },
-        {
-          "title": "A new kind of cyberattack is targeting coding agents",
-          "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents",
-          "publishedAt": "2026-12-15T20:49:47+00:00",
-          "source": "TechCrunch AI"
-        },
-        {
-          "title": "Will a cuter robot get physical AI into homes faster?",
-          "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster",
-          "publishedAt": "2026-12-15T20:28:45+00:00",
           "source": "TechCrunch AI"
         },
         {
@@ -459,7 +459,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-15T23:00:34+00:00",
+      "updatedAt": "2026-12-16T00:00:44+00:00",
       "stories": [
         {
           "title": "Will a cuter robot get physical AI into homes faster?",
@@ -501,22 +501,22 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-15T23:00:34+00:00",
+    "updatedAt": "2026-12-16T00:00:44+00:00",
     "stories": [
       {
-        "title": "OpenAI’s Skydive previews the future of computer use",
-        "url": "https://openai.com/index/meet-skydive",
-        "publishedAt": "2026-12-15T10:00:00+00:00",
-        "source": "The Rundown AI",
+        "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+        "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks",
+        "publishedAt": "2026-12-15T23:48:41+00:00",
+        "source": "TechCrunch AI",
         "topicId": "artificial-intelligence",
         "topicName": "Artificial Intelligence",
         "bulletinRole": "lead"
       },
       {
-        "title": "Anthropic lets Claude build your phone’s widgets",
-        "url": "https://claude.com/resources/articles/make-widgets",
-        "publishedAt": "2026-12-15T10:00:00+00:00",
-        "source": "The Rundown AI",
+        "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+        "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation",
+        "publishedAt": "2026-12-15T23:35:00+00:00",
+        "source": "TechCrunch AI",
         "topicId": "artificial-intelligence",
         "topicName": "Artificial Intelligence",
         "bulletinRole": "lead"
@@ -707,8 +707,8 @@
   ],
   "warnings": [
     "The Robot Report: 403 Client Error: Forbidden for url: https://www.therobotreport.com/feed/",
-    "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
     "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
+    "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
     "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
   ]
 }
