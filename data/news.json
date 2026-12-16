@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-16T19:40:36+00:00",
+  "generatedAt": "2026-12-16T20:00:44+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-16T19:40:36+00:00",
+      "updatedAt": "2026-12-16T20:00:44+00:00",
       "stories": [
         {
           "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-16T19:40:36+00:00",
+      "updatedAt": "2026-12-16T20:00:44+00:00",
       "stories": [
         {
           "title": "Tony LaMantia joins NordSpace to lead fundraising",
@@ -192,7 +192,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-16T19:40:36+00:00",
+      "updatedAt": "2026-12-16T20:00:44+00:00",
       "stories": [
         {
           "title": "His Majesty’s Canadian Ship Regina returns from Operations HORIZON and NEON",
@@ -265,8 +265,14 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-16T19:40:36+00:00",
+      "updatedAt": "2026-12-16T20:00:44+00:00",
       "stories": [
+        {
+          "title": "Pentagon sees decade-long slip in aircraft readiness rates: GAO",
+          "url": "https://breakingdefense.com/2026/12/pentagon-sees-decade-long-slip-in-aircraft-readiness-rates-gao",
+          "publishedAt": "2026-12-16T19:50:00+00:00",
+          "source": "Breaking Defense"
+        },
         {
           "title": "US Army sends crewless cargo ship on 90-day logistics trial",
           "url": "https://www.defensenews.com/industry/techwatch/2026/12/16/army-sends-crewless-cargo-ship-on-90-day-logistics-trial",
@@ -328,12 +334,6 @@
           "source": "Breaking Defense"
         },
         {
-          "title": "DIU awards Hermeus $921 million for high-speed aircraft work",
-          "url": "https://breakingdefense.com/2026/12/diu-awards-hermeus-921-million-for-high-speed-aircraft-work",
-          "publishedAt": "2026-12-15T18:44:05+00:00",
-          "source": "Breaking Defense"
-        },
-        {
           "title": "4 vendors win drone ‘bomber’ competition as Pentagon prepares to buy new robotic attack capabilities",
           "url": "https://defensescoop.com/2026/12/15/pentagon-drone-dominance-program-bomber-gauntlet",
           "publishedAt": "2026-12-15T19:29:55+00:00",
@@ -362,7 +362,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-16T19:40:36+00:00",
+      "updatedAt": "2026-12-16T20:00:44+00:00",
       "stories": [
         {
           "title": "Google’s Lyria 4 makes AI music editable",
@@ -459,7 +459,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-16T19:40:36+00:00",
+      "updatedAt": "2026-12-16T20:00:44+00:00",
       "stories": [
         {
           "title": "Inside Siemens’ humanoid robot tests with PIA Automation and AGIBOT",
@@ -555,7 +555,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-16T19:40:36+00:00",
+    "updatedAt": "2026-12-16T20:00:44+00:00",
     "stories": [
       {
         "title": "Google’s Lyria 4 makes AI music editable",
@@ -603,10 +603,10 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "US Army sends crewless cargo ship on 90-day logistics trial",
-        "url": "https://www.defensenews.com/industry/techwatch/2026/12/16/army-sends-crewless-cargo-ship-on-90-day-logistics-trial",
-        "publishedAt": "2026-12-16T18:19:22+00:00",
-        "source": "Defense News",
+        "title": "Pentagon sees decade-long slip in aircraft readiness rates: GAO",
+        "url": "https://breakingdefense.com/2026/12/pentagon-sees-decade-long-slip-in-aircraft-readiness-rates-gao",
+        "publishedAt": "2026-12-16T19:50:00+00:00",
+        "source": "Breaking Defense",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
         "bulletinRole": "lead"
