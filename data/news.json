@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-16T12:00:45+00:00",
+  "generatedAt": "2026-12-16T13:00:36+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-16T12:00:45+00:00",
+      "updatedAt": "2026-12-16T13:00:36+00:00",
       "stories": [
         {
           "title": "NASA's Roman Space Telescope could solve a mystery that the JWST couldn't: the universe's mysterious Little Red Dots",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-16T12:00:45+00:00",
+      "updatedAt": "2026-12-16T13:00:36+00:00",
       "stories": [
         {
           "title": "MacDonald signals Canadian interest in ESA human spaceflight",
@@ -192,7 +192,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-16T12:00:45+00:00",
+      "updatedAt": "2026-12-16T13:00:36+00:00",
       "stories": [
         {
           "title": "His Majesty’s Canadian Ship Regina returns from Operations HORIZON and NEON",
@@ -265,7 +265,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-16T12:00:45+00:00",
+      "updatedAt": "2026-12-16T13:00:36+00:00",
       "stories": [
         {
           "title": "Zelenskyy says he would be willing to step down if Russia ends the war",
@@ -362,7 +362,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-16T12:00:45+00:00",
+      "updatedAt": "2026-12-16T13:00:36+00:00",
       "stories": [
         {
           "title": "Google’s Lyria 4 makes AI music editable",
@@ -459,7 +459,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-16T12:00:45+00:00",
+      "updatedAt": "2026-12-16T13:00:36+00:00",
       "stories": [
         {
           "title": "Will a cuter robot get physical AI into homes faster?",
@@ -501,7 +501,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-16T12:00:45+00:00",
+    "updatedAt": "2026-12-16T13:00:36+00:00",
     "stories": [
       {
         "title": "Google’s Lyria 4 makes AI music editable",
@@ -706,9 +706,9 @@
     }
   ],
   "warnings": [
-    "Ottawa Citizen Defence Watch: 403 Client Error: Forbidden for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
-    "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
+    "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
     "The Robot Report: 403 Client Error: Forbidden for url: https://www.therobotreport.com/feed/",
+    "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
     "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
   ]
 }
