@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-16T14:00:34+00:00",
+  "generatedAt": "2026-12-16T15:00:37+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-16T14:00:34+00:00",
+      "updatedAt": "2026-12-16T15:00:37+00:00",
       "stories": [
         {
           "title": "Building blocks of life found in asteroid samples NASA returned to Earth: 'This may be the biggest discovery of the mission'",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-16T14:00:34+00:00",
+      "updatedAt": "2026-12-16T15:00:37+00:00",
       "stories": [
         {
           "title": "MacDonald signals Canadian interest in ESA human spaceflight",
@@ -192,7 +192,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-16T14:00:34+00:00",
+      "updatedAt": "2026-12-16T15:00:37+00:00",
       "stories": [
         {
           "title": "His Majesty’s Canadian Ship Regina returns from Operations HORIZON and NEON",
@@ -265,8 +265,14 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-16T14:00:34+00:00",
+      "updatedAt": "2026-12-16T15:00:37+00:00",
       "stories": [
+        {
+          "title": "Nuclear threats justify further investment in the Sentinel ICBM",
+          "url": "https://breakingdefense.com/2026/12/nuclear-threats-justify-further-investment-in-the-sentinel-icbm",
+          "publishedAt": "2026-12-16T14:48:25+00:00",
+          "source": "Breaking Defense"
+        },
         {
           "title": "Zelenskyy says he would be willing to step down if Russia ends the war",
           "url": "https://www.defensenews.com/global/europe/2026/12/16/zelenskyy-says-he-would-be-willing-to-step-down-if-russia-ends-the-war",
@@ -316,12 +322,6 @@
           "source": "Breaking Defense"
         },
         {
-          "title": "LaNeve’s Army Chief nomination hits Senate roadblock amid bipartisan concerns",
-          "url": "https://breakingdefense.com/2026/12/laneves-army-chief-nomination-hits-senate-roadblock-amid-bipartisan-concerns",
-          "publishedAt": "2026-12-15T17:35:00+00:00",
-          "source": "Breaking Defense"
-        },
-        {
           "title": "Automatic draft registration set to begin",
           "url": "https://www.defensenews.com/video/2026/12/15/automatic-draft-registration-set-to-begin",
           "publishedAt": "2026-12-15T18:03:17+00:00",
@@ -362,7 +362,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-16T14:00:34+00:00",
+      "updatedAt": "2026-12-16T15:00:37+00:00",
       "stories": [
         {
           "title": "Google’s Lyria 4 makes AI music editable",
@@ -381,6 +381,12 @@
           "url": "https://www.anthropic.com/institute/scaling-agents",
           "publishedAt": "2026-12-16T11:00:00+00:00",
           "source": "The Rundown AI"
+        },
+        {
+          "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+          "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai",
+          "publishedAt": "2026-12-16T14:00:00+00:00",
+          "source": "TechCrunch AI"
         },
         {
           "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
@@ -413,45 +419,39 @@
           "source": "The Rundown AI"
         },
         {
-          "title": "The New Gemini Agent (6 minute read)",
-          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent",
-          "publishedAt": "2026-12-15T00:00:00+00:00",
-          "source": "TLDR AI"
+          "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+          "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model",
+          "publishedAt": "2026-12-15T21:34:10+00:00",
+          "source": "TechCrunch AI"
         },
         {
-          "title": "GPT-6.3 Astra's System Card (12 minute read)",
-          "url": "https://thezvi.wordpress.com/2026/12/14/astra-6-3-the-system-card",
-          "publishedAt": "2026-12-15T00:00:00+00:00",
-          "source": "TLDR AI"
-        },
-        {
-          "title": "Collaboration beats routing (23 minute read)",
-          "url": "https://www.perplexity.ai/hub/blog/collaboration-beats-routing",
-          "publishedAt": "2026-12-15T00:00:00+00:00",
-          "source": "TLDR AI"
-        },
-        {
-          "title": "Sakana Code and Fugu Max v2: Closing the Loop for Evolving Agents (57 minute read)",
-          "url": "https://sakana.ai/sakana-code-release",
-          "publishedAt": "2026-12-15T00:00:00+00:00",
-          "source": "TLDR AI"
-        },
-        {
-          "title": "DeepSeek-V4.1-Flash-1214 (Hugging Face Repo)",
-          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-          "publishedAt": "2026-12-15T00:00:00+00:00",
-          "source": "TLDR AI"
-        },
-        {
-          "title": "Code Proof For Everybody (13 minute read)",
-          "url": "https://research.meta.ai/blog/code-proof-for-everybody",
-          "publishedAt": "2026-12-15T00:00:00+00:00",
-          "source": "TLDR AI"
+          "title": "A new kind of cyberattack is targeting coding agents",
+          "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents",
+          "publishedAt": "2026-12-15T20:49:47+00:00",
+          "source": "TechCrunch AI"
         },
         {
           "title": "GPT-6.3 Astra wins back the crowd",
           "url": "https://openai.com/index/introducing-gpt-6-3-astra",
           "publishedAt": "2026-12-14T10:00:00+00:00",
+          "source": "The Rundown AI"
+        },
+        {
+          "title": "Meta’s brain AI pulls movie clips from MRI scans",
+          "url": "https://aidemos.atmeta.com/universal-brain/blog",
+          "publishedAt": "2026-12-14T10:00:00+00:00",
+          "source": "The Rundown AI"
+        },
+        {
+          "title": "TIME names Dario Amodei Person of the Year",
+          "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei",
+          "publishedAt": "2026-12-11T11:00:00+00:00",
+          "source": "The Rundown AI"
+        },
+        {
+          "title": "Beginner AI tip #3: Get a second AI opinion",
+          "url": "https://www.instagram.com/rowancheung?_bhlid=749f8f0f31b8715fe454f64aef92e38d3e7d510e",
+          "publishedAt": "2026-12-11T11:00:00+00:00",
           "source": "The Rundown AI"
         }
       ]
@@ -459,7 +459,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-16T14:00:34+00:00",
+      "updatedAt": "2026-12-16T15:00:37+00:00",
       "stories": [
         {
           "title": "Will a cuter robot get physical AI into homes faster?",
@@ -501,7 +501,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-16T14:00:34+00:00",
+    "updatedAt": "2026-12-16T15:00:37+00:00",
     "stories": [
       {
         "title": "Google’s Lyria 4 makes AI music editable",
@@ -549,10 +549,10 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "Zelenskyy says he would be willing to step down if Russia ends the war",
-        "url": "https://www.defensenews.com/global/europe/2026/12/16/zelenskyy-says-he-would-be-willing-to-step-down-if-russia-ends-the-war",
-        "publishedAt": "2026-12-16T10:37:40+00:00",
-        "source": "Defense News",
+        "title": "Nuclear threats justify further investment in the Sentinel ICBM",
+        "url": "https://breakingdefense.com/2026/12/nuclear-threats-justify-further-investment-in-the-sentinel-icbm",
+        "publishedAt": "2026-12-16T14:48:25+00:00",
+        "source": "Breaking Defense",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
         "bulletinRole": "lead"
@@ -576,21 +576,21 @@
         "bulletinRole": "noteworthy"
       },
       {
-        "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
-        "url": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones",
-        "publishedAt": "2026-12-16T13:16:11+00:00",
-        "source": "NASA",
-        "topicId": "international-space",
-        "topicName": "International Space",
+        "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+        "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai",
+        "publishedAt": "2026-12-16T14:00:00+00:00",
+        "source": "TechCrunch AI",
+        "topicId": "artificial-intelligence",
+        "topicName": "Artificial Intelligence",
         "bulletinRole": "noteworthy"
       },
       {
-        "title": "NASA’s Hubble Catches an Exploding Star",
-        "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star",
-        "publishedAt": "2026-12-16T13:06:22+00:00",
-        "source": "NASA",
-        "topicId": "international-space",
-        "topicName": "International Space",
+        "title": "Zelenskyy says he would be willing to step down if Russia ends the war",
+        "url": "https://www.defensenews.com/global/europe/2026/12/16/zelenskyy-says-he-would-be-willing-to-step-down-if-russia-ends-the-war",
+        "publishedAt": "2026-12-16T10:37:40+00:00",
+        "source": "Defense News",
+        "topicId": "international-defence-technology",
+        "topicName": "International Defence Technology",
         "bulletinRole": "noteworthy"
       }
     ]
@@ -706,9 +706,10 @@
     }
   ],
   "warnings": [
-    "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
+    "Ottawa Citizen Defence Watch: 403 Client Error: Forbidden for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
     "The Robot Report: 403 Client Error: Forbidden for url: https://www.therobotreport.com/feed/",
     "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
-    "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
+    "Vanguard: <unknown>:662:33: not well-formed (invalid token)",
+    "TLDR AI: 404 Client Error: Not Found for url: https://tldr.tech/ai/2026-12-07"
   ]
 }
