@@ -1,11 +1,17 @@
 {
-  "generatedAt": "2026-12-16T00:00:44+00:00",
+  "generatedAt": "2026-12-16T01:00:46+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-16T00:00:44+00:00",
+      "updatedAt": "2026-12-16T01:00:46+00:00",
       "stories": [
+        {
+          "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
+          "url": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors",
+          "publishedAt": "2026-12-16T00:30:35+00:00",
+          "source": "NASA"
+        },
         {
           "title": "A dead NASA Mars orbiter could help find a 'holy grail' in the search for Red Planet life",
           "url": "https://www.space.com/astronomy/mars/a-dead-nasa-mars-orbiter-could-help-find-a-holy-grail-in-the-search-for-red-planet-life",
@@ -55,12 +61,6 @@
           "source": "NASA"
         },
         {
-          "title": "Hubble Reveals the Darker Side of Star Formation",
-          "url": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation",
-          "publishedAt": "2026-12-15T13:25:33+00:00",
-          "source": "NASA"
-        },
-        {
           "title": "What comes next for the Space Development Agency",
           "url": "https://spacenews.com/what-comes-next-for-the-space-development-agency",
           "publishedAt": "2026-12-12T01:10:18+00:00",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-16T00:00:44+00:00",
+      "updatedAt": "2026-12-16T01:00:46+00:00",
       "stories": [
         {
           "title": "MacDonald signals Canadian interest in ESA human spaceflight",
@@ -192,7 +192,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-16T00:00:44+00:00",
+      "updatedAt": "2026-12-16T01:00:46+00:00",
       "stories": [
         {
           "title": "His Majesty’s Canadian Ship Regina returns from Operations HORIZON and NEON",
@@ -265,7 +265,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-16T00:00:44+00:00",
+      "updatedAt": "2026-12-16T01:00:46+00:00",
       "stories": [
         {
           "title": "House scuttles rule to advance $1.1T defense policy bill",
@@ -280,7 +280,7 @@
           "source": "Breaking Defense"
         },
         {
-          "title": "DOD-led industry day, new Hegseth memo reflect Trump administration’s latest plans for new Autonomous Warfare Command",
+          "title": "DOD-led industry day, new Hegseth memo reflect Trump administration’s latest plans for Autonomous Warfare Command",
           "url": "https://defensescoop.com/2026/12/15/autonomous-warfare-command-hegseth-industry-day",
           "publishedAt": "2026-12-15T23:54:01+00:00",
           "source": "DefenseScoop"
@@ -362,7 +362,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-16T00:00:44+00:00",
+      "updatedAt": "2026-12-16T01:00:46+00:00",
       "stories": [
         {
           "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
@@ -459,7 +459,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-16T00:00:44+00:00",
+      "updatedAt": "2026-12-16T01:00:46+00:00",
       "stories": [
         {
           "title": "Will a cuter robot get physical AI into homes faster?",
@@ -501,7 +501,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-16T00:00:44+00:00",
+    "updatedAt": "2026-12-16T01:00:46+00:00",
     "stories": [
       {
         "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
@@ -531,10 +531,10 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "A dead NASA Mars orbiter could help find a 'holy grail' in the search for Red Planet life",
-        "url": "https://www.space.com/astronomy/mars/a-dead-nasa-mars-orbiter-could-help-find-a-holy-grail-in-the-search-for-red-planet-life",
-        "publishedAt": "2026-12-15T22:00:00+00:00",
-        "source": "Space.com",
+        "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
+        "url": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors",
+        "publishedAt": "2026-12-16T00:30:35+00:00",
+        "source": "NASA",
         "topicId": "international-space",
         "topicName": "International Space",
         "bulletinRole": "lead"
@@ -707,8 +707,8 @@
   ],
   "warnings": [
     "The Robot Report: 403 Client Error: Forbidden for url: https://www.therobotreport.com/feed/",
-    "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
     "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
+    "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
     "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
   ]
 }
