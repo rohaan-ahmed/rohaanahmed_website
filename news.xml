@@ -5,16 +5,16 @@
     <link>https://rohaanahmed.com/news.html</link>
     <description>An automatically curated news feed built around my areas of interest</description>
     <language>en-ca</language>
-    <lastBuildDate>Wed, 16 Dec 2026 22:00:36 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 23:00:36 +0000</lastBuildDate>
     <atom:link href="https://rohaanahmed.com/news.xml" rel="self" type="application/rss+xml" />
     <item>
-      <guid isPermaLink="false">ac758431d597aef8bc0460b830d33bf9be8b9519037b3adc9e9ee3ba5e9cc948</guid>
+      <guid isPermaLink="false">eddab5ea5058991d8480b24eeabd16d96b81d0ed1ca3a7f07ec035b57d576766</guid>
       <title>International Space (15 stories)</title>
       <link>https://rohaanahmed.com/news.html#topic-international-space</link>
-      <pubDate>Wed, 16 Dec 2026 22:00:36 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 23:00:36 +0000</pubDate>
       <category>International Space</category>
       <description>Topic: International Space
-Updated: 2026-12-16T22:00:36+00:00
+Updated: 2026-12-16T23:00:36+00:00
 Stories: 15</description>
       <ra:topicId>international-space</ra:topicId>
       <ra:topicName>International Space</ra:topicName>
@@ -311,13 +311,13 @@ Headline: Finding the gaps in space situational awareness</description>
       <ra:kind>story</ra:kind>
     </item>
     <item>
-      <guid isPermaLink="false">66562a3e41d5959fdcfa2882f593f287c9b295ad0d8bd35d091574a834bf1d25</guid>
+      <guid isPermaLink="false">4601070add34cbc444f07e140fbefcf6e12ec3f6346c19408a6a1adfd001a4be</guid>
       <title>Canadian Space (14 stories)</title>
       <link>https://rohaanahmed.com/news.html#topic-canadian-space</link>
-      <pubDate>Wed, 16 Dec 2026 22:00:36 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 23:00:36 +0000</pubDate>
       <category>Canadian Space</category>
       <description>Topic: Canadian Space
-Updated: 2026-12-16T22:00:36+00:00
+Updated: 2026-12-16T23:00:36+00:00
 Stories: 14</description>
       <ra:topicId>canadian-space</ra:topicId>
       <ra:topicName>Canadian Space</ra:topicName>
@@ -597,18 +597,39 @@ Headline: Canadian Space Agency astronaut Joshua Kutryk connects with students a
       <ra:kind>story</ra:kind>
     </item>
     <item>
-      <guid isPermaLink="false">952363b1846ee788cbd5a84ebeaf76a8fbef21e70372e698f3e076e90505bdda</guid>
-      <title>Canadian Defence (12 stories)</title>
+      <guid isPermaLink="false">e570ce212bbbbe39ecc4a8c405ac193f86958584b1c719aeff242cfe249d449e</guid>
+      <title>Canadian Defence (13 stories)</title>
       <link>https://rohaanahmed.com/news.html#topic-canadian-defence</link>
-      <pubDate>Wed, 16 Dec 2026 22:00:36 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 23:00:36 +0000</pubDate>
       <category>Canadian Defence</category>
       <description>Topic: Canadian Defence
-Updated: 2026-12-16T22:00:36+00:00
-Stories: 12</description>
+Updated: 2026-12-16T23:00:36+00:00
+Stories: 13</description>
       <ra:topicId>canadian-defence</ra:topicId>
       <ra:topicName>Canadian Defence</ra:topicName>
       <ra:topicPosition>3</ra:topicPosition>
       <ra:kind>topic</ra:kind>
+    </item>
+    <item>
+      <title>Minister McGuinty to announce investment in Canadian drone innovation</title>
+      <link>https://www.canada.ca/en/department-national-defence/news/2026/12/minister-mcguinty-to-announce-investment-in-canadian-drone-innovation.html</link>
+      <guid isPermaLink="false">447d29aa2fc5a3aef39c321982715d0ceda64d46b8e51cba5761f758324544b5</guid>
+      <pubDate>Wed, 16 Dec 2026 22:19:08 +0000</pubDate>
+      <category>Canadian Defence</category>
+      <category>Bulletin</category>
+      <source url="https://www.canada.ca/en/department-national-defence.html">National Defence</source>
+      <description>Topic: Canadian Defence
+Source: National Defence
+Published: 2026-12-16T22:19:08+00:00
+Headline: Minister McGuinty to announce investment in Canadian drone innovation</description>
+      <ra:topicId>canadian-defence</ra:topicId>
+      <ra:topicName>Canadian Defence</ra:topicName>
+      <ra:topicPosition>3</ra:topicPosition>
+      <ra:storyPosition>1</ra:storyPosition>
+      <ra:bulletinPosition>5</ra:bulletinPosition>
+      <ra:publishedAt>2026-12-16T22:19:08+00:00</ra:publishedAt>
+      <ra:sourceName>National Defence</ra:sourceName>
+      <ra:kind>story</ra:kind>
     </item>
     <item>
       <title>Department of National Defence and Canadian Armed Forces release report from the Independent Review Panel on Stars of Military Valour for the Afghanistan Campaign</title>
@@ -616,7 +637,6 @@ Stories: 12</description>
       <guid isPermaLink="false">5e86b09c335b3e22fb51cc855a359f2f10d518932736aed1715e27eeedc839cc</guid>
       <pubDate>Wed, 16 Dec 2026 17:58:30 +0000</pubDate>
       <category>Canadian Defence</category>
-      <category>Bulletin</category>
       <source url="https://www.canada.ca/en/department-national-defence.html">National Defence</source>
       <description>Topic: Canadian Defence
 Source: National Defence
@@ -625,8 +645,7 @@ Headline: Department of National Defence and Canadian Armed Forces release repor
       <ra:topicId>canadian-defence</ra:topicId>
       <ra:topicName>Canadian Defence</ra:topicName>
       <ra:topicPosition>3</ra:topicPosition>
-      <ra:storyPosition>1</ra:storyPosition>
-      <ra:bulletinPosition>5</ra:bulletinPosition>
+      <ra:storyPosition>2</ra:storyPosition>
       <ra:publishedAt>2026-12-16T17:58:30+00:00</ra:publishedAt>
       <ra:sourceName>National Defence</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -645,7 +664,7 @@ Headline: His Majesty’s Canadian Ship Regina returns from Operations HORIZON a
       <ra:topicId>canadian-defence</ra:topicId>
       <ra:topicName>Canadian Defence</ra:topicName>
       <ra:topicPosition>3</ra:topicPosition>
-      <ra:storyPosition>2</ra:storyPosition>
+      <ra:storyPosition>3</ra:storyPosition>
       <ra:publishedAt>2026-12-15T17:59:20+00:00</ra:publishedAt>
       <ra:sourceName>National Defence</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -664,7 +683,7 @@ Headline: HMCS Ville de Québec concludes five-month deployment on Operation REA
       <ra:topicId>canadian-defence</ra:topicId>
       <ra:topicName>Canadian Defence</ra:topicName>
       <ra:topicPosition>3</ra:topicPosition>
-      <ra:storyPosition>3</ra:storyPosition>
+      <ra:storyPosition>4</ra:storyPosition>
       <ra:publishedAt>2026-12-15T14:46:02+00:00</ra:publishedAt>
       <ra:sourceName>National Defence</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -683,7 +702,7 @@ Headline: Government of Canada announces first-ever Defence Critical Minerals Fr
       <ra:topicId>canadian-defence</ra:topicId>
       <ra:topicName>Canadian Defence</ra:topicName>
       <ra:topicPosition>3</ra:topicPosition>
-      <ra:storyPosition>4</ra:storyPosition>
+      <ra:storyPosition>5</ra:storyPosition>
       <ra:publishedAt>2026-12-14T17:31:21+00:00</ra:publishedAt>
       <ra:sourceName>National Defence</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -702,7 +721,7 @@ Headline: Minister McGuinty to announce defence critical minerals initiative and
       <ra:topicId>canadian-defence</ra:topicId>
       <ra:topicName>Canadian Defence</ra:topicName>
       <ra:topicPosition>3</ra:topicPosition>
-      <ra:storyPosition>5</ra:storyPosition>
+      <ra:storyPosition>6</ra:storyPosition>
       <ra:publishedAt>2026-12-11T22:30:32+00:00</ra:publishedAt>
       <ra:sourceName>National Defence</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -721,7 +740,7 @@ Headline: Statement from the President of the Public Board of Inquiry into the t
       <ra:topicId>canadian-defence</ra:topicId>
       <ra:topicName>Canadian Defence</ra:topicName>
       <ra:topicPosition>3</ra:topicPosition>
-      <ra:storyPosition>6</ra:storyPosition>
+      <ra:storyPosition>7</ra:storyPosition>
       <ra:publishedAt>2026-12-11T17:17:47+00:00</ra:publishedAt>
       <ra:sourceName>National Defence</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -740,7 +759,7 @@ Headline: Minister of National Defence convenes Public Board of Inquiry to exami
       <ra:topicId>canadian-defence</ra:topicId>
       <ra:topicName>Canadian Defence</ra:topicName>
       <ra:topicPosition>3</ra:topicPosition>
-      <ra:storyPosition>7</ra:storyPosition>
+      <ra:storyPosition>8</ra:storyPosition>
       <ra:publishedAt>2026-12-11T17:05:49+00:00</ra:publishedAt>
       <ra:sourceName>National Defence</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -759,7 +778,7 @@ Headline: Department of National Defence and Canadian Armed Forces officials to 
       <ra:topicId>canadian-defence</ra:topicId>
       <ra:topicName>Canadian Defence</ra:topicName>
       <ra:topicPosition>3</ra:topicPosition>
-      <ra:storyPosition>8</ra:storyPosition>
+      <ra:storyPosition>9</ra:storyPosition>
       <ra:publishedAt>2026-12-11T01:08:20+00:00</ra:publishedAt>
       <ra:sourceName>National Defence</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -778,7 +797,7 @@ Headline: CFB Wainwright fire: Canadian Forces Provost Marshal updates on ongoin
       <ra:topicId>canadian-defence</ra:topicId>
       <ra:topicName>Canadian Defence</ra:topicName>
       <ra:topicPosition>3</ra:topicPosition>
-      <ra:storyPosition>9</ra:storyPosition>
+      <ra:storyPosition>10</ra:storyPosition>
       <ra:publishedAt>2026-12-11T00:00:52+00:00</ra:publishedAt>
       <ra:sourceName>National Defence</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -797,7 +816,7 @@ Headline: Statement from the Canadian Forces Provost Marshal</description>
       <ra:topicId>canadian-defence</ra:topicId>
       <ra:topicName>Canadian Defence</ra:topicName>
       <ra:topicPosition>3</ra:topicPosition>
-      <ra:storyPosition>10</ra:storyPosition>
+      <ra:storyPosition>11</ra:storyPosition>
       <ra:publishedAt>2026-12-09T14:30:28+00:00</ra:publishedAt>
       <ra:sourceName>National Defence</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -816,7 +835,7 @@ Headline: Minister of National Defence presents strategic roadmap for defence in
       <ra:topicId>canadian-defence</ra:topicId>
       <ra:topicName>Canadian Defence</ra:topicName>
       <ra:topicPosition>3</ra:topicPosition>
-      <ra:storyPosition>11</ra:storyPosition>
+      <ra:storyPosition>12</ra:storyPosition>
       <ra:publishedAt>2026-12-08T13:38:13+00:00</ra:publishedAt>
       <ra:sourceName>National Defence</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -835,19 +854,19 @@ Headline: Canadian Armed Forces concludes Operation KOBOLD, Canada’s contribut
       <ra:topicId>canadian-defence</ra:topicId>
       <ra:topicName>Canadian Defence</ra:topicName>
       <ra:topicPosition>3</ra:topicPosition>
-      <ra:storyPosition>12</ra:storyPosition>
+      <ra:storyPosition>13</ra:storyPosition>
       <ra:publishedAt>2026-12-07T11:00:00+00:00</ra:publishedAt>
       <ra:sourceName>National Defence</ra:sourceName>
       <ra:kind>story</ra:kind>
     </item>
     <item>
-      <guid isPermaLink="false">92016bcf81f3ed59952628236d8a9977ad640240680f69d59c9a0710a789dcaa</guid>
+      <guid isPermaLink="false">a3553f3d30c8880b4d401f28855f260b3fc6fbeb7434268bcb921d7d665001d5</guid>
       <title>International Defence Technology (15 stories)</title>
       <link>https://rohaanahmed.com/news.html#topic-international-defence-technology</link>
-      <pubDate>Wed, 16 Dec 2026 22:00:36 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 23:00:36 +0000</pubDate>
       <category>International Defence Technology</category>
       <description>Topic: International Defence Technology
-Updated: 2026-12-16T22:00:36+00:00
+Updated: 2026-12-16T23:00:36+00:00
 Stories: 15</description>
       <ra:topicId>international-defence-technology</ra:topicId>
       <ra:topicName>International Defence Technology</ra:topicName>
@@ -952,6 +971,25 @@ Headline: Hegseth’s ‘Elite 8’ to expand Pentagon ‘Drone Dominance’ pro
       <ra:kind>story</ra:kind>
     </item>
     <item>
+      <title>Restructured Sentinel program yields $185B expected cost, Minuteman extension</title>
+      <link>https://defensescoop.com/2026/12/16/restructured-sentinel-program-expected-cost-minuteman-extension</link>
+      <guid isPermaLink="false">5e2921c16949ce8811c5da24261436e5f7cc7adf3368cb6cfd9e05a97a6c6d7d</guid>
+      <pubDate>Wed, 16 Dec 2026 22:25:41 +0000</pubDate>
+      <category>International Defence Technology</category>
+      <source url="https://defensescoop.com/">DefenseScoop</source>
+      <description>Topic: International Defence Technology
+Source: DefenseScoop
+Published: 2026-12-16T22:25:41+00:00
+Headline: Restructured Sentinel program yields $185B expected cost, Minuteman extension</description>
+      <ra:topicId>international-defence-technology</ra:topicId>
+      <ra:topicName>International Defence Technology</ra:topicName>
+      <ra:topicPosition>4</ra:topicPosition>
+      <ra:storyPosition>6</ra:storyPosition>
+      <ra:publishedAt>2026-12-16T22:25:41+00:00</ra:publishedAt>
+      <ra:sourceName>DefenseScoop</ra:sourceName>
+      <ra:kind>story</ra:kind>
+    </item>
+    <item>
       <title>Army taps Lockheed Martin to serve as ‘deployment manager’ for Next Generation Command and Control capabilities</title>
       <link>https://defensescoop.com/2026/12/16/army-contract-lockheed-martin-ngc2-deployment-manager</link>
       <guid isPermaLink="false">604c13c15455049e542288f1382dce161dc0955b2449dd3b4d872a0d68a242f3</guid>
@@ -965,7 +1003,7 @@ Headline: Army taps Lockheed Martin to serve as ‘deployment manager’ for Nex
       <ra:topicId>international-defence-technology</ra:topicId>
       <ra:topicName>International Defence Technology</ra:topicName>
       <ra:topicPosition>4</ra:topicPosition>
-      <ra:storyPosition>6</ra:storyPosition>
+      <ra:storyPosition>7</ra:storyPosition>
       <ra:publishedAt>2026-12-16T21:32:20+00:00</ra:publishedAt>
       <ra:sourceName>DefenseScoop</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -984,7 +1022,7 @@ Headline: US Army sends crewless cargo ship on 90-day logistics trial</descripti
       <ra:topicId>international-defence-technology</ra:topicId>
       <ra:topicName>International Defence Technology</ra:topicName>
       <ra:topicPosition>4</ra:topicPosition>
-      <ra:storyPosition>7</ra:storyPosition>
+      <ra:storyPosition>8</ra:storyPosition>
       <ra:publishedAt>2026-12-16T18:19:22+00:00</ra:publishedAt>
       <ra:sourceName>Defense News</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -1003,7 +1041,7 @@ Headline: French lawmakers call to end tank program with Germany, push for domes
       <ra:topicId>international-defence-technology</ra:topicId>
       <ra:topicName>International Defence Technology</ra:topicName>
       <ra:topicPosition>4</ra:topicPosition>
-      <ra:storyPosition>8</ra:storyPosition>
+      <ra:storyPosition>9</ra:storyPosition>
       <ra:publishedAt>2026-12-16T18:09:47+00:00</ra:publishedAt>
       <ra:sourceName>Defense News</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -1022,7 +1060,7 @@ Headline: GE Aerospace to invest nearly $350 million to boost US military engine
       <ra:topicId>international-defence-technology</ra:topicId>
       <ra:topicName>International Defence Technology</ra:topicName>
       <ra:topicPosition>4</ra:topicPosition>
-      <ra:storyPosition>9</ra:storyPosition>
+      <ra:storyPosition>10</ra:storyPosition>
       <ra:publishedAt>2026-12-16T17:59:53+00:00</ra:publishedAt>
       <ra:sourceName>Defense News</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -1041,7 +1079,7 @@ Headline: General Atomics to spend around $600 million to resume Reaper drone pr
       <ra:topicId>international-defence-technology</ra:topicId>
       <ra:topicName>International Defence Technology</ra:topicName>
       <ra:topicPosition>4</ra:topicPosition>
-      <ra:storyPosition>10</ra:storyPosition>
+      <ra:storyPosition>11</ra:storyPosition>
       <ra:publishedAt>2026-12-16T17:07:49+00:00</ra:publishedAt>
       <ra:sourceName>Defense News</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -1060,7 +1098,7 @@ Headline: Nuclear threats justify further investment in the Sentinel ICBM</descr
       <ra:topicId>international-defence-technology</ra:topicId>
       <ra:topicName>International Defence Technology</ra:topicName>
       <ra:topicPosition>4</ra:topicPosition>
-      <ra:storyPosition>11</ra:storyPosition>
+      <ra:storyPosition>12</ra:storyPosition>
       <ra:publishedAt>2026-12-16T14:48:25+00:00</ra:publishedAt>
       <ra:sourceName>Breaking Defense</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -1079,7 +1117,7 @@ Headline: DOD-led industry day, new Hegseth memo reflect Trump administration’
       <ra:topicId>international-defence-technology</ra:topicId>
       <ra:topicName>International Defence Technology</ra:topicName>
       <ra:topicPosition>4</ra:topicPosition>
-      <ra:storyPosition>12</ra:storyPosition>
+      <ra:storyPosition>13</ra:storyPosition>
       <ra:publishedAt>2026-12-15T23:54:01+00:00</ra:publishedAt>
       <ra:sourceName>DefenseScoop</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -1098,7 +1136,7 @@ Headline: 4 vendors win drone ‘bomber’ competition as Pentagon prepares to b
       <ra:topicId>international-defence-technology</ra:topicId>
       <ra:topicName>International Defence Technology</ra:topicName>
       <ra:topicPosition>4</ra:topicPosition>
-      <ra:storyPosition>13</ra:storyPosition>
+      <ra:storyPosition>14</ra:storyPosition>
       <ra:publishedAt>2026-12-15T19:29:55+00:00</ra:publishedAt>
       <ra:sourceName>DefenseScoop</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -1117,38 +1155,19 @@ Headline: DOD rolls out new myPay mobile app to give insiders easier access to a
       <ra:topicId>international-defence-technology</ra:topicId>
       <ra:topicName>International Defence Technology</ra:topicName>
       <ra:topicPosition>4</ra:topicPosition>
-      <ra:storyPosition>14</ra:storyPosition>
+      <ra:storyPosition>15</ra:storyPosition>
       <ra:publishedAt>2026-12-15T18:38:36+00:00</ra:publishedAt>
       <ra:sourceName>DefenseScoop</ra:sourceName>
       <ra:kind>story</ra:kind>
     </item>
     <item>
-      <title>Congress wants DOD to penalize insider trading on prediction markets</title>
-      <link>https://defensescoop.com/2026/12/14/congress-ndaa-provisions-prediction-markets-insider-trading</link>
-      <guid isPermaLink="false">e6f93d6eceb687d6ccc8d23184c62bfefd6c4fad3284882891edbcc8c218a67b</guid>
-      <pubDate>Mon, 14 Dec 2026 21:15:04 +0000</pubDate>
-      <category>International Defence Technology</category>
-      <source url="https://defensescoop.com/">DefenseScoop</source>
-      <description>Topic: International Defence Technology
-Source: DefenseScoop
-Published: 2026-12-14T21:15:04+00:00
-Headline: Congress wants DOD to penalize insider trading on prediction markets</description>
-      <ra:topicId>international-defence-technology</ra:topicId>
-      <ra:topicName>International Defence Technology</ra:topicName>
-      <ra:topicPosition>4</ra:topicPosition>
-      <ra:storyPosition>15</ra:storyPosition>
-      <ra:publishedAt>2026-12-14T21:15:04+00:00</ra:publishedAt>
-      <ra:sourceName>DefenseScoop</ra:sourceName>
-      <ra:kind>story</ra:kind>
-    </item>
-    <item>
-      <guid isPermaLink="false">001cb2ed5e93dd94d3ee6079e024990569636fdb494b7c54a9670c6d172ab9e2</guid>
+      <guid isPermaLink="false">0501447a0d747ce83ad4fe4126271234a23888a971fe4e8895a4729bb7fa0ea6</guid>
       <title>Artificial Intelligence (15 stories)</title>
       <link>https://rohaanahmed.com/news.html#topic-artificial-intelligence</link>
-      <pubDate>Wed, 16 Dec 2026 22:00:36 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 23:00:36 +0000</pubDate>
       <category>Artificial Intelligence</category>
       <description>Topic: Artificial Intelligence
-Updated: 2026-12-16T22:00:36+00:00
+Updated: 2026-12-16T23:00:36+00:00
 Stories: 15</description>
       <ra:topicId>artificial-intelligence</ra:topicId>
       <ra:topicName>Artificial Intelligence</ra:topicName>
@@ -1217,6 +1236,25 @@ Headline: Report: Claude agents outnumber staff 8 to 1</description>
       <ra:kind>story</ra:kind>
     </item>
     <item>
+      <title>Google launches Titanium, its first dedicated frontier cyber model</title>
+      <link>https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model</link>
+      <guid isPermaLink="false">f838528aa0e38a9bf5ead4cd459bf065bcba259dce29e2980b3a686c45286c22</guid>
+      <pubDate>Wed, 16 Dec 2026 22:01:11 +0000</pubDate>
+      <category>Artificial Intelligence</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/">TechCrunch AI</source>
+      <description>Topic: Artificial Intelligence
+Source: TechCrunch AI
+Published: 2026-12-16T22:01:11+00:00
+Headline: Google launches Titanium, its first dedicated frontier cyber model</description>
+      <ra:topicId>artificial-intelligence</ra:topicId>
+      <ra:topicName>Artificial Intelligence</ra:topicName>
+      <ra:topicPosition>5</ra:topicPosition>
+      <ra:storyPosition>4</ra:storyPosition>
+      <ra:publishedAt>2026-12-16T22:01:11+00:00</ra:publishedAt>
+      <ra:sourceName>TechCrunch AI</ra:sourceName>
+      <ra:kind>story</ra:kind>
+    </item>
+    <item>
       <title>State AGs say they don’t need new laws to rein in frontier AI</title>
       <link>https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai</link>
       <guid isPermaLink="false">f7396e93a853b55370a77559e87cedac918327b865efde1084bf709242ffc84d</guid>
@@ -1230,7 +1268,7 @@ Headline: State AGs say they don’t need new laws to rein in frontier AI</descr
       <ra:topicId>artificial-intelligence</ra:topicId>
       <ra:topicName>Artificial Intelligence</ra:topicName>
       <ra:topicPosition>5</ra:topicPosition>
-      <ra:storyPosition>4</ra:storyPosition>
+      <ra:storyPosition>5</ra:storyPosition>
       <ra:publishedAt>2026-12-16T20:48:54+00:00</ra:publishedAt>
       <ra:sourceName>TechCrunch AI</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -1249,27 +1287,8 @@ Headline: The unfolding Jensen Huang scandal: a timeline</description>
       <ra:topicId>artificial-intelligence</ra:topicId>
       <ra:topicName>Artificial Intelligence</ra:topicName>
       <ra:topicPosition>5</ra:topicPosition>
-      <ra:storyPosition>5</ra:storyPosition>
-      <ra:publishedAt>2026-12-16T20:40:00+00:00</ra:publishedAt>
-      <ra:sourceName>TechCrunch AI</ra:sourceName>
-      <ra:kind>story</ra:kind>
-    </item>
-    <item>
-      <title>Muse arrives on Meta AI glasses in the US</title>
-      <link>https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us</link>
-      <guid isPermaLink="false">df89e6be8026fc6c6331d17f62dae698db97a4cfc73af56083177cb0e1ee4721</guid>
-      <pubDate>Wed, 16 Dec 2026 20:38:07 +0000</pubDate>
-      <category>Artificial Intelligence</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/">TechCrunch AI</source>
-      <description>Topic: Artificial Intelligence
-Source: TechCrunch AI
-Published: 2026-12-16T20:38:07+00:00
-Headline: Muse arrives on Meta AI glasses in the US</description>
-      <ra:topicId>artificial-intelligence</ra:topicId>
-      <ra:topicName>Artificial Intelligence</ra:topicName>
-      <ra:topicPosition>5</ra:topicPosition>
       <ra:storyPosition>6</ra:storyPosition>
-      <ra:publishedAt>2026-12-16T20:38:07+00:00</ra:publishedAt>
+      <ra:publishedAt>2026-12-16T20:40:00+00:00</ra:publishedAt>
       <ra:sourceName>TechCrunch AI</ra:sourceName>
       <ra:kind>story</ra:kind>
     </item>
@@ -1445,13 +1464,13 @@ Headline: GPT-6.3 Astra wins back the crowd</description>
       <ra:kind>story</ra:kind>
     </item>
     <item>
-      <guid isPermaLink="false">50c0edd3f7a0a35ce53d3be52ee5e7dba9da731f385045c19e1f36fcb33d07e4</guid>
+      <guid isPermaLink="false">5c894fa79ef54303cf35ac277cb2898d1f911425b2176833f55ab784683228a2</guid>
       <title>Robotics (15 stories)</title>
       <link>https://rohaanahmed.com/news.html#topic-robotics</link>
-      <pubDate>Wed, 16 Dec 2026 22:00:36 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 23:00:36 +0000</pubDate>
       <category>Robotics</category>
       <description>Topic: Robotics
-Updated: 2026-12-16T22:00:36+00:00
+Updated: 2026-12-16T23:00:36+00:00
 Stories: 15</description>
       <ra:topicId>robotics</ra:topicId>
       <ra:topicName>Robotics</ra:topicName>
@@ -1480,25 +1499,6 @@ Headline: The best of times, the worst of times: robotics investing in 2026</des
       <ra:kind>story</ra:kind>
     </item>
     <item>
-      <title>Inside Siemens’ humanoid robot tests with PIA Automation and AGIBOT</title>
-      <link>https://www.therobotreport.com/inside-siemens-humanoid-robot-tests-with-pia-automation-and-agibot</link>
-      <guid isPermaLink="false">cd60349490d6cd8afcd4e9ccc3cfd9ce62475888607e7f79f6990308608675c4</guid>
-      <pubDate>Wed, 16 Dec 2026 16:00:13 +0000</pubDate>
-      <category>Robotics</category>
-      <source url="https://www.therobotreport.com/">The Robot Report</source>
-      <description>Topic: Robotics
-Source: The Robot Report
-Published: 2026-12-16T16:00:13+00:00
-Headline: Inside Siemens’ humanoid robot tests with PIA Automation and AGIBOT</description>
-      <ra:topicId>robotics</ra:topicId>
-      <ra:topicName>Robotics</ra:topicName>
-      <ra:topicPosition>6</ra:topicPosition>
-      <ra:storyPosition>2</ra:storyPosition>
-      <ra:publishedAt>2026-12-16T16:00:13+00:00</ra:publishedAt>
-      <ra:sourceName>The Robot Report</ra:sourceName>
-      <ra:kind>story</ra:kind>
-    </item>
-    <item>
       <title>Ping-Pong Robot Is a Breakthrough for Humanoids</title>
       <link>https://spectrum.ieee.org/ping-pong-humanoid-robot</link>
       <guid isPermaLink="false">20273a56f018a18c9f030891de0a1a0d9743028bdd6ffa14e7e518e1943c8489</guid>
@@ -1512,7 +1512,7 @@ Headline: Ping-Pong Robot Is a Breakthrough for Humanoids</description>
       <ra:topicId>robotics</ra:topicId>
       <ra:topicName>Robotics</ra:topicName>
       <ra:topicPosition>6</ra:topicPosition>
-      <ra:storyPosition>3</ra:storyPosition>
+      <ra:storyPosition>2</ra:storyPosition>
       <ra:publishedAt>2026-12-16T15:00:02+00:00</ra:publishedAt>
       <ra:sourceName>IEEE Spectrum Robotics</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -1531,7 +1531,7 @@ Headline: Human delivery drivers are showing Spot the way</description>
       <ra:topicId>robotics</ra:topicId>
       <ra:topicName>Robotics</ra:topicName>
       <ra:topicPosition>6</ra:topicPosition>
-      <ra:storyPosition>4</ra:storyPosition>
+      <ra:storyPosition>3</ra:storyPosition>
       <ra:publishedAt>2026-12-15T21:08:36+00:00</ra:publishedAt>
       <ra:sourceName>The Robot Report</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -1550,7 +1550,7 @@ Headline: ABB wants AI developers to put its robots to work</description>
       <ra:topicId>robotics</ra:topicId>
       <ra:topicName>Robotics</ra:topicName>
       <ra:topicPosition>6</ra:topicPosition>
-      <ra:storyPosition>5</ra:storyPosition>
+      <ra:storyPosition>4</ra:storyPosition>
       <ra:publishedAt>2026-12-15T17:51:13+00:00</ra:publishedAt>
       <ra:sourceName>The Robot Report</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -1569,7 +1569,7 @@ Headline: Will a cuter robot get physical AI into homes faster?</description>
       <ra:topicId>robotics</ra:topicId>
       <ra:topicName>Robotics</ra:topicName>
       <ra:topicPosition>6</ra:topicPosition>
-      <ra:storyPosition>6</ra:storyPosition>
+      <ra:storyPosition>5</ra:storyPosition>
       <ra:publishedAt>2026-12-15T20:28:45+00:00</ra:publishedAt>
       <ra:sourceName>TechCrunch Robotics</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -1588,7 +1588,7 @@ Headline: From trailer to pallet, Pixmo robots pull double duty at Saddle Creek<
       <ra:topicId>robotics</ra:topicId>
       <ra:topicName>Robotics</ra:topicName>
       <ra:topicPosition>6</ra:topicPosition>
-      <ra:storyPosition>7</ra:storyPosition>
+      <ra:storyPosition>6</ra:storyPosition>
       <ra:publishedAt>2026-12-15T14:00:00+00:00</ra:publishedAt>
       <ra:sourceName>The Robot Report</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -1607,7 +1607,7 @@ Headline: How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floor
       <ra:topicId>robotics</ra:topicId>
       <ra:topicName>Robotics</ra:topicName>
       <ra:topicPosition>6</ra:topicPosition>
-      <ra:storyPosition>8</ra:storyPosition>
+      <ra:storyPosition>7</ra:storyPosition>
       <ra:publishedAt>2026-12-15T09:00:02+00:00</ra:publishedAt>
       <ra:sourceName>IEEE Spectrum Robotics</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -1626,7 +1626,7 @@ Headline: Meet the robots helping FedEx deliver packages through the holidays</d
       <ra:topicId>robotics</ra:topicId>
       <ra:topicName>Robotics</ra:topicName>
       <ra:topicPosition>6</ra:topicPosition>
-      <ra:storyPosition>9</ra:storyPosition>
+      <ra:storyPosition>8</ra:storyPosition>
       <ra:publishedAt>2026-12-14T21:06:41+00:00</ra:publishedAt>
       <ra:sourceName>The Robot Report</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -1645,7 +1645,7 @@ Headline: The hidden data problem holding back physical AI</description>
       <ra:topicId>robotics</ra:topicId>
       <ra:topicName>Robotics</ra:topicName>
       <ra:topicPosition>6</ra:topicPosition>
-      <ra:storyPosition>10</ra:storyPosition>
+      <ra:storyPosition>9</ra:storyPosition>
       <ra:publishedAt>2026-12-11T22:37:08+00:00</ra:publishedAt>
       <ra:sourceName>The Robot Report</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -1664,7 +1664,7 @@ Headline: Why cataract surgery is an eye-opening challenge for robots</descripti
       <ra:topicId>robotics</ra:topicId>
       <ra:topicName>Robotics</ra:topicName>
       <ra:topicPosition>6</ra:topicPosition>
-      <ra:storyPosition>11</ra:storyPosition>
+      <ra:storyPosition>10</ra:storyPosition>
       <ra:publishedAt>2026-12-11T18:52:13+00:00</ra:publishedAt>
       <ra:sourceName>The Robot Report</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -1683,9 +1683,28 @@ Headline: Video Friday: Kangaroo Hit the Beach for Some Fun in the Sun</descript
       <ra:topicId>robotics</ra:topicId>
       <ra:topicName>Robotics</ra:topicName>
       <ra:topicPosition>6</ra:topicPosition>
-      <ra:storyPosition>12</ra:storyPosition>
+      <ra:storyPosition>11</ra:storyPosition>
       <ra:publishedAt>2026-12-11T17:30:02+00:00</ra:publishedAt>
       <ra:sourceName>IEEE Spectrum Robotics</ra:sourceName>
+      <ra:kind>story</ra:kind>
+    </item>
+    <item>
+      <title>How Hai Robotics doubled its contracted robots in three months</title>
+      <link>https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months</link>
+      <guid isPermaLink="false">1e227115e7ee7a12dcc398627cc4e3c909acca3fe20630a159cdcf56604ec345</guid>
+      <pubDate>Thu, 10 Dec 2026 23:49:12 +0000</pubDate>
+      <category>Robotics</category>
+      <source url="https://www.therobotreport.com/">The Robot Report</source>
+      <description>Topic: Robotics
+Source: The Robot Report
+Published: 2026-12-10T23:49:12+00:00
+Headline: How Hai Robotics doubled its contracted robots in three months</description>
+      <ra:topicId>robotics</ra:topicId>
+      <ra:topicName>Robotics</ra:topicName>
+      <ra:topicPosition>6</ra:topicPosition>
+      <ra:storyPosition>12</ra:storyPosition>
+      <ra:publishedAt>2026-12-10T23:49:12+00:00</ra:publishedAt>
+      <ra:sourceName>The Robot Report</ra:sourceName>
       <ra:kind>story</ra:kind>
     </item>
     <item>
