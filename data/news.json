@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-17T21:01:04+00:00",
+  "generatedAt": "2026-12-17T22:00:35+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-17T21:01:04+00:00",
+      "updatedAt": "2026-12-17T22:00:35+00:00",
       "stories": [
         {
           "title": "Using space to fix the weather forecast with Rei Goffer",
@@ -23,6 +23,18 @@
           "url": "https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission",
           "publishedAt": "2026-12-17T15:52:56+00:00",
           "source": "SpaceNews"
+        },
+        {
+          "title": "On this day in space! Dec. 17, 2012: NASA's twin GRAIL spacecraft crash into the moon after running out of fuel",
+          "url": "https://www.space.com/space-exploration/on-this-day-in-space-dec-17-2012-nasas-twin-grail-spacecraft-crash-into-the-moon-after-running-out-of-fuel",
+          "publishedAt": "2026-12-17T21:57:09+00:00",
+          "source": "Space.com"
+        },
+        {
+          "title": "'Dune: Part 3' wraps up Denis Villeneuve's trilogy, but it was nearly directed by another famous filmmaker",
+          "url": "https://www.space.com/entertainment/space-movies-shows/dune-part-3-wraps-up-denis-villeneuves-trilogy-but-it-was-nearly-directed-by-another-famous-filmmaker",
+          "publishedAt": "2026-12-17T21:00:00+00:00",
+          "source": "Space.com"
         },
         {
           "title": "This stunning sci-fi short about an alien and an astronaut will break your heart in just 11 minutes (video)",
@@ -47,18 +59,6 @@
           "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy",
           "publishedAt": "2026-12-17T16:52:46+00:00",
           "source": "NASA"
-        },
-        {
-          "title": "Satellites spot hidden wildfires in the Amazon | Space photo of the day for Dec. 17, 2026",
-          "url": "https://www.space.com/astronomy/earth/satellites-spot-hidden-wildfires-in-the-amazon-space-photo-of-the-day-for-dec-17-2026",
-          "publishedAt": "2026-12-17T15:00:00+00:00",
-          "source": "Space.com"
-        },
-        {
-          "title": "ULA starts preparing Atlas V rocket for new Starliner mission to the ISS",
-          "url": "https://www.space.com/space-exploration/launches-spacecraft/ula-starts-preparing-atlas-v-rocket-for-new-starliner-mission-to-the-iss",
-          "publishedAt": "2026-12-17T13:00:00+00:00",
-          "source": "Space.com"
         },
         {
           "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-17T21:01:04+00:00",
+      "updatedAt": "2026-12-17T22:00:35+00:00",
       "stories": [
         {
           "title": "MDA Space signs Indian customer for CHORUS radar data",
@@ -192,7 +192,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-17T21:01:04+00:00",
+      "updatedAt": "2026-12-17T22:00:35+00:00",
       "stories": [
         {
           "title": "Statement from Minister of National Defence on the Final Report on the Restorative Engagement Program",
@@ -277,7 +277,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-17T21:01:04+00:00",
+      "updatedAt": "2026-12-17T22:00:35+00:00",
       "stories": [
         {
           "title": "From Taurus to Leopards: Germany splashes $22 billion on major defense programs",
@@ -374,7 +374,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-17T21:01:04+00:00",
+      "updatedAt": "2026-12-17T22:00:35+00:00",
       "stories": [
         {
           "title": "Four states sue AI labs over safety risks",
@@ -471,7 +471,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-17T21:01:04+00:00",
+      "updatedAt": "2026-12-17T22:00:35+00:00",
       "stories": [
         {
           "title": "Small pipes could be a big business—if Autofac can automate it",
@@ -525,7 +525,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-17T21:01:04+00:00",
+    "updatedAt": "2026-12-17T22:00:35+00:00",
     "stories": [
       {
         "title": "Four states sue AI labs over safety risks",
@@ -730,9 +730,9 @@
     }
   ],
   "warnings": [
-    "Ottawa Citizen Defence Watch: 403 Client Error: Forbidden for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
-    "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
+    "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
     "The Robot Report: 403 Client Error: Forbidden for url: https://www.therobotreport.com/feed/",
-    "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
+    "Vanguard: <unknown>:662:33: not well-formed (invalid token)",
+    "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News"
   ]
 }
