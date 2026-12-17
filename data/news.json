@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-17T14:15:08+00:00",
+  "generatedAt": "2026-12-17T15:00:39+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-17T14:15:08+00:00",
+      "updatedAt": "2026-12-17T15:00:39+00:00",
       "stories": [
         {
           "title": "ULA starts preparing Atlas V rocket for new Starliner mission to the ISS",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-17T14:15:08+00:00",
+      "updatedAt": "2026-12-17T15:00:39+00:00",
       "stories": [
         {
           "title": "AI Compute Access Fund ties $700 million to computing in Canada",
@@ -192,7 +192,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-17T14:15:08+00:00",
+      "updatedAt": "2026-12-17T15:00:39+00:00",
       "stories": [
         {
           "title": "Minister McGuinty to announce investment in Canadian drone innovation",
@@ -271,13 +271,19 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-17T14:15:08+00:00",
+      "updatedAt": "2026-12-17T15:00:39+00:00",
       "stories": [
         {
           "title": "Russia’s refusal to register military satellites raises concerns over space law",
           "url": "https://breakingdefense.com/2026/12/russias-refusal-to-register-military-satellites-raises-concerns-over-space-law",
           "publishedAt": "2026-12-17T13:57:00+00:00",
           "source": "Breaking Defense"
+        },
+        {
+          "title": "77% of US military aircraft types have flunked mission-readiness goal, GAO finds",
+          "url": "https://www.defensenews.com/pentagon/2026/12/17/77-of-us-military-aircraft-types-have-flunked-mission-readiness-goal-gao-finds",
+          "publishedAt": "2026-12-17T14:49:49+00:00",
+          "source": "Defense News"
         },
         {
           "title": "Leonardo teams with Babcock to propose M-346 jet trainer for Britain",
@@ -307,12 +313,6 @@
           "title": "Sen. Thom Tillis says he expects defense bill debate ‘through the weekend’",
           "url": "https://www.defensenews.com/video/2026/12/16/sen-thom-tillis-says-he-expects-defense-bill-debate-through-the-weekend",
           "publishedAt": "2026-12-17T02:29:45+00:00",
-          "source": "Defense News"
-        },
-        {
-          "title": "Senators prepared to work through weekend as NDAA remains unresolved",
-          "url": "https://www.defensenews.com/pentagon/2026/12/16/senators-prepared-to-work-through-weekend-as-ndaa-remains-unresolved",
-          "publishedAt": "2026-12-17T01:20:54+00:00",
           "source": "Defense News"
         },
         {
@@ -368,7 +368,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-17T14:15:08+00:00",
+      "updatedAt": "2026-12-17T15:00:39+00:00",
       "stories": [
         {
           "title": "Four states sue AI labs over safety risks",
@@ -383,6 +383,48 @@
           "source": "The Rundown AI"
         },
         {
+          "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+          "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when",
+          "publishedAt": "2026-12-17T14:30:22+00:00",
+          "source": "TechCrunch AI"
+        },
+        {
+          "title": "Gemini Titanium (9 minute read)",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+          "publishedAt": "2026-12-17T00:00:00+00:00",
+          "source": "TLDR AI"
+        },
+        {
+          "title": "Meta's Muse Video 2 and Muse Image 2 (2 minute read)",
+          "url": "https://research.meta.ai/blog/muse-video2-and-image2",
+          "publishedAt": "2026-12-17T00:00:00+00:00",
+          "source": "TLDR AI"
+        },
+        {
+          "title": "Jev 1.16 (6 minute read)",
+          "url": "https://typesafe.ai/blog/jev-1-16",
+          "publishedAt": "2026-12-17T00:00:00+00:00",
+          "source": "TLDR AI"
+        },
+        {
+          "title": "Lies, Damned Lies, and AI Benchmarks (32 minute read)",
+          "url": "https://hamel.dev/blog/posts/benchmarks/index.html",
+          "publishedAt": "2026-12-17T00:00:00+00:00",
+          "source": "TLDR AI"
+        },
+        {
+          "title": "Testing the Limits of Inference Scaling for Mathematics (17 minute read)",
+          "url": "https://epoch.ai/publications/inference-scaling-research-mathematics",
+          "publishedAt": "2026-12-17T00:00:00+00:00",
+          "source": "TLDR AI"
+        },
+        {
+          "title": "How to Fit End-to-End Scaling Laws (26 minute read)",
+          "url": "https://sadhikamalladi.github.io/blog/2026/12/16/end-to-end-scaling",
+          "publishedAt": "2026-12-17T00:00:00+00:00",
+          "source": "TLDR AI"
+        },
+        {
           "title": "How Higgsfield built a fast-growing business around AI video",
           "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video",
           "publishedAt": "2026-12-17T04:53:24+00:00",
@@ -392,12 +434,6 @@
           "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
           "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop",
           "publishedAt": "2026-12-17T01:09:22+00:00",
-          "source": "TechCrunch AI"
-        },
-        {
-          "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-          "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive",
-          "publishedAt": "2026-12-17T00:21:58+00:00",
           "source": "TechCrunch AI"
         },
         {
@@ -419,42 +455,6 @@
           "source": "The Rundown AI"
         },
         {
-          "title": "Gemini Decision 2 (4 minute read)",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2",
-          "publishedAt": "2026-12-16T00:00:00+00:00",
-          "source": "TLDR AI"
-        },
-        {
-          "title": "Anthropic Economic Index report: Undercurrents (37 minute read)",
-          "url": "https://anthropic.com/research/economic-index-december-2026-report",
-          "publishedAt": "2026-12-16T00:00:00+00:00",
-          "source": "TLDR AI"
-        },
-        {
-          "title": "The judgement bubble (14 minute read)",
-          "url": "https://openai.com/index/the-judgement-bubble",
-          "publishedAt": "2026-12-16T00:00:00+00:00",
-          "source": "TLDR AI"
-        },
-        {
-          "title": "Measuring AI Abilities to Conceal and Detect Off Task Actions (14 minute read)",
-          "url": "https://metr.org/blog/2026-12-15-monitorability",
-          "publishedAt": "2026-12-16T00:00:00+00:00",
-          "source": "TLDR AI"
-        },
-        {
-          "title": "Diffusers.js: Local Image, Video and Music Generation (7 minute read)",
-          "url": "https://huggingface.co/blog/diffusersjs",
-          "publishedAt": "2026-12-16T00:00:00+00:00",
-          "source": "TLDR AI"
-        },
-        {
-          "title": "OpenAI Presents a Proposed Proof of Beal's Conjecture (111 minute read)",
-          "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
-          "publishedAt": "2026-12-16T00:00:00+00:00",
-          "source": "TLDR AI"
-        },
-        {
           "title": "OpenAI’s Skydive previews the future of computer use",
           "url": "https://openai.com/index/meet-skydive",
           "publishedAt": "2026-12-15T10:00:00+00:00",
@@ -465,7 +465,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-17T14:15:08+00:00",
+      "updatedAt": "2026-12-17T15:00:39+00:00",
       "stories": [
         {
           "title": "Agility Robotics expects $183M in expenses in 2026, with “negligible” revenue",
@@ -561,7 +561,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-17T14:15:08+00:00",
+    "updatedAt": "2026-12-17T15:00:39+00:00",
     "stories": [
       {
         "title": "Four states sue AI labs over safety risks",
@@ -627,6 +627,15 @@
         "bulletinRole": "lead"
       },
       {
+        "title": "77% of US military aircraft types have flunked mission-readiness goal, GAO finds",
+        "url": "https://www.defensenews.com/pentagon/2026/12/17/77-of-us-military-aircraft-types-have-flunked-mission-readiness-goal-gao-finds",
+        "publishedAt": "2026-12-17T14:49:49+00:00",
+        "source": "Defense News",
+        "topicId": "international-defence-technology",
+        "topicName": "International Defence Technology",
+        "bulletinRole": "noteworthy"
+      },
+      {
         "title": "Leonardo teams with Babcock to propose M-346 jet trainer for Britain",
         "url": "https://www.defensenews.com/global/europe/2026/12/17/leonardo-teams-with-babcock-to-propose-m-346-jet-trainer-for-britain",
         "publishedAt": "2026-12-17T14:01:39+00:00",
@@ -639,15 +648,6 @@
         "title": "Germany goes on year-end €20 billion military shopping spree: new Taurus missile and more Leopard tanks",
         "url": "https://www.defensenews.com/global/europe/2026/12/17/germany-goes-on-year-end-e20-billion-military-shopping-spree-new-taurus-missile-and-more-leopard-tanks",
         "publishedAt": "2026-12-17T13:00:30+00:00",
-        "source": "Defense News",
-        "topicId": "international-defence-technology",
-        "topicName": "International Defence Technology",
-        "bulletinRole": "noteworthy"
-      },
-      {
-        "title": "Pentagon seeks ‘elite engineers’ for new weapons development group",
-        "url": "https://www.defensenews.com/industry/techwatch/2026/12/17/pentagon-seeks-elite-engineers-for-new-weapons-development-group",
-        "publishedAt": "2026-12-17T13:00:00+00:00",
         "source": "Defense News",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
