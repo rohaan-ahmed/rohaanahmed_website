@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-17T00:01:02+00:00",
+  "generatedAt": "2026-12-17T01:00:38+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-17T00:01:02+00:00",
+      "updatedAt": "2026-12-17T01:00:38+00:00",
       "stories": [
         {
           "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
@@ -101,8 +101,14 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-17T00:01:02+00:00",
+      "updatedAt": "2026-12-17T01:00:38+00:00",
       "stories": [
+        {
+          "title": "Carney fined $100 for not disclosing Telesat CEO friendship",
+          "url": "https://spaceq.ca/carney-fined-telesat-ceo-friendship",
+          "publishedAt": "2026-12-17T00:35:32+00:00",
+          "source": "SpaceQ"
+        },
         {
           "title": "C-COM antenna orders total $1.8 million",
           "url": "https://spaceq.ca/c-com-antenna-orders-1-8-million",
@@ -170,12 +176,6 @@
           "source": "Canadian Space Agency"
         },
         {
-          "title": "Weekly ISS update: Kutryk tests moon dust foam for lunar bases",
-          "url": "https://spaceq.ca/weekly-iss-update-kutryk-tests-moon-dust-foam",
-          "publishedAt": "2026-12-13T21:07:46+00:00",
-          "source": "SpaceQ"
-        },
-        {
           "title": "Amateur radio contact between CSA astronaut Joshua Kutryk and students in Alberta",
           "url": "https://www.canada.ca/en/space-agency/news/2026/12/amateur-radio-contact-between-csa-astronaut-joshua-kutryk-and-students-in-alberta.html",
           "publishedAt": "2026-12-10T16:22:40+00:00",
@@ -192,7 +192,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-17T00:01:02+00:00",
+      "updatedAt": "2026-12-17T01:00:38+00:00",
       "stories": [
         {
           "title": "Minister McGuinty to announce investment in Canadian drone innovation",
@@ -277,7 +277,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-17T00:01:02+00:00",
+      "updatedAt": "2026-12-17T01:00:38+00:00",
       "stories": [
         {
           "title": "Army names Lockheed ‘deployment manager’ for Next Gen Command and Control",
@@ -374,8 +374,14 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-17T00:01:02+00:00",
+      "updatedAt": "2026-12-17T01:00:38+00:00",
       "stories": [
+        {
+          "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+          "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive",
+          "publishedAt": "2026-12-17T00:21:58+00:00",
+          "source": "TechCrunch AI"
+        },
         {
           "title": "Google’s Lyria 4 makes AI music editable",
           "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4",
@@ -404,12 +410,6 @@
           "title": "State AGs say they don’t need new laws to rein in frontier AI",
           "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai",
           "publishedAt": "2026-12-16T20:48:54+00:00",
-          "source": "TechCrunch AI"
-        },
-        {
-          "title": "The unfolding Jensen Huang scandal: a timeline",
-          "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline",
-          "publishedAt": "2026-12-16T20:40:00+00:00",
           "source": "TechCrunch AI"
         },
         {
@@ -471,7 +471,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-17T00:01:02+00:00",
+      "updatedAt": "2026-12-17T01:00:38+00:00",
       "stories": [
         {
           "title": "Agility Robotics expects $183M in expenses in 2026, with “negligible” revenue",
@@ -567,8 +567,17 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-17T00:01:02+00:00",
+    "updatedAt": "2026-12-17T01:00:38+00:00",
     "stories": [
+      {
+        "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+        "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive",
+        "publishedAt": "2026-12-17T00:21:58+00:00",
+        "source": "TechCrunch AI",
+        "topicId": "artificial-intelligence",
+        "topicName": "Artificial Intelligence",
+        "bulletinRole": "lead"
+      },
       {
         "title": "Google’s Lyria 4 makes AI music editable",
         "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4",
@@ -579,18 +588,9 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "OpenAI puts a number on the corporate AI gap",
-        "url": "https://openai.com/signals/enterprise-data",
-        "publishedAt": "2026-12-16T11:00:00+00:00",
-        "source": "The Rundown AI",
-        "topicId": "artificial-intelligence",
-        "topicName": "Artificial Intelligence",
-        "bulletinRole": "lead"
-      },
-      {
-        "title": "C-COM antenna orders total $1.8 million",
-        "url": "https://spaceq.ca/c-com-antenna-orders-1-8-million",
-        "publishedAt": "2026-12-16T21:41:57+00:00",
+        "title": "Carney fined $100 for not disclosing Telesat CEO friendship",
+        "url": "https://spaceq.ca/carney-fined-telesat-ceo-friendship",
+        "publishedAt": "2026-12-17T00:35:32+00:00",
         "source": "SpaceQ",
         "topicId": "canadian-space",
         "topicName": "Canadian Space",
@@ -633,6 +633,15 @@
         "bulletinRole": "lead"
       },
       {
+        "title": "C-COM antenna orders total $1.8 million",
+        "url": "https://spaceq.ca/c-com-antenna-orders-1-8-million",
+        "publishedAt": "2026-12-16T21:41:57+00:00",
+        "source": "SpaceQ",
+        "topicId": "canadian-space",
+        "topicName": "Canadian Space",
+        "bulletinRole": "noteworthy"
+      },
+      {
         "title": "Tony LaMantia joins NordSpace to lead fundraising",
         "url": "https://spaceq.ca/tony-lamantia-nordspace",
         "publishedAt": "2026-12-16T18:31:57+00:00",
@@ -648,15 +657,6 @@
         "source": "SpaceQ",
         "topicId": "canadian-space",
         "topicName": "Canadian Space",
-        "bulletinRole": "noteworthy"
-      },
-      {
-        "title": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities",
-        "url": "https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities",
-        "publishedAt": "2026-12-16T15:00:00+00:00",
-        "source": "SpaceNews",
-        "topicId": "international-space",
-        "topicName": "International Space",
         "bulletinRole": "noteworthy"
       }
     ]
