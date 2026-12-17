@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-17T22:00:35+00:00",
+  "generatedAt": "2026-12-17T22:44:52+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-17T22:00:35+00:00",
+      "updatedAt": "2026-12-17T22:44:52+00:00",
       "stories": [
         {
           "title": "Using space to fix the weather forecast with Rei Goffer",
@@ -29,6 +29,12 @@
           "url": "https://www.space.com/space-exploration/on-this-day-in-space-dec-17-2012-nasas-twin-grail-spacecraft-crash-into-the-moon-after-running-out-of-fuel",
           "publishedAt": "2026-12-17T21:57:09+00:00",
           "source": "Space.com"
+        },
+        {
+          "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
+          "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles",
+          "publishedAt": "2026-12-17T22:05:52+00:00",
+          "source": "NASA"
         },
         {
           "title": "'Dune: Part 3' wraps up Denis Villeneuve's trilogy, but it was nearly directed by another famous filmmaker",
@@ -85,12 +91,6 @@
           "source": "NASA"
         },
         {
-          "title": "Terra’s Parting Shot",
-          "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot",
-          "publishedAt": "2026-12-17T05:00:00+00:00",
-          "source": "NASA"
-        },
-        {
           "title": "What comes next for the Space Development Agency",
           "url": "https://spacenews.com/what-comes-next-for-the-space-development-agency",
           "publishedAt": "2026-12-12T01:10:18+00:00",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-17T22:00:35+00:00",
+      "updatedAt": "2026-12-17T22:44:52+00:00",
       "stories": [
         {
           "title": "MDA Space signs Indian customer for CHORUS radar data",
@@ -192,7 +192,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-17T22:00:35+00:00",
+      "updatedAt": "2026-12-17T22:44:52+00:00",
       "stories": [
         {
           "title": "Statement from Minister of National Defence on the Final Report on the Restorative Engagement Program",
@@ -277,7 +277,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-17T22:00:35+00:00",
+      "updatedAt": "2026-12-17T22:44:52+00:00",
       "stories": [
         {
           "title": "From Taurus to Leopards: Germany splashes $22 billion on major defense programs",
@@ -374,7 +374,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-17T22:00:35+00:00",
+      "updatedAt": "2026-12-17T22:44:52+00:00",
       "stories": [
         {
           "title": "Four states sue AI labs over safety risks",
@@ -389,6 +389,12 @@
           "source": "The Rundown AI"
         },
         {
+          "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+          "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says",
+          "publishedAt": "2026-12-17T22:16:36+00:00",
+          "source": "TechCrunch AI"
+        },
+        {
           "title": "Mercor acknowledges customers paused projects after security incident",
           "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident",
           "publishedAt": "2026-12-17T20:58:38+00:00",
@@ -398,12 +404,6 @@
           "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
           "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang",
           "publishedAt": "2026-12-17T20:52:29+00:00",
-          "source": "TechCrunch AI"
-        },
-        {
-          "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-          "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china",
-          "publishedAt": "2026-12-17T19:55:41+00:00",
           "source": "TechCrunch AI"
         },
         {
@@ -471,7 +471,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-17T22:00:35+00:00",
+      "updatedAt": "2026-12-17T22:44:52+00:00",
       "stories": [
         {
           "title": "Small pipes could be a big business—if Autofac can automate it",
@@ -525,7 +525,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-17T22:00:35+00:00",
+    "updatedAt": "2026-12-17T22:44:52+00:00",
     "stories": [
       {
         "title": "Four states sue AI labs over safety risks",
@@ -730,9 +730,9 @@
     }
   ],
   "warnings": [
-    "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
+    "Ottawa Citizen Defence Watch: 403 Client Error: Forbidden for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
     "The Robot Report: 403 Client Error: Forbidden for url: https://www.therobotreport.com/feed/",
-    "Vanguard: <unknown>:662:33: not well-formed (invalid token)",
-    "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News"
+    "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
+    "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
   ]
 }
