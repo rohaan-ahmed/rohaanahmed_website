@@ -1,11 +1,17 @@
 {
-  "generatedAt": "2026-12-17T13:00:40+00:00",
+  "generatedAt": "2026-12-17T14:00:37+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-17T13:00:40+00:00",
+      "updatedAt": "2026-12-17T14:00:37+00:00",
       "stories": [
+        {
+          "title": "ULA starts preparing Atlas V rocket for new Starliner mission to the ISS",
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/ula-starts-preparing-atlas-v-rocket-for-new-starliner-mission-to-the-iss",
+          "publishedAt": "2026-12-17T13:00:00+00:00",
+          "source": "Space.com"
+        },
         {
           "title": "This immersive star projector gets you closer to space — now 20% off in this Walmart deal just in time for the Holidays",
           "url": "https://www.space.com/stargazing/skywatching-kit/this-immersive-star-projector-gets-you-closer-to-space-now-20-percent-off-in-this-walmart-deal",
@@ -55,12 +61,6 @@
           "source": "NASA"
         },
         {
-          "title": "'Star Trek' head Alex Kurtzman to depart, as Skydance eyes HBO to develop new prestige Trek series",
-          "url": "https://www.space.com/entertainment/space-movies-shows/star-trek-head-alex-kurtzman-to-depart-as-skydance-eyes-hbo-to-develop-new-prestige-trek-series",
-          "publishedAt": "2026-12-16T23:00:00+00:00",
-          "source": "Space.com"
-        },
-        {
           "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
           "url": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim",
           "publishedAt": "2026-12-16T23:03:19+00:00",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-17T13:00:40+00:00",
+      "updatedAt": "2026-12-17T14:00:37+00:00",
       "stories": [
         {
           "title": "AI Compute Access Fund ties $700 million to computing in Canada",
@@ -192,7 +192,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-17T13:00:40+00:00",
+      "updatedAt": "2026-12-17T14:00:37+00:00",
       "stories": [
         {
           "title": "Minister McGuinty to announce investment in Canadian drone innovation",
@@ -271,12 +271,24 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-17T13:00:40+00:00",
+      "updatedAt": "2026-12-17T14:00:37+00:00",
       "stories": [
+        {
+          "title": "Russia’s refusal to register military satellites raises concerns over space law",
+          "url": "https://breakingdefense.com/2026/12/russias-refusal-to-register-military-satellites-raises-concerns-over-space-law",
+          "publishedAt": "2026-12-17T13:57:00+00:00",
+          "source": "Breaking Defense"
+        },
         {
           "title": "Germany goes on year-end €20 billion military shopping spree: new Taurus missile and more Leopard tanks",
           "url": "https://www.defensenews.com/global/europe/2026/12/17/germany-goes-on-year-end-e20-billion-military-shopping-spree-new-taurus-missile-and-more-leopard-tanks",
           "publishedAt": "2026-12-17T13:00:30+00:00",
+          "source": "Defense News"
+        },
+        {
+          "title": "Pentagon seeks ‘elite engineers’ for new weapons development group",
+          "url": "https://www.defensenews.com/industry/techwatch/2026/12/17/pentagon-seeks-elite-engineers-for-new-weapons-development-group",
+          "publishedAt": "2026-12-17T13:00:00+00:00",
           "source": "Defense News"
         },
         {
@@ -316,12 +328,6 @@
           "source": "Breaking Defense"
         },
         {
-          "title": "Pentagon sees decade-long slip in aircraft readiness rates: GAO",
-          "url": "https://breakingdefense.com/2026/12/pentagon-sees-decade-long-slip-in-aircraft-readiness-rates-gao",
-          "publishedAt": "2026-12-16T19:50:00+00:00",
-          "source": "Breaking Defense"
-        },
-        {
           "title": "Hegseth’s ‘Elite 8’ to expand Pentagon ‘Drone Dominance’ program",
           "url": "https://www.defensenews.com/unmanned/2026/12/16/hegseths-elite-8-to-expand-pentagon-drone-dominance-program",
           "publishedAt": "2026-12-16T20:10:17+00:00",
@@ -338,12 +344,6 @@
           "url": "https://defensescoop.com/2026/12/16/army-contract-lockheed-martin-ngc2-deployment-manager",
           "publishedAt": "2026-12-16T21:32:20+00:00",
           "source": "DefenseScoop"
-        },
-        {
-          "title": "US Army sends crewless cargo ship on 90-day logistics trial",
-          "url": "https://www.defensenews.com/industry/techwatch/2026/12/16/army-sends-crewless-cargo-ship-on-90-day-logistics-trial",
-          "publishedAt": "2026-12-16T18:19:22+00:00",
-          "source": "Defense News"
         },
         {
           "title": "DOD-led industry day, new Hegseth memo reflect Trump administration’s latest plans for Autonomous Warfare Command",
@@ -368,7 +368,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-17T13:00:40+00:00",
+      "updatedAt": "2026-12-17T14:00:37+00:00",
       "stories": [
         {
           "title": "Four states sue AI labs over safety risks",
@@ -419,45 +419,45 @@
           "source": "The Rundown AI"
         },
         {
-          "title": "Google launches Titanium, its first dedicated frontier cyber model",
-          "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model",
-          "publishedAt": "2026-12-16T22:01:11+00:00",
-          "source": "TechCrunch AI"
+          "title": "Gemini Decision 2 (4 minute read)",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2",
+          "publishedAt": "2026-12-16T00:00:00+00:00",
+          "source": "TLDR AI"
         },
         {
-          "title": "State AGs say they don’t need new laws to rein in frontier AI",
-          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai",
-          "publishedAt": "2026-12-16T20:48:54+00:00",
-          "source": "TechCrunch AI"
+          "title": "Anthropic Economic Index report: Undercurrents (37 minute read)",
+          "url": "https://anthropic.com/research/economic-index-december-2026-report",
+          "publishedAt": "2026-12-16T00:00:00+00:00",
+          "source": "TLDR AI"
         },
         {
-          "title": "The unfolding Jensen Huang scandal: a timeline",
-          "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline",
-          "publishedAt": "2026-12-16T20:40:00+00:00",
-          "source": "TechCrunch AI"
+          "title": "The judgement bubble (14 minute read)",
+          "url": "https://openai.com/index/the-judgement-bubble",
+          "publishedAt": "2026-12-16T00:00:00+00:00",
+          "source": "TLDR AI"
+        },
+        {
+          "title": "Measuring AI Abilities to Conceal and Detect Off Task Actions (14 minute read)",
+          "url": "https://metr.org/blog/2026-12-15-monitorability",
+          "publishedAt": "2026-12-16T00:00:00+00:00",
+          "source": "TLDR AI"
+        },
+        {
+          "title": "Diffusers.js: Local Image, Video and Music Generation (7 minute read)",
+          "url": "https://huggingface.co/blog/diffusersjs",
+          "publishedAt": "2026-12-16T00:00:00+00:00",
+          "source": "TLDR AI"
+        },
+        {
+          "title": "OpenAI Presents a Proposed Proof of Beal's Conjecture (111 minute read)",
+          "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+          "publishedAt": "2026-12-16T00:00:00+00:00",
+          "source": "TLDR AI"
         },
         {
           "title": "OpenAI’s Skydive previews the future of computer use",
           "url": "https://openai.com/index/meet-skydive",
           "publishedAt": "2026-12-15T10:00:00+00:00",
-          "source": "The Rundown AI"
-        },
-        {
-          "title": "Anthropic lets Claude build your phone’s widgets",
-          "url": "https://claude.com/resources/articles/make-widgets",
-          "publishedAt": "2026-12-15T10:00:00+00:00",
-          "source": "The Rundown AI"
-        },
-        {
-          "title": "GPT-6.3 Astra wins back the crowd",
-          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-          "publishedAt": "2026-12-14T10:00:00+00:00",
-          "source": "The Rundown AI"
-        },
-        {
-          "title": "Meta’s brain AI pulls movie clips from MRI scans",
-          "url": "https://aidemos.atmeta.com/universal-brain/blog",
-          "publishedAt": "2026-12-14T10:00:00+00:00",
           "source": "The Rundown AI"
         }
       ]
@@ -465,7 +465,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-17T13:00:40+00:00",
+      "updatedAt": "2026-12-17T14:00:37+00:00",
       "stories": [
         {
           "title": "Agility Robotics expects $183M in expenses in 2026, with “negligible” revenue",
@@ -561,7 +561,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-17T13:00:40+00:00",
+    "updatedAt": "2026-12-17T14:00:37+00:00",
     "stories": [
       {
         "title": "Four states sue AI labs over safety risks",
@@ -591,9 +591,9 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "This immersive star projector gets you closer to space — now 20% off in this Walmart deal just in time for the Holidays",
-        "url": "https://www.space.com/stargazing/skywatching-kit/this-immersive-star-projector-gets-you-closer-to-space-now-20-percent-off-in-this-walmart-deal",
-        "publishedAt": "2026-12-17T11:09:01+00:00",
+        "title": "ULA starts preparing Atlas V rocket for new Starliner mission to the ISS",
+        "url": "https://www.space.com/space-exploration/launches-spacecraft/ula-starts-preparing-atlas-v-rocket-for-new-starliner-mission-to-the-iss",
+        "publishedAt": "2026-12-17T13:00:00+00:00",
         "source": "Space.com",
         "topicId": "international-space",
         "topicName": "International Space",
@@ -609,10 +609,10 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "Germany goes on year-end €20 billion military shopping spree: new Taurus missile and more Leopard tanks",
-        "url": "https://www.defensenews.com/global/europe/2026/12/17/germany-goes-on-year-end-e20-billion-military-shopping-spree-new-taurus-missile-and-more-leopard-tanks",
-        "publishedAt": "2026-12-17T13:00:30+00:00",
-        "source": "Defense News",
+        "title": "Russia’s refusal to register military satellites raises concerns over space law",
+        "url": "https://breakingdefense.com/2026/12/russias-refusal-to-register-military-satellites-raises-concerns-over-space-law",
+        "publishedAt": "2026-12-17T13:57:00+00:00",
+        "source": "Breaking Defense",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
         "bulletinRole": "lead"
@@ -627,30 +627,30 @@
         "bulletinRole": "lead"
       },
       {
+        "title": "Germany goes on year-end €20 billion military shopping spree: new Taurus missile and more Leopard tanks",
+        "url": "https://www.defensenews.com/global/europe/2026/12/17/germany-goes-on-year-end-e20-billion-military-shopping-spree-new-taurus-missile-and-more-leopard-tanks",
+        "publishedAt": "2026-12-17T13:00:30+00:00",
+        "source": "Defense News",
+        "topicId": "international-defence-technology",
+        "topicName": "International Defence Technology",
+        "bulletinRole": "noteworthy"
+      },
+      {
+        "title": "Pentagon seeks ‘elite engineers’ for new weapons development group",
+        "url": "https://www.defensenews.com/industry/techwatch/2026/12/17/pentagon-seeks-elite-engineers-for-new-weapons-development-group",
+        "publishedAt": "2026-12-17T13:00:00+00:00",
+        "source": "Defense News",
+        "topicId": "international-defence-technology",
+        "topicName": "International Defence Technology",
+        "bulletinRole": "noteworthy"
+      },
+      {
         "title": "Carney fined $100 for not disclosing Telesat CEO friendship",
         "url": "https://spaceq.ca/carney-fined-telesat-ceo-friendship",
         "publishedAt": "2026-12-17T00:35:32+00:00",
         "source": "SpaceQ",
         "topicId": "canadian-space",
         "topicName": "Canadian Space",
-        "bulletinRole": "noteworthy"
-      },
-      {
-        "title": "From the Iran war to the Mecca Pact: The Middle East’s year of strategic realignment",
-        "url": "https://breakingdefense.com/2026/12/from-the-iran-war-to-the-mecca-pact-the-middle-easts-year-of-strategic-realignment",
-        "publishedAt": "2026-12-17T08:33:00+00:00",
-        "source": "Breaking Defense",
-        "topicId": "international-defence-technology",
-        "topicName": "International Defence Technology",
-        "bulletinRole": "noteworthy"
-      },
-      {
-        "title": "Astronomers discover a first-of-its-kind stellar partnership between a 'dead star' and a 'failed star'",
-        "url": "https://www.space.com/astronomy/stars/astronomers-discover-a-first-of-its-kind-stellar-partnership-between-a-dead-star-and-a-failed-star",
-        "publishedAt": "2026-12-17T11:00:00+00:00",
-        "source": "Space.com",
-        "topicId": "international-space",
-        "topicName": "International Space",
         "bulletinRole": "noteworthy"
       }
     ]
@@ -766,9 +766,8 @@
     }
   ],
   "warnings": [
-    "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
-    "Vanguard: <unknown>:662:33: not well-formed (invalid token)",
-    "TLDR AI: 404 Client Error: Not Found for url: https://tldr.tech/ai/2026-12-04",
-    "European Space Agency: 503 Server Error: first byte timeout for url: https://www.esa.int/rssfeed/Our_Activities/Space_News"
+    "Ottawa Citizen Defence Watch: 403 Client Error: Forbidden for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
+    "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
+    "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
   ]
 }
