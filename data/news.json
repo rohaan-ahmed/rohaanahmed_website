@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-17T02:01:09+00:00",
+  "generatedAt": "2026-12-17T03:00:35+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-17T02:01:09+00:00",
+      "updatedAt": "2026-12-17T03:00:35+00:00",
       "stories": [
         {
           "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-17T02:01:09+00:00",
+      "updatedAt": "2026-12-17T03:00:35+00:00",
       "stories": [
         {
           "title": "Carney fined $100 for not disclosing Telesat CEO friendship",
@@ -192,7 +192,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-17T02:01:09+00:00",
+      "updatedAt": "2026-12-17T03:00:35+00:00",
       "stories": [
         {
           "title": "Minister McGuinty to announce investment in Canadian drone innovation",
@@ -277,8 +277,14 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-17T02:01:09+00:00",
+      "updatedAt": "2026-12-17T03:00:35+00:00",
       "stories": [
+        {
+          "title": "Sen. Thom Tillis says he expects defense bill debate ‘through the weekend’",
+          "url": "https://www.defensenews.com/video/2026/12/16/sen-thom-tillis-says-he-expects-defense-bill-debate-through-the-weekend",
+          "publishedAt": "2026-12-17T02:29:45+00:00",
+          "source": "Defense News"
+        },
         {
           "title": "Senators prepared to work through weekend as NDAA remains unresolved",
           "url": "https://www.defensenews.com/pentagon/2026/12/16/senators-prepared-to-work-through-weekend-as-ndaa-remains-unresolved",
@@ -340,12 +346,6 @@
           "source": "Defense News"
         },
         {
-          "title": "GE Aerospace to invest nearly $350 million to boost US military engine production",
-          "url": "https://www.defensenews.com/industry/techwatch/2026/12/16/ge-aerospace-to-invest-nearly-350-million-to-boost-us-military-engine-production",
-          "publishedAt": "2026-12-16T17:59:53+00:00",
-          "source": "Defense News"
-        },
-        {
           "title": "Nuclear threats justify further investment in the Sentinel ICBM",
           "url": "https://breakingdefense.com/2026/12/nuclear-threats-justify-further-investment-in-the-sentinel-icbm",
           "publishedAt": "2026-12-16T14:48:25+00:00",
@@ -374,7 +374,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-17T02:01:09+00:00",
+      "updatedAt": "2026-12-17T03:00:35+00:00",
       "stories": [
         {
           "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
@@ -471,7 +471,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-17T02:01:09+00:00",
+      "updatedAt": "2026-12-17T03:00:35+00:00",
       "stories": [
         {
           "title": "Agility Robotics expects $183M in expenses in 2026, with “negligible” revenue",
@@ -567,7 +567,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-17T02:01:09+00:00",
+    "updatedAt": "2026-12-17T03:00:35+00:00",
     "stories": [
       {
         "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
@@ -615,9 +615,9 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "Senators prepared to work through weekend as NDAA remains unresolved",
-        "url": "https://www.defensenews.com/pentagon/2026/12/16/senators-prepared-to-work-through-weekend-as-ndaa-remains-unresolved",
-        "publishedAt": "2026-12-17T01:20:54+00:00",
+        "title": "Sen. Thom Tillis says he expects defense bill debate ‘through the weekend’",
+        "url": "https://www.defensenews.com/video/2026/12/16/sen-thom-tillis-says-he-expects-defense-bill-debate-through-the-weekend",
+        "publishedAt": "2026-12-17T02:29:45+00:00",
         "source": "Defense News",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
@@ -772,7 +772,7 @@
     }
   ],
   "warnings": [
-    "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
+    "Ottawa Citizen Defence Watch: 403 Client Error: Forbidden for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
     "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
     "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
   ]
