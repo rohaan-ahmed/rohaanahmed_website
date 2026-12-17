@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-17T12:00:43+00:00",
+  "generatedAt": "2026-12-17T13:00:40+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-17T12:00:43+00:00",
+      "updatedAt": "2026-12-17T13:00:40+00:00",
       "stories": [
         {
           "title": "This immersive star projector gets you closer to space — now 20% off in this Walmart deal just in time for the Holidays",
@@ -25,7 +25,7 @@
           "source": "SpaceNews"
         },
         {
-          "title": "SpaceX launches classified mission to orbit for the U.S. Space Force (photos)",
+          "title": "SpaceX launches classified mission to orbit for the U.S. Space Force (video, photos)",
           "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-space-force-classified-ussf-491-mission",
           "publishedAt": "2026-12-17T06:38:48+00:00",
           "source": "Space.com"
@@ -101,8 +101,14 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-17T12:00:43+00:00",
+      "updatedAt": "2026-12-17T13:00:40+00:00",
       "stories": [
+        {
+          "title": "AI Compute Access Fund ties $700 million to computing in Canada",
+          "url": "https://spaceq.ca/ai-compute-access-fund-1-billion",
+          "publishedAt": "2026-12-17T12:26:00+00:00",
+          "source": "SpaceQ"
+        },
         {
           "title": "Carney fined $100 for not disclosing Telesat CEO friendship",
           "url": "https://spaceq.ca/carney-fined-telesat-ceo-friendship",
@@ -164,12 +170,6 @@
           "source": "SpaceQ"
         },
         {
-          "title": "CSA and ISRO sign letter of intent, building on March space pledge",
-          "url": "https://spaceq.ca/csa-isro-letter-of-intent-modi-visit",
-          "publishedAt": "2026-12-14T12:08:00+00:00",
-          "source": "SpaceQ"
-        },
-        {
           "title": "Alberta students from Elk Point to talk live with Canadian astronaut Joshua Kutryk in space",
           "url": "https://www.canada.ca/en/space-agency/news/2026/12/alberta-students-from-elk-point-to-talk-live-with-canadian-astronaut-joshua-kutryk-in-space.html",
           "publishedAt": "2026-12-14T14:55:46+00:00",
@@ -192,7 +192,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-17T12:00:43+00:00",
+      "updatedAt": "2026-12-17T13:00:40+00:00",
       "stories": [
         {
           "title": "Minister McGuinty to announce investment in Canadian drone innovation",
@@ -271,8 +271,14 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-17T12:00:43+00:00",
+      "updatedAt": "2026-12-17T13:00:40+00:00",
       "stories": [
+        {
+          "title": "Germany goes on year-end €20 billion military shopping spree: new Taurus missile and more Leopard tanks",
+          "url": "https://www.defensenews.com/global/europe/2026/12/17/germany-goes-on-year-end-e20-billion-military-shopping-spree-new-taurus-missile-and-more-leopard-tanks",
+          "publishedAt": "2026-12-17T13:00:30+00:00",
+          "source": "Defense News"
+        },
         {
           "title": "From the Iran war to the Mecca Pact: The Middle East’s year of strategic realignment",
           "url": "https://breakingdefense.com/2026/12/from-the-iran-war-to-the-mecca-pact-the-middle-easts-year-of-strategic-realignment",
@@ -340,12 +346,6 @@
           "source": "Defense News"
         },
         {
-          "title": "French lawmakers call to end tank program with Germany, push for domestic tank",
-          "url": "https://www.defensenews.com/global/europe/2026/12/16/french-lawmakers-call-to-end-tank-program-with-germany-push-for-domestic-tank",
-          "publishedAt": "2026-12-16T18:09:47+00:00",
-          "source": "Defense News"
-        },
-        {
           "title": "DOD-led industry day, new Hegseth memo reflect Trump administration’s latest plans for Autonomous Warfare Command",
           "url": "https://defensescoop.com/2026/12/15/autonomous-warfare-command-hegseth-industry-day",
           "publishedAt": "2026-12-15T23:54:01+00:00",
@@ -368,7 +368,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-17T12:00:43+00:00",
+      "updatedAt": "2026-12-17T13:00:40+00:00",
       "stories": [
         {
           "title": "Four states sue AI labs over safety risks",
@@ -465,7 +465,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-17T12:00:43+00:00",
+      "updatedAt": "2026-12-17T13:00:40+00:00",
       "stories": [
         {
           "title": "Agility Robotics expects $183M in expenses in 2026, with “negligible” revenue",
@@ -561,7 +561,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-17T12:00:43+00:00",
+    "updatedAt": "2026-12-17T13:00:40+00:00",
     "stories": [
       {
         "title": "Four states sue AI labs over safety risks",
@@ -582,9 +582,9 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "Carney fined $100 for not disclosing Telesat CEO friendship",
-        "url": "https://spaceq.ca/carney-fined-telesat-ceo-friendship",
-        "publishedAt": "2026-12-17T00:35:32+00:00",
+        "title": "AI Compute Access Fund ties $700 million to computing in Canada",
+        "url": "https://spaceq.ca/ai-compute-access-fund-1-billion",
+        "publishedAt": "2026-12-17T12:26:00+00:00",
         "source": "SpaceQ",
         "topicId": "canadian-space",
         "topicName": "Canadian Space",
@@ -609,10 +609,10 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "From the Iran war to the Mecca Pact: The Middle East’s year of strategic realignment",
-        "url": "https://breakingdefense.com/2026/12/from-the-iran-war-to-the-mecca-pact-the-middle-easts-year-of-strategic-realignment",
-        "publishedAt": "2026-12-17T08:33:00+00:00",
-        "source": "Breaking Defense",
+        "title": "Germany goes on year-end €20 billion military shopping spree: new Taurus missile and more Leopard tanks",
+        "url": "https://www.defensenews.com/global/europe/2026/12/17/germany-goes-on-year-end-e20-billion-military-shopping-spree-new-taurus-missile-and-more-leopard-tanks",
+        "publishedAt": "2026-12-17T13:00:30+00:00",
+        "source": "Defense News",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
         "bulletinRole": "lead"
@@ -627,28 +627,28 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "Astronomers discover a first-of-its-kind stellar partnership between a 'dead star' and a 'failed star'",
-        "url": "https://www.space.com/astronomy/stars/astronomers-discover-a-first-of-its-kind-stellar-partnership-between-a-dead-star-and-a-failed-star",
-        "publishedAt": "2026-12-17T11:00:00+00:00",
-        "source": "Space.com",
-        "topicId": "international-space",
-        "topicName": "International Space",
-        "bulletinRole": "noteworthy"
-      },
-      {
-        "title": "C-COM antenna orders total $1.8 million",
-        "url": "https://spaceq.ca/c-com-antenna-orders-1-8-million",
-        "publishedAt": "2026-12-16T21:41:57+00:00",
+        "title": "Carney fined $100 for not disclosing Telesat CEO friendship",
+        "url": "https://spaceq.ca/carney-fined-telesat-ceo-friendship",
+        "publishedAt": "2026-12-17T00:35:32+00:00",
         "source": "SpaceQ",
         "topicId": "canadian-space",
         "topicName": "Canadian Space",
         "bulletinRole": "noteworthy"
       },
       {
-        "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
-        "url": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit",
-        "publishedAt": "2026-12-16T19:02:39+00:00",
-        "source": "SpaceNews",
+        "title": "From the Iran war to the Mecca Pact: The Middle East’s year of strategic realignment",
+        "url": "https://breakingdefense.com/2026/12/from-the-iran-war-to-the-mecca-pact-the-middle-easts-year-of-strategic-realignment",
+        "publishedAt": "2026-12-17T08:33:00+00:00",
+        "source": "Breaking Defense",
+        "topicId": "international-defence-technology",
+        "topicName": "International Defence Technology",
+        "bulletinRole": "noteworthy"
+      },
+      {
+        "title": "Astronomers discover a first-of-its-kind stellar partnership between a 'dead star' and a 'failed star'",
+        "url": "https://www.space.com/astronomy/stars/astronomers-discover-a-first-of-its-kind-stellar-partnership-between-a-dead-star-and-a-failed-star",
+        "publishedAt": "2026-12-17T11:00:00+00:00",
+        "source": "Space.com",
         "topicId": "international-space",
         "topicName": "International Space",
         "bulletinRole": "noteworthy"
@@ -767,8 +767,8 @@
   ],
   "warnings": [
     "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
-    "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
     "Vanguard: <unknown>:662:33: not well-formed (invalid token)",
-    "TLDR AI: 404 Client Error: Not Found for url: https://tldr.tech/ai/2026-12-07"
+    "TLDR AI: 404 Client Error: Not Found for url: https://tldr.tech/ai/2026-12-04",
+    "European Space Agency: 503 Server Error: first byte timeout for url: https://www.esa.int/rssfeed/Our_Activities/Space_News"
   ]
 }
