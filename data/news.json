@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-18T01:00:38+00:00",
+  "generatedAt": "2026-12-18T01:49:01+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-18T01:00:38+00:00",
+      "updatedAt": "2026-12-18T01:49:01+00:00",
       "stories": [
         {
           "title": "Using space to fix the weather forecast with Rei Goffer",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-18T01:00:38+00:00",
+      "updatedAt": "2026-12-18T01:49:01+00:00",
       "stories": [
         {
           "title": "MDA Space signs Indian customer for CHORUS radar data",
@@ -192,7 +192,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-18T01:00:38+00:00",
+      "updatedAt": "2026-12-18T01:49:01+00:00",
       "stories": [
         {
           "title": "Government of Canada to acquire and test 840 Canadian-made drones for the Canadian Armed Forces",
@@ -283,7 +283,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-18T01:00:38+00:00",
+      "updatedAt": "2026-12-18T01:49:01+00:00",
       "stories": [
         {
           "title": "GOP senator slams Kushner, Witkoff for refusing to say Russia invaded Ukraine",
@@ -380,8 +380,20 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-18T01:00:38+00:00",
+      "updatedAt": "2026-12-18T01:49:01+00:00",
       "stories": [
+        {
+          "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+          "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it",
+          "publishedAt": "2026-12-18T01:32:25+00:00",
+          "source": "TechCrunch AI"
+        },
+        {
+          "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+          "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite",
+          "publishedAt": "2026-12-18T01:02:00+00:00",
+          "source": "TechCrunch AI"
+        },
         {
           "title": "Four states sue AI labs over safety risks",
           "url": "https://riag.ri.gov/ai",
@@ -398,18 +410,6 @@
           "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
           "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says",
           "publishedAt": "2026-12-17T22:16:36+00:00",
-          "source": "TechCrunch AI"
-        },
-        {
-          "title": "Mercor acknowledges customers paused projects after security incident",
-          "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident",
-          "publishedAt": "2026-12-17T20:58:38+00:00",
-          "source": "TechCrunch AI"
-        },
-        {
-          "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-          "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang",
-          "publishedAt": "2026-12-17T20:52:29+00:00",
           "source": "TechCrunch AI"
         },
         {
@@ -477,7 +477,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-18T01:00:38+00:00",
+      "updatedAt": "2026-12-18T01:49:01+00:00",
       "stories": [
         {
           "title": "Small pipes could be a big business—if Autofac can automate it",
@@ -531,22 +531,22 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-18T01:00:38+00:00",
+    "updatedAt": "2026-12-18T01:49:01+00:00",
     "stories": [
       {
-        "title": "Four states sue AI labs over safety risks",
-        "url": "https://riag.ri.gov/ai",
-        "publishedAt": "2026-12-17T11:00:00+00:00",
-        "source": "The Rundown AI",
+        "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+        "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it",
+        "publishedAt": "2026-12-18T01:32:25+00:00",
+        "source": "TechCrunch AI",
         "topicId": "artificial-intelligence",
         "topicName": "Artificial Intelligence",
         "bulletinRole": "lead"
       },
       {
-        "title": "Google splits AI from Search for schools in $1B deal",
-        "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
-        "publishedAt": "2026-12-17T11:00:00+00:00",
-        "source": "The Rundown AI",
+        "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+        "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite",
+        "publishedAt": "2026-12-18T01:02:00+00:00",
+        "source": "TechCrunch AI",
         "topicId": "artificial-intelligence",
         "topicName": "Artificial Intelligence",
         "bulletinRole": "lead"
@@ -736,7 +736,7 @@
     }
   ],
   "warnings": [
-    "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
+    "Ottawa Citizen Defence Watch: 403 Client Error: Forbidden for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
     "The Robot Report: 403 Client Error: Forbidden for url: https://www.therobotreport.com/feed/",
     "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
     "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
