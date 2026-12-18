@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-18T11:00:41+00:00",
+  "generatedAt": "2026-12-18T12:00:41+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-18T11:00:41+00:00",
+      "updatedAt": "2026-12-18T12:00:41+00:00",
       "stories": [
         {
           "title": "December's full moon is the biggest of 2026 — but will you notice the difference?",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-18T11:00:41+00:00",
+      "updatedAt": "2026-12-18T12:00:41+00:00",
       "stories": [
         {
           "title": "MDA Space signs Indian customer for CHORUS radar data",
@@ -192,7 +192,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-18T11:00:41+00:00",
+      "updatedAt": "2026-12-18T12:00:41+00:00",
       "stories": [
         {
           "title": "Government of Canada to acquire and test 840 Canadian-made drones for the Canadian Armed Forces",
@@ -283,8 +283,14 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-18T11:00:41+00:00",
+      "updatedAt": "2026-12-18T12:00:41+00:00",
       "stories": [
+        {
+          "title": "After Serbian explosives plant blast, Europe rushes to expand TNT production",
+          "url": "https://www.defensenews.com/global/europe/2026/12/18/after-serbian-explosives-plant-blast-europe-rushes-to-expand-tnt-production",
+          "publishedAt": "2026-12-18T11:21:06+00:00",
+          "source": "Defense News"
+        },
         {
           "title": "GOP senator slams Kushner, Witkoff for refusing to say Russia invaded Ukraine",
           "url": "https://www.defensenews.com/news/pentagon-congress/2026/12/17/gop-senator-slams-kushner-witkoff-for-refusing-to-say-russia-invaded-ukraine",
@@ -340,12 +346,6 @@
           "source": "Defense News"
         },
         {
-          "title": "Congress passes sweeping veterans benefits bill",
-          "url": "https://www.defensenews.com/video/2026/12/17/congress-passes-sweeping-veterans-benefits-bill",
-          "publishedAt": "2026-12-17T17:40:31+00:00",
-          "source": "Defense News"
-        },
-        {
           "title": "Sempulse prototyping AI triage device following DIU, Army prize challenge",
           "url": "https://defensescoop.com/2026/12/17/ai-medical-triage-device-sempulse-army-diu",
           "publishedAt": "2026-12-17T17:55:20+00:00",
@@ -380,7 +380,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-18T11:00:41+00:00",
+      "updatedAt": "2026-12-18T12:00:41+00:00",
       "stories": [
         {
           "title": "Anthropic shares Claude’s biology discoveries",
@@ -401,7 +401,7 @@
           "source": "The Rundown AI"
         },
         {
-          "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+          "title": "Thinking Machines launches its real-time AI model in limited preview",
           "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it",
           "publishedAt": "2026-12-18T01:32:25+00:00",
           "source": "TechCrunch AI"
@@ -477,7 +477,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-18T11:00:41+00:00",
+      "updatedAt": "2026-12-18T12:00:41+00:00",
       "stories": [
         {
           "title": "Small pipes could be a big business—if Autofac can automate it",
@@ -531,7 +531,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-18T11:00:41+00:00",
+    "updatedAt": "2026-12-18T12:00:41+00:00",
     "stories": [
       {
         "title": "Anthropic shares Claude’s biology discoveries",
@@ -579,9 +579,9 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "GOP senator slams Kushner, Witkoff for refusing to say Russia invaded Ukraine",
-        "url": "https://www.defensenews.com/news/pentagon-congress/2026/12/17/gop-senator-slams-kushner-witkoff-for-refusing-to-say-russia-invaded-ukraine",
-        "publishedAt": "2026-12-17T22:49:09+00:00",
+        "title": "After Serbian explosives plant blast, Europe rushes to expand TNT production",
+        "url": "https://www.defensenews.com/global/europe/2026/12/18/after-serbian-explosives-plant-blast-europe-rushes-to-expand-tnt-production",
+        "publishedAt": "2026-12-18T11:21:06+00:00",
         "source": "Defense News",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
@@ -736,7 +736,7 @@
     }
   ],
   "warnings": [
-    "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
+    "Ottawa Citizen Defence Watch: 403 Client Error: Forbidden for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
     "The Robot Report: 403 Client Error: Forbidden for url: https://www.therobotreport.com/feed/",
     "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
     "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
