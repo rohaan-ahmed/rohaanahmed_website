@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-18T05:00:32+00:00",
+  "generatedAt": "2026-12-18T06:00:37+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-18T05:00:32+00:00",
+      "updatedAt": "2026-12-18T06:00:37+00:00",
       "stories": [
         {
           "title": "Using space to fix the weather forecast with Rei Goffer",
@@ -23,6 +23,18 @@
           "url": "https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission",
           "publishedAt": "2026-12-17T15:52:56+00:00",
           "source": "SpaceNews"
+        },
+        {
+          "title": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair",
+          "publishedAt": "2026-12-18T05:05:00+00:00",
+          "source": "NASA"
+        },
+        {
+          "title": "A Gold View of the Blue Planet",
+          "url": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet",
+          "publishedAt": "2026-12-18T05:01:00+00:00",
+          "source": "NASA"
         },
         {
           "title": "NASA targeting Jan. 19 for bounceback launch of Boeing's Starliner astronaut taxi",
@@ -61,18 +73,6 @@
           "source": "Space.com"
         },
         {
-          "title": "Northern Coalsack Nebula",
-          "url": "https://www.nasa.gov/image-article/northern-coalsack-nebula",
-          "publishedAt": "2026-12-17T17:13:58+00:00",
-          "source": "NASA"
-        },
-        {
-          "title": "NASA Updates Exploration Architecture to Align with Space Policy",
-          "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy",
-          "publishedAt": "2026-12-17T16:52:46+00:00",
-          "source": "NASA"
-        },
-        {
           "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
           "url": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit",
           "publishedAt": "2026-12-16T19:02:39+00:00",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-18T05:00:32+00:00",
+      "updatedAt": "2026-12-18T06:00:37+00:00",
       "stories": [
         {
           "title": "MDA Space signs Indian customer for CHORUS radar data",
@@ -192,7 +192,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-18T05:00:32+00:00",
+      "updatedAt": "2026-12-18T06:00:37+00:00",
       "stories": [
         {
           "title": "Government of Canada to acquire and test 840 Canadian-made drones for the Canadian Armed Forces",
@@ -283,7 +283,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-18T05:00:32+00:00",
+      "updatedAt": "2026-12-18T06:00:37+00:00",
       "stories": [
         {
           "title": "GOP senator slams Kushner, Witkoff for refusing to say Russia invaded Ukraine",
@@ -380,7 +380,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-18T05:00:32+00:00",
+      "updatedAt": "2026-12-18T06:00:37+00:00",
       "stories": [
         {
           "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
@@ -477,7 +477,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-18T05:00:32+00:00",
+      "updatedAt": "2026-12-18T06:00:37+00:00",
       "stories": [
         {
           "title": "Small pipes could be a big business—if Autofac can automate it",
@@ -531,7 +531,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-18T05:00:32+00:00",
+    "updatedAt": "2026-12-18T06:00:37+00:00",
     "stories": [
       {
         "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
@@ -615,12 +615,12 @@
         "bulletinRole": "noteworthy"
       },
       {
-        "title": "AI Compute Access Fund ties $700 million to computing in Canada",
-        "url": "https://spaceq.ca/ai-compute-access-fund-1-billion",
-        "publishedAt": "2026-12-17T12:26:00+00:00",
-        "source": "SpaceQ",
-        "topicId": "canadian-space",
-        "topicName": "Canadian Space",
+        "title": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair",
+        "publishedAt": "2026-12-18T05:05:00+00:00",
+        "source": "NASA",
+        "topicId": "international-space",
+        "topicName": "International Space",
         "bulletinRole": "noteworthy"
       }
     ]
