@@ -1,11 +1,17 @@
 {
-  "generatedAt": "2026-12-18T22:00:59+00:00",
+  "generatedAt": "2026-12-18T22:29:14+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-18T22:00:59+00:00",
+      "updatedAt": "2026-12-18T22:29:14+00:00",
       "stories": [
+        {
+          "title": "'Dune: Part Three' vs 'Dune: Messiah': The 5 biggest changes between the movie and the book",
+          "url": "https://www.space.com/entertainment/space-movies-shows/dune-part-three-vs-dune-messiah-the-5-biggest-changes-between-the-movie-and-the-book",
+          "publishedAt": "2026-12-18T22:00:00+00:00",
+          "source": "Space.com"
+        },
         {
           "title": "On this day in space! Dec. 18, 1999: NASA launches Terra Earth-watching satellite on a 27-year mission to study our home planet from space",
           "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-18-2026",
@@ -29,12 +35,6 @@
           "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies",
           "publishedAt": "2026-12-18T20:21:49+00:00",
           "source": "NASA"
-        },
-        {
-          "title": "The Star of Bethlehem may not have been a star at all — or any other cosmic object",
-          "url": "https://www.space.com/astronomy/stars/the-star-of-bethlehem-may-not-have-been-a-star-at-all-or-any-other-cosmic-object",
-          "publishedAt": "2026-12-18T19:00:00+00:00",
-          "source": "Space.com"
         },
         {
           "title": "NASA Takes Quantum Communications to Skies",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-18T22:00:59+00:00",
+      "updatedAt": "2026-12-18T22:29:14+00:00",
       "stories": [
         {
           "title": "Canadian Lunar Symposium opens call for abstracts for May 2027",
@@ -186,7 +186,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-18T22:00:59+00:00",
+      "updatedAt": "2026-12-18T22:29:14+00:00",
       "stories": [
         {
           "title": "Canada advances naval fleet renewal with naming of future HMCS Preserver",
@@ -283,7 +283,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-18T22:00:59+00:00",
+      "updatedAt": "2026-12-18T22:29:14+00:00",
       "stories": [
         {
           "title": "From the departure of two top Army leaders to a new campaign plan: 2026 in review",
@@ -380,8 +380,14 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-18T22:00:59+00:00",
+      "updatedAt": "2026-12-18T22:29:14+00:00",
       "stories": [
+        {
+          "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+          "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension",
+          "publishedAt": "2026-12-18T22:19:44+00:00",
+          "source": "TechCrunch AI"
+        },
         {
           "title": "Anthropic shares Claude’s biology discoveries",
           "url": "https://www.anthropic.com/conjectures",
@@ -449,12 +455,6 @@
           "source": "TLDR AI"
         },
         {
-          "title": "Thinking Machines launches its real-time AI model in limited preview",
-          "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it",
-          "publishedAt": "2026-12-18T01:32:25+00:00",
-          "source": "TechCrunch AI"
-        },
-        {
           "title": "Four states sue AI labs over safety risks",
           "url": "https://riag.ri.gov/ai",
           "publishedAt": "2026-12-17T11:00:00+00:00",
@@ -477,7 +477,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-18T22:00:59+00:00",
+      "updatedAt": "2026-12-18T22:29:14+00:00",
       "stories": [
         {
           "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
@@ -573,20 +573,20 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-18T22:00:59+00:00",
+    "updatedAt": "2026-12-18T22:29:14+00:00",
     "stories": [
       {
-        "title": "Anthropic shares Claude’s biology discoveries",
-        "url": "https://www.anthropic.com/conjectures",
-        "publishedAt": "2026-12-18T10:00:00+00:00",
-        "source": "The Rundown AI",
+        "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+        "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension",
+        "publishedAt": "2026-12-18T22:19:44+00:00",
+        "source": "TechCrunch AI",
         "topicId": "artificial-intelligence",
         "topicName": "Artificial Intelligence",
         "bulletinRole": "lead"
       },
       {
-        "title": "Beginner AI tip #4: Connect your apps",
-        "url": "https://www.instagram.com/rowancheung",
+        "title": "Anthropic shares Claude’s biology discoveries",
+        "url": "https://www.anthropic.com/conjectures",
         "publishedAt": "2026-12-18T10:00:00+00:00",
         "source": "The Rundown AI",
         "topicId": "artificial-intelligence",
@@ -603,9 +603,9 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "On this day in space! Dec. 18, 1999: NASA launches Terra Earth-watching satellite on a 27-year mission to study our home planet from space",
-        "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-18-2026",
-        "publishedAt": "2026-12-18T21:02:34+00:00",
+        "title": "'Dune: Part Three' vs 'Dune: Messiah': The 5 biggest changes between the movie and the book",
+        "url": "https://www.space.com/entertainment/space-movies-shows/dune-part-three-vs-dune-messiah-the-5-biggest-changes-between-the-movie-and-the-book",
+        "publishedAt": "2026-12-18T22:00:00+00:00",
         "source": "Space.com",
         "topicId": "international-space",
         "topicName": "International Space",
@@ -778,7 +778,7 @@
     }
   ],
   "warnings": [
-    "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
+    "Ottawa Citizen Defence Watch: 403 Client Error: Forbidden for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
     "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
     "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
   ]
