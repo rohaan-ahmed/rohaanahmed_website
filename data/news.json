@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-18T07:01:00+00:00",
+  "generatedAt": "2026-12-18T07:22:08+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-18T07:01:00+00:00",
+      "updatedAt": "2026-12-18T07:22:08+00:00",
       "stories": [
         {
           "title": "Using space to fix the weather forecast with Rei Goffer",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-18T07:01:00+00:00",
+      "updatedAt": "2026-12-18T07:22:08+00:00",
       "stories": [
         {
           "title": "MDA Space signs Indian customer for CHORUS radar data",
@@ -192,7 +192,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-18T07:01:00+00:00",
+      "updatedAt": "2026-12-18T07:22:08+00:00",
       "stories": [
         {
           "title": "Government of Canada to acquire and test 840 Canadian-made drones for the Canadian Armed Forces",
@@ -283,7 +283,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-18T07:01:00+00:00",
+      "updatedAt": "2026-12-18T07:22:08+00:00",
       "stories": [
         {
           "title": "GOP senator slams Kushner, Witkoff for refusing to say Russia invaded Ukraine",
@@ -380,7 +380,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-18T07:01:00+00:00",
+      "updatedAt": "2026-12-18T07:22:08+00:00",
       "stories": [
         {
           "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
@@ -477,7 +477,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-18T07:01:00+00:00",
+      "updatedAt": "2026-12-18T07:22:08+00:00",
       "stories": [
         {
           "title": "Small pipes could be a big business—if Autofac can automate it",
@@ -531,7 +531,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-18T07:01:00+00:00",
+    "updatedAt": "2026-12-18T07:22:08+00:00",
     "stories": [
       {
         "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
@@ -736,9 +736,9 @@
     }
   ],
   "warnings": [
-    "Ottawa Citizen Defence Watch: 403 Client Error: Forbidden for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
-    "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
+    "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
     "The Robot Report: 403 Client Error: Forbidden for url: https://www.therobotreport.com/feed/",
+    "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
     "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
   ]
 }
