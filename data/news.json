@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-18T14:04:12+00:00",
+  "generatedAt": "2026-12-18T15:00:44+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-18T14:04:12+00:00",
+      "updatedAt": "2026-12-18T15:00:44+00:00",
       "stories": [
         {
           "title": "Incoming coronal mass ejection could spark northern lights across parts of the US this weekend — here's when to look",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-18T14:04:12+00:00",
+      "updatedAt": "2026-12-18T15:00:44+00:00",
       "stories": [
         {
           "title": "MDA Space signs Indian customer for CHORUS radar data",
@@ -180,19 +180,13 @@
           "url": "https://www.canada.ca/en/space-agency/news/2026/12/amateur-radio-contact-between-csa-astronaut-joshua-kutryk-and-students-in-alberta.html",
           "publishedAt": "2026-12-10T16:22:40+00:00",
           "source": "Canadian Space Agency"
-        },
-        {
-          "title": "Canadian Space Agency astronaut Joshua Kutryk connects with students across Canada",
-          "url": "https://www.canada.ca/en/space-agency/news/2026/12/canadian-space-agency-astronaut-joshua-kutryk-connects-with-students-across-canada.html",
-          "publishedAt": "2026-12-08T14:25:08+00:00",
-          "source": "Canadian Space Agency"
         }
       ]
     },
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-18T14:04:12+00:00",
+      "updatedAt": "2026-12-18T15:00:44+00:00",
       "stories": [
         {
           "title": "Government of Canada to acquire and test 840 Canadian-made drones for the Canadian Armed Forces",
@@ -277,8 +271,14 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-18T14:04:12+00:00",
+      "updatedAt": "2026-12-18T15:00:44+00:00",
       "stories": [
+        {
+          "title": "Brazil to buy 16 more Gripens in $2.1B deal",
+          "url": "https://breakingdefense.com/2026/12/brazil-to-buy-16-more-gripens-in-2-1b-deal",
+          "publishedAt": "2026-12-18T14:16:29+00:00",
+          "source": "Breaking Defense"
+        },
         {
           "title": "From Colombia’s cocaine-dulling gasoline experiment to ITAR-free weapons: 2026 in review",
           "url": "https://breakingdefense.com/2026/12/from-colombias-cocaine-dulling-gasoline-experiment-to-itar-free-weapons-2026-in-review",
@@ -319,12 +319,6 @@
           "title": "Powering America’s drone dominance starts with domestic battery manufacturing",
           "url": "https://breakingdefense.com/2026/12/powering-americas-drone-dominance-starts-with-domestic-battery-manufacturing",
           "publishedAt": "2026-12-17T20:16:26+00:00",
-          "source": "Breaking Defense"
-        },
-        {
-          "title": "Europe selects MBDA-led consortium to advance hypersonic interceptor program",
-          "url": "https://breakingdefense.com/2026/12/europe-selects-mbda-led-consortium-to-advance-hypersonic-interceptor-program",
-          "publishedAt": "2026-12-17T20:08:31+00:00",
           "source": "Breaking Defense"
         },
         {
@@ -374,7 +368,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-18T14:04:12+00:00",
+      "updatedAt": "2026-12-18T15:00:44+00:00",
       "stories": [
         {
           "title": "Anthropic shares Claude’s biology discoveries",
@@ -393,6 +387,42 @@
           "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china",
           "publishedAt": "2026-12-18T10:00:00+00:00",
           "source": "The Rundown AI"
+        },
+        {
+          "title": "Mistral 5. Nano and Flash (8 minute read)",
+          "url": "https://mistral.ai/news/mistral-5",
+          "publishedAt": "2026-12-18T00:00:00+00:00",
+          "source": "TLDR AI"
+        },
+        {
+          "title": "Inkling Interaction (12 minute read)",
+          "url": "https://thinkingmachines.ai/news/inkling-interaction",
+          "publishedAt": "2026-12-18T00:00:00+00:00",
+          "source": "TLDR AI"
+        },
+        {
+          "title": "What happens after an agent pull request merges (22 minute read)",
+          "url": "https://siddhantkhare.com/writing/what-happens-after-an-agent-pull-request-merges",
+          "publishedAt": "2026-12-18T00:00:00+00:00",
+          "source": "TLDR AI"
+        },
+        {
+          "title": "Neon vs Opus: we measured what benchmarks can't tell you (10 minute read)",
+          "url": "https://devin.ai/blog/neon-vs-opus",
+          "publishedAt": "2026-12-18T00:00:00+00:00",
+          "source": "TLDR AI"
+        },
+        {
+          "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness (15 minute read)",
+          "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+          "publishedAt": "2026-12-18T00:00:00+00:00",
+          "source": "TLDR AI"
+        },
+        {
+          "title": "Perplexity for Engineering (6 minute read)",
+          "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+          "publishedAt": "2026-12-18T00:00:00+00:00",
+          "source": "TLDR AI"
         },
         {
           "title": "Thinking Machines launches its real-time AI model in limited preview",
@@ -425,42 +455,6 @@
           "source": "TechCrunch AI"
         },
         {
-          "title": "Gemini Titanium (9 minute read)",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
-          "publishedAt": "2026-12-17T00:00:00+00:00",
-          "source": "TLDR AI"
-        },
-        {
-          "title": "Meta's Muse Video 2 and Muse Image 2 (2 minute read)",
-          "url": "https://research.meta.ai/blog/muse-video2-and-image2",
-          "publishedAt": "2026-12-17T00:00:00+00:00",
-          "source": "TLDR AI"
-        },
-        {
-          "title": "Jev 1.16 (6 minute read)",
-          "url": "https://typesafe.ai/blog/jev-1-16",
-          "publishedAt": "2026-12-17T00:00:00+00:00",
-          "source": "TLDR AI"
-        },
-        {
-          "title": "Lies, Damned Lies, and AI Benchmarks (32 minute read)",
-          "url": "https://hamel.dev/blog/posts/benchmarks/index.html",
-          "publishedAt": "2026-12-17T00:00:00+00:00",
-          "source": "TLDR AI"
-        },
-        {
-          "title": "Testing the Limits of Inference Scaling for Mathematics (17 minute read)",
-          "url": "https://epoch.ai/publications/inference-scaling-research-mathematics",
-          "publishedAt": "2026-12-17T00:00:00+00:00",
-          "source": "TLDR AI"
-        },
-        {
-          "title": "How to Fit End-to-End Scaling Laws (26 minute read)",
-          "url": "https://sadhikamalladi.github.io/blog/2026/12/16/end-to-end-scaling",
-          "publishedAt": "2026-12-17T00:00:00+00:00",
-          "source": "TLDR AI"
-        },
-        {
           "title": "Google’s Lyria 4 makes AI music editable",
           "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4",
           "publishedAt": "2026-12-16T11:00:00+00:00",
@@ -471,7 +465,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-18T14:04:12+00:00",
+      "updatedAt": "2026-12-18T15:00:44+00:00",
       "stories": [
         {
           "title": "Small pipes could be a big business—if Autofac can automate it",
@@ -519,7 +513,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-18T14:04:12+00:00",
+    "updatedAt": "2026-12-18T15:00:44+00:00",
     "stories": [
       {
         "title": "Anthropic shares Claude’s biology discoveries",
@@ -567,9 +561,9 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "From Colombia’s cocaine-dulling gasoline experiment to ITAR-free weapons: 2026 in review",
-        "url": "https://breakingdefense.com/2026/12/from-colombias-cocaine-dulling-gasoline-experiment-to-itar-free-weapons-2026-in-review",
-        "publishedAt": "2026-12-18T14:00:00+00:00",
+        "title": "Brazil to buy 16 more Gripens in $2.1B deal",
+        "url": "https://breakingdefense.com/2026/12/brazil-to-buy-16-more-gripens-in-2-1b-deal",
+        "publishedAt": "2026-12-18T14:16:29+00:00",
         "source": "Breaking Defense",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
@@ -594,19 +588,19 @@
         "bulletinRole": "noteworthy"
       },
       {
-        "title": "TOTE Services taps Fincantieri as lead shipyard for LSM program",
-        "url": "https://breakingdefense.com/2026/12/tote-services-taps-fincantieri-as-lead-shipyard-for-lsm-program",
-        "publishedAt": "2026-12-18T13:58:19+00:00",
+        "title": "From Colombia’s cocaine-dulling gasoline experiment to ITAR-free weapons: 2026 in review",
+        "url": "https://breakingdefense.com/2026/12/from-colombias-cocaine-dulling-gasoline-experiment-to-itar-free-weapons-2026-in-review",
+        "publishedAt": "2026-12-18T14:00:00+00:00",
         "source": "Breaking Defense",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
         "bulletinRole": "noteworthy"
       },
       {
-        "title": "South Korea bets big on unmanned weaponry in standoff with the North",
-        "url": "https://www.defensenews.com/global/asia-pacific/2026/12/18/south-korea-bets-big-on-unmanned-weaponry-in-standoff-with-the-north",
-        "publishedAt": "2026-12-18T12:57:56+00:00",
-        "source": "Defense News",
+        "title": "TOTE Services taps Fincantieri as lead shipyard for LSM program",
+        "url": "https://breakingdefense.com/2026/12/tote-services-taps-fincantieri-as-lead-shipyard-for-lsm-program",
+        "publishedAt": "2026-12-18T13:58:19+00:00",
+        "source": "Breaking Defense",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
         "bulletinRole": "noteworthy"
@@ -724,7 +718,7 @@
     }
   ],
   "warnings": [
-    "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
+    "Ottawa Citizen Defence Watch: 403 Client Error: Forbidden for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
     "The Robot Report: 403 Client Error: Forbidden for url: https://www.therobotreport.com/feed/",
     "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
     "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
