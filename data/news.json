@@ -1,11 +1,17 @@
 {
-  "generatedAt": "2026-12-18T10:00:49+00:00",
+  "generatedAt": "2026-12-18T11:00:41+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-18T10:00:49+00:00",
+      "updatedAt": "2026-12-18T11:00:41+00:00",
       "stories": [
+        {
+          "title": "December's full moon is the biggest of 2026 — but will you notice the difference?",
+          "url": "https://www.space.com/stargazing/decembers-full-moon-is-the-biggest-of-2026-but-will-you-notice-the-difference",
+          "publishedAt": "2026-12-18T11:00:00+00:00",
+          "source": "Space.com"
+        },
         {
           "title": "Using space to fix the weather forecast with Rei Goffer",
           "url": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer",
@@ -67,12 +73,6 @@
           "source": "Space.com"
         },
         {
-          "title": "This stunning sci-fi short about an alien and an astronaut will break your heart in just 11 minutes (video)",
-          "url": "https://www.space.com/entertainment/space-movies-shows/this-stunning-sci-fi-short-about-an-alien-and-an-astronaut-will-break-your-heart-in-just-11-minutes-video",
-          "publishedAt": "2026-12-17T20:00:00+00:00",
-          "source": "Space.com"
-        },
-        {
           "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
           "url": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit",
           "publishedAt": "2026-12-16T19:02:39+00:00",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-18T10:00:49+00:00",
+      "updatedAt": "2026-12-18T11:00:41+00:00",
       "stories": [
         {
           "title": "MDA Space signs Indian customer for CHORUS radar data",
@@ -192,7 +192,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-18T10:00:49+00:00",
+      "updatedAt": "2026-12-18T11:00:41+00:00",
       "stories": [
         {
           "title": "Government of Canada to acquire and test 840 Canadian-made drones for the Canadian Armed Forces",
@@ -283,7 +283,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-18T10:00:49+00:00",
+      "updatedAt": "2026-12-18T11:00:41+00:00",
       "stories": [
         {
           "title": "GOP senator slams Kushner, Witkoff for refusing to say Russia invaded Ukraine",
@@ -380,8 +380,26 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-18T10:00:49+00:00",
+      "updatedAt": "2026-12-18T11:00:41+00:00",
       "stories": [
+        {
+          "title": "Anthropic shares Claude’s biology discoveries",
+          "url": "https://www.anthropic.com/conjectures",
+          "publishedAt": "2026-12-18T10:00:00+00:00",
+          "source": "The Rundown AI"
+        },
+        {
+          "title": "Beginner AI tip #4: Connect your apps",
+          "url": "https://www.instagram.com/rowancheung",
+          "publishedAt": "2026-12-18T10:00:00+00:00",
+          "source": "The Rundown AI"
+        },
+        {
+          "title": "U.S. plans ‘kill switch’ for AI chips smuggled to China",
+          "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china",
+          "publishedAt": "2026-12-18T10:00:00+00:00",
+          "source": "The Rundown AI"
+        },
         {
           "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
           "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it",
@@ -453,31 +471,13 @@
           "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4",
           "publishedAt": "2026-12-16T11:00:00+00:00",
           "source": "The Rundown AI"
-        },
-        {
-          "title": "OpenAI puts a number on the corporate AI gap",
-          "url": "https://openai.com/signals/enterprise-data",
-          "publishedAt": "2026-12-16T11:00:00+00:00",
-          "source": "The Rundown AI"
-        },
-        {
-          "title": "Report: Claude agents outnumber staff 8 to 1",
-          "url": "https://www.anthropic.com/institute/scaling-agents",
-          "publishedAt": "2026-12-16T11:00:00+00:00",
-          "source": "The Rundown AI"
-        },
-        {
-          "title": "OpenAI’s Skydive previews the future of computer use",
-          "url": "https://openai.com/index/meet-skydive",
-          "publishedAt": "2026-12-15T10:00:00+00:00",
-          "source": "The Rundown AI"
         }
       ]
     },
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-18T10:00:49+00:00",
+      "updatedAt": "2026-12-18T11:00:41+00:00",
       "stories": [
         {
           "title": "Small pipes could be a big business—if Autofac can automate it",
@@ -531,22 +531,22 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-18T10:00:49+00:00",
+    "updatedAt": "2026-12-18T11:00:41+00:00",
     "stories": [
       {
-        "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-        "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it",
-        "publishedAt": "2026-12-18T01:32:25+00:00",
-        "source": "TechCrunch AI",
+        "title": "Anthropic shares Claude’s biology discoveries",
+        "url": "https://www.anthropic.com/conjectures",
+        "publishedAt": "2026-12-18T10:00:00+00:00",
+        "source": "The Rundown AI",
         "topicId": "artificial-intelligence",
         "topicName": "Artificial Intelligence",
         "bulletinRole": "lead"
       },
       {
-        "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-        "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite",
-        "publishedAt": "2026-12-18T01:02:00+00:00",
-        "source": "TechCrunch AI",
+        "title": "Beginner AI tip #4: Connect your apps",
+        "url": "https://www.instagram.com/rowancheung",
+        "publishedAt": "2026-12-18T10:00:00+00:00",
+        "source": "The Rundown AI",
         "topicId": "artificial-intelligence",
         "topicName": "Artificial Intelligence",
         "bulletinRole": "lead"
@@ -561,10 +561,10 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "Using space to fix the weather forecast with Rei Goffer",
-        "url": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer",
-        "publishedAt": "2026-12-17T18:31:12+00:00",
-        "source": "SpaceNews",
+        "title": "December's full moon is the biggest of 2026 — but will you notice the difference?",
+        "url": "https://www.space.com/stargazing/decembers-full-moon-is-the-biggest-of-2026-but-will-you-notice-the-difference",
+        "publishedAt": "2026-12-18T11:00:00+00:00",
+        "source": "Space.com",
         "topicId": "international-space",
         "topicName": "International Space",
         "bulletinRole": "lead"
@@ -597,28 +597,28 @@
         "bulletinRole": "lead"
       },
       {
+        "title": "U.S. plans ‘kill switch’ for AI chips smuggled to China",
+        "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china",
+        "publishedAt": "2026-12-18T10:00:00+00:00",
+        "source": "The Rundown AI",
+        "topicId": "artificial-intelligence",
+        "topicName": "Artificial Intelligence",
+        "bulletinRole": "noteworthy"
+      },
+      {
+        "title": "Using space to fix the weather forecast with Rei Goffer",
+        "url": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer",
+        "publishedAt": "2026-12-17T18:31:12+00:00",
+        "source": "SpaceNews",
+        "topicId": "international-space",
+        "topicName": "International Space",
+        "bulletinRole": "noteworthy"
+      },
+      {
         "title": "Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem",
         "url": "https://spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem",
         "publishedAt": "2026-12-17T16:00:00+00:00",
         "source": "SpaceNews",
-        "topicId": "international-space",
-        "topicName": "International Space",
-        "bulletinRole": "noteworthy"
-      },
-      {
-        "title": "Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall Mars Mission",
-        "url": "https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission",
-        "publishedAt": "2026-12-17T15:52:56+00:00",
-        "source": "SpaceNews",
-        "topicId": "international-space",
-        "topicName": "International Space",
-        "bulletinRole": "noteworthy"
-      },
-      {
-        "title": "Perseverance Update: The Martian Graffiti Artist",
-        "url": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist",
-        "publishedAt": "2026-12-18T06:12:30+00:00",
-        "source": "NASA",
         "topicId": "international-space",
         "topicName": "International Space",
         "bulletinRole": "noteworthy"
