@@ -1,11 +1,17 @@
 {
-  "generatedAt": "2026-12-19T11:00:34+00:00",
+  "generatedAt": "2026-12-19T12:00:35+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-19T11:00:34+00:00",
+      "updatedAt": "2026-12-19T12:00:35+00:00",
       "stories": [
+        {
+          "title": "Doomsday is here! 5 sci-fi movies where the world actually does end",
+          "url": "https://www.space.com/entertainment/space-movies-shows/doomsday-is-here-5-sci-fi-movies-where-the-world-actually-does-end",
+          "publishedAt": "2026-12-19T11:00:00+00:00",
+          "source": "Space.com"
+        },
         {
           "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
           "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph",
@@ -40,12 +46,6 @@
           "title": "NASA tests SkyFall Mars helicopters in wind tunnel ahead of daring midair deployment (video)",
           "url": "https://www.space.com/technology/aerospace/nasa-tests-skyfall-mars-helicopters-in-wind-tunnel-ahead-of-daring-midair-deployment-video",
           "publishedAt": "2026-12-18T21:00:00+00:00",
-          "source": "Space.com"
-        },
-        {
-          "title": "What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 20? (Full mission timeline)",
-          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline",
-          "publishedAt": "2026-12-18T20:51:42+00:00",
           "source": "Space.com"
         },
         {
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-19T11:00:34+00:00",
+      "updatedAt": "2026-12-19T12:00:35+00:00",
       "stories": [
         {
           "title": "Canadian space sovereignty became policy in 2026",
@@ -186,7 +186,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-19T11:00:34+00:00",
+      "updatedAt": "2026-12-19T12:00:35+00:00",
       "stories": [
         {
           "title": "Canada advances naval fleet renewal with naming of future HMCS Preserver",
@@ -283,7 +283,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-19T11:00:34+00:00",
+      "updatedAt": "2026-12-19T12:00:35+00:00",
       "stories": [
         {
           "title": "L3Harris breaks ground on $1B rocket motor campus as defense bill stalls",
@@ -380,7 +380,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-19T11:00:34+00:00",
+      "updatedAt": "2026-12-19T12:00:35+00:00",
       "stories": [
         {
           "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
@@ -477,7 +477,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-19T11:00:34+00:00",
+      "updatedAt": "2026-12-19T12:00:35+00:00",
       "stories": [
         {
           "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
@@ -546,6 +546,12 @@
           "source": "TechCrunch Robotics"
         },
         {
+          "title": "From trailer to pallet, Pixmo robots pull double duty at Saddle Creek",
+          "url": "https://www.therobotreport.com/from-trailer-to-pallet-pixmo-robots-pull-double-duty-at-saddle-creek",
+          "publishedAt": "2026-12-15T14:00:00+00:00",
+          "source": "The Robot Report"
+        },
+        {
           "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
           "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
           "publishedAt": "2026-12-15T09:00:02+00:00",
@@ -562,18 +568,12 @@
           "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots",
           "publishedAt": "2026-12-09T21:17:22+00:00",
           "source": "TechCrunch Robotics"
-        },
-        {
-          "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
-          "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing",
-          "publishedAt": "2026-12-09T12:00:00+00:00",
-          "source": "TechCrunch Robotics"
         }
       ]
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-19T11:00:34+00:00",
+    "updatedAt": "2026-12-19T12:00:35+00:00",
     "stories": [
       {
         "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
@@ -603,10 +603,10 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
-        "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph",
-        "publishedAt": "2026-12-19T05:05:00+00:00",
-        "source": "NASA",
+        "title": "Doomsday is here! 5 sci-fi movies where the world actually does end",
+        "url": "https://www.space.com/entertainment/space-movies-shows/doomsday-is-here-5-sci-fi-movies-where-the-world-actually-does-end",
+        "publishedAt": "2026-12-19T11:00:00+00:00",
+        "source": "Space.com",
         "topicId": "international-space",
         "topicName": "International Space",
         "bulletinRole": "lead"
