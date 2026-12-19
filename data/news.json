@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-19T20:00:36+00:00",
+  "generatedAt": "2026-12-19T20:21:03+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-19T20:00:36+00:00",
+      "updatedAt": "2026-12-19T20:21:03+00:00",
       "stories": [
         {
           "title": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-19T20:00:36+00:00",
+      "updatedAt": "2026-12-19T20:21:03+00:00",
       "stories": [
         {
           "title": "Telesat surges as the Canadian Space Index rises 7.2 per cent",
@@ -186,7 +186,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-19T20:00:36+00:00",
+      "updatedAt": "2026-12-19T20:21:03+00:00",
       "stories": [
         {
           "title": "Canada advances naval fleet renewal with naming of future HMCS Preserver",
@@ -277,7 +277,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-19T20:00:36+00:00",
+      "updatedAt": "2026-12-19T20:21:03+00:00",
       "stories": [
         {
           "title": "L3Harris breaks ground on $1B rocket motor campus as defense bill stalls",
@@ -374,8 +374,14 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-19T20:00:36+00:00",
+      "updatedAt": "2026-12-19T20:21:03+00:00",
       "stories": [
+        {
+          "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+          "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
+          "publishedAt": "2026-12-19T20:05:57+00:00",
+          "source": "TechCrunch AI"
+        },
         {
           "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
           "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse",
@@ -405,12 +411,6 @@
           "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china",
           "publishedAt": "2026-12-18T10:00:00+00:00",
           "source": "The Rundown AI"
-        },
-        {
-          "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-          "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration",
-          "publishedAt": "2026-12-18T20:48:26+00:00",
-          "source": "TechCrunch AI"
         },
         {
           "title": "Mistral 5. Nano and Flash (8 minute read)",
@@ -471,7 +471,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-19T20:00:36+00:00",
+      "updatedAt": "2026-12-19T20:21:03+00:00",
       "stories": [
         {
           "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
@@ -567,21 +567,21 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-19T20:00:36+00:00",
+    "updatedAt": "2026-12-19T20:21:03+00:00",
     "stories": [
       {
-        "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-        "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse",
-        "publishedAt": "2026-12-18T23:43:27+00:00",
+        "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+        "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
+        "publishedAt": "2026-12-19T20:05:57+00:00",
         "source": "TechCrunch AI",
         "topicId": "artificial-intelligence",
         "topicName": "Artificial Intelligence",
         "bulletinRole": "lead"
       },
       {
-        "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-        "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension",
-        "publishedAt": "2026-12-18T22:19:44+00:00",
+        "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+        "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse",
+        "publishedAt": "2026-12-18T23:43:27+00:00",
         "source": "TechCrunch AI",
         "topicId": "artificial-intelligence",
         "topicName": "Artificial Intelligence",
