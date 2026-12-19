@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-19T20:21:03+00:00",
+  "generatedAt": "2026-12-19T21:00:47+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-19T20:21:03+00:00",
+      "updatedAt": "2026-12-19T21:00:47+00:00",
       "stories": [
         {
           "title": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-19T20:21:03+00:00",
+      "updatedAt": "2026-12-19T21:00:47+00:00",
       "stories": [
         {
           "title": "Telesat surges as the Canadian Space Index rises 7.2 per cent",
@@ -186,7 +186,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-19T20:21:03+00:00",
+      "updatedAt": "2026-12-19T21:00:47+00:00",
       "stories": [
         {
           "title": "Canada advances naval fleet renewal with naming of future HMCS Preserver",
@@ -277,7 +277,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-19T20:21:03+00:00",
+      "updatedAt": "2026-12-19T21:00:47+00:00",
       "stories": [
         {
           "title": "L3Harris breaks ground on $1B rocket motor campus as defense bill stalls",
@@ -374,8 +374,14 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-19T20:21:03+00:00",
+      "updatedAt": "2026-12-19T21:00:47+00:00",
       "stories": [
+        {
+          "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+          "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
+          "publishedAt": "2026-12-19T20:43:28+00:00",
+          "source": "TechCrunch AI"
+        },
         {
           "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
           "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
@@ -386,12 +392,6 @@
           "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
           "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse",
           "publishedAt": "2026-12-18T23:43:27+00:00",
-          "source": "TechCrunch AI"
-        },
-        {
-          "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-          "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension",
-          "publishedAt": "2026-12-18T22:19:44+00:00",
           "source": "TechCrunch AI"
         },
         {
@@ -471,13 +471,19 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-19T20:21:03+00:00",
+      "updatedAt": "2026-12-19T21:00:47+00:00",
       "stories": [
         {
           "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
           "url": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot",
           "publishedAt": "2026-12-18T20:44:04+00:00",
           "source": "The Robot Report"
+        },
+        {
+          "title": "Video Friday: All Terrain Quadruped Rocks Arms",
+          "url": "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
+          "publishedAt": "2026-12-18T17:30:01+00:00",
+          "source": "IEEE Spectrum Robotics"
         },
         {
           "title": "CreateMe wants to use robots to change how we make clothes, starting with T-shirts",
@@ -540,12 +546,6 @@
           "source": "TechCrunch Robotics"
         },
         {
-          "title": "From trailer to pallet, Pixmo robots pull double duty at Saddle Creek",
-          "url": "https://www.therobotreport.com/from-trailer-to-pallet-pixmo-robots-pull-double-duty-at-saddle-creek",
-          "publishedAt": "2026-12-15T14:00:00+00:00",
-          "source": "The Robot Report"
-        },
-        {
           "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
           "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
           "publishedAt": "2026-12-15T09:00:02+00:00",
@@ -567,21 +567,21 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-19T20:21:03+00:00",
+    "updatedAt": "2026-12-19T21:00:47+00:00",
     "stories": [
       {
-        "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-        "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
-        "publishedAt": "2026-12-19T20:05:57+00:00",
+        "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+        "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
+        "publishedAt": "2026-12-19T20:43:28+00:00",
         "source": "TechCrunch AI",
         "topicId": "artificial-intelligence",
         "topicName": "Artificial Intelligence",
         "bulletinRole": "lead"
       },
       {
-        "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-        "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse",
-        "publishedAt": "2026-12-18T23:43:27+00:00",
+        "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+        "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
+        "publishedAt": "2026-12-19T20:05:57+00:00",
         "source": "TechCrunch AI",
         "topicId": "artificial-intelligence",
         "topicName": "Artificial Intelligence",
@@ -772,7 +772,7 @@
     }
   ],
   "warnings": [
-    "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
+    "Ottawa Citizen Defence Watch: 403 Client Error: Forbidden for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
     "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
     "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
   ]
