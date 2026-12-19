@@ -1,11 +1,17 @@
 {
-  "generatedAt": "2026-12-19T13:00:38+00:00",
+  "generatedAt": "2026-12-19T14:00:34+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-19T13:00:38+00:00",
+      "updatedAt": "2026-12-19T14:00:34+00:00",
       "stories": [
+        {
+          "title": "SpaceX launching Starship megarocket's Flight 16 on Dec. 20: Watch it live",
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live",
+          "publishedAt": "2026-12-19T13:00:00+00:00",
+          "source": "Space.com"
+        },
         {
           "title": "Doomsday is here! 5 sci-fi movies where the world actually does end",
           "url": "https://www.space.com/entertainment/space-movies-shows/doomsday-is-here-5-sci-fi-movies-where-the-world-actually-does-end",
@@ -40,12 +46,6 @@
           "title": "On this day in space! Dec. 18, 1999: NASA launches Terra Earth-watching satellite on a 27-year mission to study our home planet from space",
           "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-18-2026",
           "publishedAt": "2026-12-18T21:02:34+00:00",
-          "source": "Space.com"
-        },
-        {
-          "title": "NASA tests SkyFall Mars helicopters in wind tunnel ahead of daring midair deployment (video)",
-          "url": "https://www.space.com/technology/aerospace/nasa-tests-skyfall-mars-helicopters-in-wind-tunnel-ahead-of-daring-midair-deployment-video",
-          "publishedAt": "2026-12-18T21:00:00+00:00",
           "source": "Space.com"
         },
         {
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-19T13:00:38+00:00",
+      "updatedAt": "2026-12-19T14:00:34+00:00",
       "stories": [
         {
           "title": "Canadian space sovereignty became policy in 2026",
@@ -186,7 +186,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-19T13:00:38+00:00",
+      "updatedAt": "2026-12-19T14:00:34+00:00",
       "stories": [
         {
           "title": "Canada advances naval fleet renewal with naming of future HMCS Preserver",
@@ -283,7 +283,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-19T13:00:38+00:00",
+      "updatedAt": "2026-12-19T14:00:34+00:00",
       "stories": [
         {
           "title": "L3Harris breaks ground on $1B rocket motor campus as defense bill stalls",
@@ -380,7 +380,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-19T13:00:38+00:00",
+      "updatedAt": "2026-12-19T14:00:34+00:00",
       "stories": [
         {
           "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
@@ -477,7 +477,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-19T13:00:38+00:00",
+      "updatedAt": "2026-12-19T14:00:34+00:00",
       "stories": [
         {
           "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
@@ -573,7 +573,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-19T13:00:38+00:00",
+    "updatedAt": "2026-12-19T14:00:34+00:00",
     "stories": [
       {
         "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
@@ -603,9 +603,9 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "Doomsday is here! 5 sci-fi movies where the world actually does end",
-        "url": "https://www.space.com/entertainment/space-movies-shows/doomsday-is-here-5-sci-fi-movies-where-the-world-actually-does-end",
-        "publishedAt": "2026-12-19T11:00:00+00:00",
+        "title": "SpaceX launching Starship megarocket's Flight 16 on Dec. 20: Watch it live",
+        "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live",
+        "publishedAt": "2026-12-19T13:00:00+00:00",
         "source": "Space.com",
         "topicId": "international-space",
         "topicName": "International Space",
@@ -639,6 +639,15 @@
         "bulletinRole": "lead"
       },
       {
+        "title": "Doomsday is here! 5 sci-fi movies where the world actually does end",
+        "url": "https://www.space.com/entertainment/space-movies-shows/doomsday-is-here-5-sci-fi-movies-where-the-world-actually-does-end",
+        "publishedAt": "2026-12-19T11:00:00+00:00",
+        "source": "Space.com",
+        "topicId": "international-space",
+        "topicName": "International Space",
+        "bulletinRole": "noteworthy"
+      },
+      {
         "title": "Canadian Lunar Symposium opens call for abstracts for May 2027",
         "url": "https://spaceq.ca/canadian-lunar-symposium-2027-call-for-abstracts",
         "publishedAt": "2026-12-18T21:06:30+00:00",
@@ -651,15 +660,6 @@
         "title": "NorthStar DARPA program ends with U.S. sales pipeline",
         "url": "https://spaceq.ca/northstar-darpa-embedded-entrepreneur-initiative",
         "publishedAt": "2026-12-18T20:44:37+00:00",
-        "source": "SpaceQ",
-        "topicId": "canadian-space",
-        "topicName": "Canadian Space",
-        "bulletinRole": "noteworthy"
-      },
-      {
-        "title": "Axiom Space tests post-quantum cryptography on Kepler satellites",
-        "url": "https://spaceq.ca/axiom-space-post-quantum-cryptography-kepler",
-        "publishedAt": "2026-12-18T19:41:28+00:00",
         "source": "SpaceQ",
         "topicId": "canadian-space",
         "topicName": "Canadian Space",
