@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-20T17:00:35+00:00",
+  "generatedAt": "2026-12-20T17:50:43+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-20T17:00:35+00:00",
+      "updatedAt": "2026-12-20T17:50:43+00:00",
       "stories": [
         {
           "title": "On this day in space! Dec. 20, 1904: Mount Wilson Observatory is founded in to observe the stars from Southern California",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-20T17:00:35+00:00",
+      "updatedAt": "2026-12-20T17:50:43+00:00",
       "stories": [
         {
           "title": "Telesat surges as the Canadian Space Index rises 7.2 per cent",
@@ -180,7 +180,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-20T17:00:35+00:00",
+      "updatedAt": "2026-12-20T17:50:43+00:00",
       "stories": [
         {
           "title": "Canada advances naval fleet renewal with naming of future HMCS Preserver",
@@ -271,7 +271,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-20T17:00:35+00:00",
+      "updatedAt": "2026-12-20T17:50:43+00:00",
       "stories": [
         {
           "title": "L3Harris breaks ground on $1B rocket motor campus as defense bill stalls",
@@ -368,8 +368,14 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-20T17:00:35+00:00",
+      "updatedAt": "2026-12-20T17:50:43+00:00",
       "stories": [
+        {
+          "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+          "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails",
+          "publishedAt": "2026-12-20T17:26:34+00:00",
+          "source": "TechCrunch AI"
+        },
         {
           "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
           "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld",
@@ -380,12 +386,6 @@
           "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
           "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
           "publishedAt": "2026-12-19T20:43:28+00:00",
-          "source": "TechCrunch AI"
-        },
-        {
-          "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-          "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
-          "publishedAt": "2026-12-19T20:05:57+00:00",
           "source": "TechCrunch AI"
         },
         {
@@ -465,7 +465,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-20T17:00:35+00:00",
+      "updatedAt": "2026-12-20T17:50:43+00:00",
       "stories": [
         {
           "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
@@ -561,21 +561,21 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-20T17:00:35+00:00",
+    "updatedAt": "2026-12-20T17:50:43+00:00",
     "stories": [
       {
-        "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-        "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld",
-        "publishedAt": "2026-12-20T16:10:00+00:00",
+        "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+        "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails",
+        "publishedAt": "2026-12-20T17:26:34+00:00",
         "source": "TechCrunch AI",
         "topicId": "artificial-intelligence",
         "topicName": "Artificial Intelligence",
         "bulletinRole": "lead"
       },
       {
-        "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-        "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
-        "publishedAt": "2026-12-19T20:43:28+00:00",
+        "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+        "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld",
+        "publishedAt": "2026-12-20T16:10:00+00:00",
         "source": "TechCrunch AI",
         "topicId": "artificial-intelligence",
         "topicName": "Artificial Intelligence",
