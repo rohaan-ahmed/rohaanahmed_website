@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-19T23:11:08+00:00",
+  "generatedAt": "2026-12-20T00:00:39+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-19T23:11:08+00:00",
+      "updatedAt": "2026-12-20T00:00:39+00:00",
       "stories": [
         {
           "title": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
@@ -31,16 +31,28 @@
           "source": "Space.com"
         },
         {
-          "title": "SpaceX launching Starship megarocket's Flight 16 on Dec. 20: Watch it live",
-          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live",
-          "publishedAt": "2026-12-19T13:00:00+00:00",
-          "source": "Space.com"
+          "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph",
+          "publishedAt": "2026-12-19T05:05:00+00:00",
+          "source": "NASA"
         },
         {
-          "title": "Doomsday is here! 5 sci-fi movies where the world actually does end",
-          "url": "https://www.space.com/entertainment/space-movies-shows/doomsday-is-here-5-sci-fi-movies-where-the-world-actually-does-end",
-          "publishedAt": "2026-12-19T11:00:00+00:00",
-          "source": "Space.com"
+          "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+          "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data",
+          "publishedAt": "2026-12-19T03:21:02+00:00",
+          "source": "NASA"
+        },
+        {
+          "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+          "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships",
+          "publishedAt": "2026-12-18T23:22:21+00:00",
+          "source": "NASA"
+        },
+        {
+          "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+          "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies",
+          "publishedAt": "2026-12-18T20:21:49+00:00",
+          "source": "NASA"
         },
         {
           "title": "Using space to fix the weather forecast with Rei Goffer",
@@ -83,25 +95,13 @@
           "url": "https://spacenews.com/what-comes-next-for-the-space-development-agency",
           "publishedAt": "2026-12-12T01:10:18+00:00",
           "source": "SpaceNews"
-        },
-        {
-          "title": "Space Force targets budget and procurement rules in next phase of reforms",
-          "url": "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms",
-          "publishedAt": "2026-12-10T15:36:06+00:00",
-          "source": "SpaceNews"
-        },
-        {
-          "title": "A new test for Space Force acquisition",
-          "url": "https://spacenews.com/a-new-test-for-space-force-acquisition",
-          "publishedAt": "2026-12-10T15:03:03+00:00",
-          "source": "SpaceNews"
         }
       ]
     },
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-19T23:11:08+00:00",
+      "updatedAt": "2026-12-20T00:00:39+00:00",
       "stories": [
         {
           "title": "Telesat surges as the Canadian Space Index rises 7.2 per cent",
@@ -186,7 +186,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-19T23:11:08+00:00",
+      "updatedAt": "2026-12-20T00:00:39+00:00",
       "stories": [
         {
           "title": "Canada advances naval fleet renewal with naming of future HMCS Preserver",
@@ -277,7 +277,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-19T23:11:08+00:00",
+      "updatedAt": "2026-12-20T00:00:39+00:00",
       "stories": [
         {
           "title": "L3Harris breaks ground on $1B rocket motor campus as defense bill stalls",
@@ -374,7 +374,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-19T23:11:08+00:00",
+      "updatedAt": "2026-12-20T00:00:39+00:00",
       "stories": [
         {
           "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
@@ -471,7 +471,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-19T23:11:08+00:00",
+      "updatedAt": "2026-12-20T00:00:39+00:00",
       "stories": [
         {
           "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
@@ -567,7 +567,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-19T23:11:08+00:00",
+    "updatedAt": "2026-12-20T00:00:39+00:00",
     "stories": [
       {
         "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
@@ -772,8 +772,7 @@
     }
   ],
   "warnings": [
-    "NASA: 429 Client Error: Too Many Requests for url: https://www.nasa.gov/feed/",
-    "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
+    "Ottawa Citizen Defence Watch: 403 Client Error: Forbidden for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
     "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
     "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
   ]
