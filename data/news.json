@@ -1,11 +1,23 @@
 {
-  "generatedAt": "2026-12-20T05:00:54+00:00",
+  "generatedAt": "2026-12-20T06:00:35+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-20T05:00:54+00:00",
+      "updatedAt": "2026-12-20T06:00:35+00:00",
       "stories": [
+        {
+          "title": "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)",
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch",
+          "publishedAt": "2026-12-20T05:00:00+00:00",
+          "source": "Space.com"
+        },
+        {
+          "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets",
+          "publishedAt": "2026-12-20T05:05:00+00:00",
+          "source": "NASA"
+        },
         {
           "title": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
           "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos",
@@ -25,12 +37,6 @@
           "source": "Space.com"
         },
         {
-          "title": "Will we ever be able to accurately predict the northern lights?",
-          "url": "https://www.space.com/stargazing/auroras/will-we-ever-be-able-to-accurately-predict-the-northern-lights",
-          "publishedAt": "2026-12-19T15:00:00+00:00",
-          "source": "Space.com"
-        },
-        {
           "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
           "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph",
           "publishedAt": "2026-12-19T05:05:00+00:00",
@@ -46,12 +52,6 @@
           "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
           "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships",
           "publishedAt": "2026-12-18T23:22:21+00:00",
-          "source": "NASA"
-        },
-        {
-          "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
-          "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies",
-          "publishedAt": "2026-12-18T20:21:49+00:00",
           "source": "NASA"
         },
         {
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-20T05:00:54+00:00",
+      "updatedAt": "2026-12-20T06:00:35+00:00",
       "stories": [
         {
           "title": "Telesat surges as the Canadian Space Index rises 7.2 per cent",
@@ -186,7 +186,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-20T05:00:54+00:00",
+      "updatedAt": "2026-12-20T06:00:35+00:00",
       "stories": [
         {
           "title": "Canada advances naval fleet renewal with naming of future HMCS Preserver",
@@ -277,7 +277,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-20T05:00:54+00:00",
+      "updatedAt": "2026-12-20T06:00:35+00:00",
       "stories": [
         {
           "title": "L3Harris breaks ground on $1B rocket motor campus as defense bill stalls",
@@ -374,7 +374,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-20T05:00:54+00:00",
+      "updatedAt": "2026-12-20T06:00:35+00:00",
       "stories": [
         {
           "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
@@ -471,7 +471,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-20T05:00:54+00:00",
+      "updatedAt": "2026-12-20T06:00:35+00:00",
       "stories": [
         {
           "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
@@ -567,7 +567,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-20T05:00:54+00:00",
+    "updatedAt": "2026-12-20T06:00:35+00:00",
     "stories": [
       {
         "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
@@ -597,9 +597,9 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
-        "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos",
-        "publishedAt": "2026-12-19T17:45:09+00:00",
+        "title": "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)",
+        "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch",
+        "publishedAt": "2026-12-20T05:00:00+00:00",
         "source": "Space.com",
         "topicId": "international-space",
         "topicName": "International Space",
@@ -633,27 +633,27 @@
         "bulletinRole": "lead"
       },
       {
+        "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets",
+        "publishedAt": "2026-12-20T05:05:00+00:00",
+        "source": "NASA",
+        "topicId": "international-space",
+        "topicName": "International Space",
+        "bulletinRole": "noteworthy"
+      },
+      {
+        "title": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
+        "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos",
+        "publishedAt": "2026-12-19T17:45:09+00:00",
+        "source": "Space.com",
+        "topicId": "international-space",
+        "topicName": "International Space",
+        "bulletinRole": "noteworthy"
+      },
+      {
         "title": "SpaceX Starship Flight 16 live updates: Starship prepares for Sunday launch, double-landing try",
         "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-19-2026-starship-launch-double-landing-attempt",
         "publishedAt": "2026-12-19T15:41:30+00:00",
-        "source": "Space.com",
-        "topicId": "international-space",
-        "topicName": "International Space",
-        "bulletinRole": "noteworthy"
-      },
-      {
-        "title": "SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos)",
-        "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch",
-        "publishedAt": "2026-12-19T15:07:51+00:00",
-        "source": "Space.com",
-        "topicId": "international-space",
-        "topicName": "International Space",
-        "bulletinRole": "noteworthy"
-      },
-      {
-        "title": "Will we ever be able to accurately predict the northern lights?",
-        "url": "https://www.space.com/stargazing/auroras/will-we-ever-be-able-to-accurately-predict-the-northern-lights",
-        "publishedAt": "2026-12-19T15:00:00+00:00",
         "source": "Space.com",
         "topicId": "international-space",
         "topicName": "International Space",
@@ -773,7 +773,7 @@
   ],
   "warnings": [
     "Ottawa Citizen Defence Watch: 403 Client Error: Forbidden for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
-    "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
-    "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
+    "Vanguard: <unknown>:662:33: not well-formed (invalid token)",
+    "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News"
   ]
 }
