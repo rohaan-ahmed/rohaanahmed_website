@@ -1,11 +1,17 @@
 {
-  "generatedAt": "2026-12-21T05:20:25+00:00",
+  "generatedAt": "2026-12-21T06:00:39+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-21T05:20:25+00:00",
+      "updatedAt": "2026-12-21T06:00:39+00:00",
       "stories": [
+        {
+          "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy",
+          "publishedAt": "2026-12-21T05:05:00+00:00",
+          "source": "NASA"
+        },
         {
           "title": "Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak (video)",
           "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-aborts-starship-flight-16-launch-due-to-pad-fuel-leak-video",
@@ -46,12 +52,6 @@
           "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
           "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data",
           "publishedAt": "2026-12-19T03:21:02+00:00",
-          "source": "NASA"
-        },
-        {
-          "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
-          "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships",
-          "publishedAt": "2026-12-18T23:22:21+00:00",
           "source": "NASA"
         },
         {
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-21T05:20:25+00:00",
+      "updatedAt": "2026-12-21T06:00:39+00:00",
       "stories": [
         {
           "title": "Weekly ISS update: Canadarm2 and Dextre stow NICER telescope",
@@ -180,7 +180,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-21T05:20:25+00:00",
+      "updatedAt": "2026-12-21T06:00:39+00:00",
       "stories": [
         {
           "title": "Canada advances naval fleet renewal with naming of future HMCS Preserver",
@@ -259,7 +259,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-21T05:20:25+00:00",
+      "updatedAt": "2026-12-21T06:00:39+00:00",
       "stories": [
         {
           "title": "L3Harris breaks ground on $1B rocket motor campus as defense bill stalls",
@@ -356,7 +356,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-21T05:20:25+00:00",
+      "updatedAt": "2026-12-21T06:00:39+00:00",
       "stories": [
         {
           "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
@@ -453,7 +453,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-21T05:20:25+00:00",
+      "updatedAt": "2026-12-21T06:00:39+00:00",
       "stories": [
         {
           "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
@@ -549,7 +549,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-21T05:20:25+00:00",
+    "updatedAt": "2026-12-21T06:00:39+00:00",
     "stories": [
       {
         "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
@@ -579,10 +579,10 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak (video)",
-        "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-aborts-starship-flight-16-launch-due-to-pad-fuel-leak-video",
-        "publishedAt": "2026-12-20T21:29:41+00:00",
-        "source": "Space.com",
+        "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy",
+        "publishedAt": "2026-12-21T05:05:00+00:00",
+        "source": "NASA",
         "topicId": "international-space",
         "topicName": "International Space",
         "bulletinRole": "lead"
@@ -615,6 +615,15 @@
         "bulletinRole": "lead"
       },
       {
+        "title": "Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak (video)",
+        "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-aborts-starship-flight-16-launch-due-to-pad-fuel-leak-video",
+        "publishedAt": "2026-12-20T21:29:41+00:00",
+        "source": "Space.com",
+        "topicId": "international-space",
+        "topicName": "International Space",
+        "bulletinRole": "noteworthy"
+      },
+      {
         "title": "US Senate passes new chip export controls",
         "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls",
         "publishedAt": "2026-12-20T21:05:06+00:00",
@@ -627,15 +636,6 @@
         "title": "On this day in space! Dec. 20, 1904: Mount Wilson Observatory is founded in to observe the stars from Southern California",
         "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-20-2026",
         "publishedAt": "2026-12-20T15:08:16+00:00",
-        "source": "Space.com",
-        "topicId": "international-space",
-        "topicName": "International Space",
-        "bulletinRole": "noteworthy"
-      },
-      {
-        "title": "After 'Avengers: Doomsday', Dr Doom is right — It really is time for Marvel's multiverse to die",
-        "url": "https://www.space.com/entertainment/space-movies-shows/after-avengers-doomsday-dr-doom-is-right-it-really-is-time-for-marvels-multiverse-to-die",
-        "publishedAt": "2026-12-20T14:00:00+00:00",
         "source": "Space.com",
         "topicId": "international-space",
         "topicName": "International Space",
