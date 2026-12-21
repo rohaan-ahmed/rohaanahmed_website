@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-21T04:00:39+00:00",
+  "generatedAt": "2026-12-21T05:00:47+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-21T04:00:39+00:00",
+      "updatedAt": "2026-12-21T05:00:47+00:00",
       "stories": [
         {
           "title": "Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak (video)",
@@ -101,8 +101,14 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-21T04:00:39+00:00",
+      "updatedAt": "2026-12-21T05:00:47+00:00",
       "stories": [
+        {
+          "title": "Weekly ISS update: Canadarm2 and Dextre stow NICER telescope",
+          "url": "https://spaceq.ca/weekly-iss-update-canadarm2-and-dextre-stow-nicer-telescope",
+          "publishedAt": "2026-12-21T04:28:42+00:00",
+          "source": "SpaceQ"
+        },
         {
           "title": "Telesat surges as the Canadian Space Index rises 7.2 per cent",
           "url": "https://spaceq.ca/the-weekly-close-december-18-2026",
@@ -158,12 +164,6 @@
           "source": "SpaceQ"
         },
         {
-          "title": "Tony LaMantia joins NordSpace to lead fundraising",
-          "url": "https://spaceq.ca/tony-lamantia-nordspace",
-          "publishedAt": "2026-12-16T18:31:57+00:00",
-          "source": "SpaceQ"
-        },
-        {
           "title": "Statement by Alexander MacDonald, President of the Canadian Space Agency, at the Intermediate ESA Council Meeting at Ministerial Level 2026 (IMM26)",
           "url": "https://www.canada.ca/en/space-agency/news/2026/12/statement-by-alexander-macdonald-president-of-the-canadian-space-agency-at-the-intermediate-esa-council-meeting-at-ministerial-level-2026-imm26.html",
           "publishedAt": "2026-12-15T15:40:17+00:00",
@@ -180,7 +180,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-21T04:00:39+00:00",
+      "updatedAt": "2026-12-21T05:00:47+00:00",
       "stories": [
         {
           "title": "Canada advances naval fleet renewal with naming of future HMCS Preserver",
@@ -259,7 +259,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-21T04:00:39+00:00",
+      "updatedAt": "2026-12-21T05:00:47+00:00",
       "stories": [
         {
           "title": "L3Harris breaks ground on $1B rocket motor campus as defense bill stalls",
@@ -356,7 +356,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-21T04:00:39+00:00",
+      "updatedAt": "2026-12-21T05:00:47+00:00",
       "stories": [
         {
           "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
@@ -453,7 +453,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-21T04:00:39+00:00",
+      "updatedAt": "2026-12-21T05:00:47+00:00",
       "stories": [
         {
           "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
@@ -549,7 +549,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-21T04:00:39+00:00",
+    "updatedAt": "2026-12-21T05:00:47+00:00",
     "stories": [
       {
         "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
@@ -570,9 +570,9 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "Telesat surges as the Canadian Space Index rises 7.2 per cent",
-        "url": "https://spaceq.ca/the-weekly-close-december-18-2026",
-        "publishedAt": "2026-12-19T17:20:26+00:00",
+        "title": "Weekly ISS update: Canadarm2 and Dextre stow NICER telescope",
+        "url": "https://spaceq.ca/weekly-iss-update-canadarm2-and-dextre-stow-nicer-telescope",
+        "publishedAt": "2026-12-21T04:28:42+00:00",
         "source": "SpaceQ",
         "topicId": "canadian-space",
         "topicName": "Canadian Space",
@@ -754,8 +754,8 @@
     }
   ],
   "warnings": [
-    "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
     "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
+    "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
     "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
   ]
 }
