@@ -1,11 +1,17 @@
 {
-  "generatedAt": "2026-12-21T21:43:51+00:00",
+  "generatedAt": "2026-12-21T22:00:38+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-21T21:43:51+00:00",
+      "updatedAt": "2026-12-21T22:00:38+00:00",
       "stories": [
+        {
+          "title": "SpaceX launches Starship Flight 16 megarocket, catches giant booster in double landing attempt (video)",
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites",
+          "publishedAt": "2026-12-21T21:48:39+00:00",
+          "source": "Space.com"
+        },
         {
           "title": "'Aliens' and 'The Terminator' actor Lance Henriksen has died at 86",
           "url": "https://www.space.com/entertainment/space-movies-shows/aliens-and-the-terminator-actor-lance-henriksen-has-died-at-86",
@@ -46,12 +52,6 @@
           "title": "Brace yourself for two trippy new 'Neuromancer' teaser trailers (video)",
           "url": "https://www.space.com/entertainment/space-movies-shows/brace-yourself-for-two-trippy-new-neuromancer-teaser-trailers-video",
           "publishedAt": "2026-12-21T18:00:00+00:00",
-          "source": "Space.com"
-        },
-        {
-          "title": "What's the real story behind the infamous 'Face on Mars'?",
-          "url": "https://www.space.com/astronomy/mars/whats-the-real-story-behind-the-infamous-face-on-mars",
-          "publishedAt": "2026-12-21T17:00:00+00:00",
           "source": "Space.com"
         },
         {
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-21T21:43:51+00:00",
+      "updatedAt": "2026-12-21T22:00:38+00:00",
       "stories": [
         {
           "title": "On stage in 2026: what Canada’s space industry wanted",
@@ -180,7 +180,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-21T21:43:51+00:00",
+      "updatedAt": "2026-12-21T22:00:38+00:00",
       "stories": [
         {
           "title": "Canadian Armed Forces Highlight 2026 Northern and Arctic Operations",
@@ -253,7 +253,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-21T21:43:51+00:00",
+      "updatedAt": "2026-12-21T22:00:38+00:00",
       "stories": [
         {
           "title": "Cyber operations take a higher-profile role as Pentagon pursues bigger outcomes: 2026 in review",
@@ -350,8 +350,14 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-21T21:43:51+00:00",
+      "updatedAt": "2026-12-21T22:00:38+00:00",
       "stories": [
+        {
+          "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it",
+          "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it",
+          "publishedAt": "2026-12-21T21:55:48+00:00",
+          "source": "TechCrunch AI"
+        },
         {
           "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
           "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
@@ -362,12 +368,6 @@
           "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
           "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines",
           "publishedAt": "2026-12-21T20:14:47+00:00",
-          "source": "TechCrunch AI"
-        },
-        {
-          "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-          "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills",
-          "publishedAt": "2026-12-21T19:30:00+00:00",
           "source": "TechCrunch AI"
         },
         {
@@ -447,7 +447,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-21T21:43:51+00:00",
+      "updatedAt": "2026-12-21T22:00:38+00:00",
       "stories": [
         {
           "title": "Video Friday: All Terrain Quadruped Rocks Arms",
@@ -483,21 +483,21 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-21T21:43:51+00:00",
+    "updatedAt": "2026-12-21T22:00:38+00:00",
     "stories": [
       {
-        "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-        "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
-        "publishedAt": "2026-12-21T21:35:40+00:00",
+        "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it",
+        "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it",
+        "publishedAt": "2026-12-21T21:55:48+00:00",
         "source": "TechCrunch AI",
         "topicId": "artificial-intelligence",
         "topicName": "Artificial Intelligence",
         "bulletinRole": "lead"
       },
       {
-        "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-        "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines",
-        "publishedAt": "2026-12-21T20:14:47+00:00",
+        "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+        "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
+        "publishedAt": "2026-12-21T21:35:40+00:00",
         "source": "TechCrunch AI",
         "topicId": "artificial-intelligence",
         "topicName": "Artificial Intelligence",
@@ -513,9 +513,9 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "'Aliens' and 'The Terminator' actor Lance Henriksen has died at 86",
-        "url": "https://www.space.com/entertainment/space-movies-shows/aliens-and-the-terminator-actor-lance-henriksen-has-died-at-86",
-        "publishedAt": "2026-12-21T21:19:08+00:00",
+        "title": "SpaceX launches Starship Flight 16 megarocket, catches giant booster in double landing attempt (video)",
+        "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites",
+        "publishedAt": "2026-12-21T21:48:39+00:00",
         "source": "Space.com",
         "topicId": "international-space",
         "topicName": "International Space",
@@ -567,10 +567,10 @@
         "bulletinRole": "noteworthy"
       },
       {
-        "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
-        "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers",
-        "publishedAt": "2026-12-21T21:27:20+00:00",
-        "source": "NASA",
+        "title": "'Aliens' and 'The Terminator' actor Lance Henriksen has died at 86",
+        "url": "https://www.space.com/entertainment/space-movies-shows/aliens-and-the-terminator-actor-lance-henriksen-has-died-at-86",
+        "publishedAt": "2026-12-21T21:19:08+00:00",
+        "source": "Space.com",
         "topicId": "international-space",
         "topicName": "International Space",
         "bulletinRole": "noteworthy"
