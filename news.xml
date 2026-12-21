@@ -5,16 +5,16 @@
     <link>https://rohaanahmed.com/news.html</link>
     <description>An automatically curated news feed built around my areas of interest</description>
     <language>en-ca</language>
-    <lastBuildDate>Mon, 21 Dec 2026 12:00:37 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 13:00:58 +0000</lastBuildDate>
     <atom:link href="https://rohaanahmed.com/news.xml" rel="self" type="application/rss+xml" />
     <item>
-      <guid isPermaLink="false">f03b88ed1b180e8c59deda5daa13d12c9c4da099db6ae42d18874255f08396e7</guid>
+      <guid isPermaLink="false">9c84e0060454f9de7cd1edc83160e6aa5ebbc502175bd708c37d8e544ca2c09b</guid>
       <title>International Space (15 stories)</title>
       <link>https://rohaanahmed.com/news.html#topic-international-space</link>
-      <pubDate>Mon, 21 Dec 2026 12:00:37 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 13:00:58 +0000</pubDate>
       <category>International Space</category>
       <description>Topic: International Space
-Updated: 2026-12-21T12:00:37+00:00
+Updated: 2026-12-21T13:00:58+00:00
 Stories: 15</description>
       <ra:topicId>international-space</ra:topicId>
       <ra:topicName>International Space</ra:topicName>
@@ -48,7 +48,6 @@ Headline: Winter solstice 2026 marks the shortest day of the year in the Norther
       <guid isPermaLink="false">067987c59d94c21d4ab8f047f233141360bab4f4adc4814af35a870a450840e7</guid>
       <pubDate>Mon, 21 Dec 2026 05:05:00 +0000</pubDate>
       <category>International Space</category>
-      <category>Bulletin</category>
       <source url="https://www.nasa.gov/">NASA</source>
       <description>Topic: International Space
 Source: NASA
@@ -58,7 +57,6 @@ Headline: APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy</d
       <ra:topicName>International Space</ra:topicName>
       <ra:topicPosition>1</ra:topicPosition>
       <ra:storyPosition>2</ra:storyPosition>
-      <ra:bulletinPosition>8</ra:bulletinPosition>
       <ra:publishedAt>2026-12-21T05:05:00+00:00</ra:publishedAt>
       <ra:sourceName>NASA</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -69,7 +67,6 @@ Headline: APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy</d
       <guid isPermaLink="false">def51839e6fe97ad54d23945949f0273d752683c7819757a2088faaaa898dd6a</guid>
       <pubDate>Sun, 20 Dec 2026 21:29:41 +0000</pubDate>
       <category>International Space</category>
-      <category>Bulletin</category>
       <source url="https://www.space.com/">Space.com</source>
       <description>Topic: International Space
 Source: Space.com
@@ -79,7 +76,6 @@ Headline: Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak (v
       <ra:topicName>International Space</ra:topicName>
       <ra:topicPosition>1</ra:topicPosition>
       <ra:storyPosition>3</ra:storyPosition>
-      <ra:bulletinPosition>9</ra:bulletinPosition>
       <ra:publishedAt>2026-12-20T21:29:41+00:00</ra:publishedAt>
       <ra:sourceName>Space.com</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -313,18 +309,39 @@ Headline: What comes next for the Space Development Agency</description>
       <ra:kind>story</ra:kind>
     </item>
     <item>
-      <guid isPermaLink="false">51414c4368c2aae0b23869552395386a37e6427e9f8dad1885d3f408b4cecdea</guid>
+      <guid isPermaLink="false">3fdbfbb4ce410bac0e6cef01c220ce75d3fc2cf4052c129a1d6a7ca48510babe</guid>
       <title>Canadian Space (12 stories)</title>
       <link>https://rohaanahmed.com/news.html#topic-canadian-space</link>
-      <pubDate>Mon, 21 Dec 2026 12:00:37 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 13:00:58 +0000</pubDate>
       <category>Canadian Space</category>
       <description>Topic: Canadian Space
-Updated: 2026-12-21T12:00:37+00:00
+Updated: 2026-12-21T13:00:58+00:00
 Stories: 12</description>
       <ra:topicId>canadian-space</ra:topicId>
       <ra:topicName>Canadian Space</ra:topicName>
       <ra:topicPosition>2</ra:topicPosition>
       <ra:kind>topic</ra:kind>
+    </item>
+    <item>
+      <title>In Defence of Canada briefing: Beware “spaceportopia”</title>
+      <link>https://spaceq.ca/in-defence-of-canada-beware-spaceportopia</link>
+      <guid isPermaLink="false">fa995b10b13c3462d34b39a4fe8e4f901bad63a6959d8dbc51d2218e73f98f3f</guid>
+      <pubDate>Mon, 21 Dec 2026 12:19:00 +0000</pubDate>
+      <category>Canadian Space</category>
+      <category>Bulletin</category>
+      <source url="https://spaceq.ca/">SpaceQ</source>
+      <description>Topic: Canadian Space
+Source: SpaceQ
+Published: 2026-12-21T12:19:00+00:00
+Headline: In Defence of Canada briefing: Beware “spaceportopia”</description>
+      <ra:topicId>canadian-space</ra:topicId>
+      <ra:topicName>Canadian Space</ra:topicName>
+      <ra:topicPosition>2</ra:topicPosition>
+      <ra:storyPosition>1</ra:storyPosition>
+      <ra:bulletinPosition>3</ra:bulletinPosition>
+      <ra:publishedAt>2026-12-21T12:19:00+00:00</ra:publishedAt>
+      <ra:sourceName>SpaceQ</ra:sourceName>
+      <ra:kind>story</ra:kind>
     </item>
     <item>
       <title>Weekly ISS update: Canadarm2 and Dextre stow NICER telescope</title>
@@ -341,8 +358,8 @@ Headline: Weekly ISS update: Canadarm2 and Dextre stow NICER telescope</descript
       <ra:topicId>canadian-space</ra:topicId>
       <ra:topicName>Canadian Space</ra:topicName>
       <ra:topicPosition>2</ra:topicPosition>
-      <ra:storyPosition>1</ra:storyPosition>
-      <ra:bulletinPosition>3</ra:bulletinPosition>
+      <ra:storyPosition>2</ra:storyPosition>
+      <ra:bulletinPosition>8</ra:bulletinPosition>
       <ra:publishedAt>2026-12-21T04:28:42+00:00</ra:publishedAt>
       <ra:sourceName>SpaceQ</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -361,7 +378,7 @@ Headline: Telesat surges as the Canadian Space Index rises 7.2 per cent</descrip
       <ra:topicId>canadian-space</ra:topicId>
       <ra:topicName>Canadian Space</ra:topicName>
       <ra:topicPosition>2</ra:topicPosition>
-      <ra:storyPosition>2</ra:storyPosition>
+      <ra:storyPosition>3</ra:storyPosition>
       <ra:publishedAt>2026-12-19T17:20:26+00:00</ra:publishedAt>
       <ra:sourceName>SpaceQ</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -380,7 +397,7 @@ Headline: Canadian space sovereignty became policy in 2026</description>
       <ra:topicId>canadian-space</ra:topicId>
       <ra:topicName>Canadian Space</ra:topicName>
       <ra:topicPosition>2</ra:topicPosition>
-      <ra:storyPosition>3</ra:storyPosition>
+      <ra:storyPosition>4</ra:storyPosition>
       <ra:publishedAt>2026-12-18T23:06:25+00:00</ra:publishedAt>
       <ra:sourceName>SpaceQ</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -399,7 +416,7 @@ Headline: Canadian Lunar Symposium opens call for abstracts for May 2027</descri
       <ra:topicId>canadian-space</ra:topicId>
       <ra:topicName>Canadian Space</ra:topicName>
       <ra:topicPosition>2</ra:topicPosition>
-      <ra:storyPosition>4</ra:storyPosition>
+      <ra:storyPosition>5</ra:storyPosition>
       <ra:publishedAt>2026-12-18T21:06:30+00:00</ra:publishedAt>
       <ra:sourceName>SpaceQ</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -418,7 +435,7 @@ Headline: NorthStar DARPA program ends with U.S. sales pipeline</description>
       <ra:topicId>canadian-space</ra:topicId>
       <ra:topicName>Canadian Space</ra:topicName>
       <ra:topicPosition>2</ra:topicPosition>
-      <ra:storyPosition>5</ra:storyPosition>
+      <ra:storyPosition>6</ra:storyPosition>
       <ra:publishedAt>2026-12-18T20:44:37+00:00</ra:publishedAt>
       <ra:sourceName>SpaceQ</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -437,7 +454,7 @@ Headline: Axiom Space tests post-quantum cryptography on Kepler satellites</desc
       <ra:topicId>canadian-space</ra:topicId>
       <ra:topicName>Canadian Space</ra:topicName>
       <ra:topicPosition>2</ra:topicPosition>
-      <ra:storyPosition>6</ra:storyPosition>
+      <ra:storyPosition>7</ra:storyPosition>
       <ra:publishedAt>2026-12-18T19:41:28+00:00</ra:publishedAt>
       <ra:sourceName>SpaceQ</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -456,7 +473,7 @@ Headline: MDA Space signs Indian customer for CHORUS radar data</description>
       <ra:topicId>canadian-space</ra:topicId>
       <ra:topicName>Canadian Space</ra:topicName>
       <ra:topicPosition>2</ra:topicPosition>
-      <ra:storyPosition>7</ra:storyPosition>
+      <ra:storyPosition>8</ra:storyPosition>
       <ra:publishedAt>2026-12-17T16:40:08+00:00</ra:publishedAt>
       <ra:sourceName>SpaceQ</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -475,7 +492,7 @@ Headline: AI Compute Access Fund ties $700 million to computing in Canada</descr
       <ra:topicId>canadian-space</ra:topicId>
       <ra:topicName>Canadian Space</ra:topicName>
       <ra:topicPosition>2</ra:topicPosition>
-      <ra:storyPosition>8</ra:storyPosition>
+      <ra:storyPosition>9</ra:storyPosition>
       <ra:publishedAt>2026-12-17T12:26:00+00:00</ra:publishedAt>
       <ra:sourceName>SpaceQ</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -494,27 +511,8 @@ Headline: Carney fined $100 for not disclosing Telesat CEO friendship</descripti
       <ra:topicId>canadian-space</ra:topicId>
       <ra:topicName>Canadian Space</ra:topicName>
       <ra:topicPosition>2</ra:topicPosition>
-      <ra:storyPosition>9</ra:storyPosition>
-      <ra:publishedAt>2026-12-17T00:35:32+00:00</ra:publishedAt>
-      <ra:sourceName>SpaceQ</ra:sourceName>
-      <ra:kind>story</ra:kind>
-    </item>
-    <item>
-      <title>C-COM antenna orders total $1.8 million</title>
-      <link>https://spaceq.ca/c-com-antenna-orders-1-8-million</link>
-      <guid isPermaLink="false">2977c28a70c604c791096db37e443715c75b15358cc79b7cc2ffde972e9bfabc</guid>
-      <pubDate>Wed, 16 Dec 2026 21:41:57 +0000</pubDate>
-      <category>Canadian Space</category>
-      <source url="https://spaceq.ca/">SpaceQ</source>
-      <description>Topic: Canadian Space
-Source: SpaceQ
-Published: 2026-12-16T21:41:57+00:00
-Headline: C-COM antenna orders total $1.8 million</description>
-      <ra:topicId>canadian-space</ra:topicId>
-      <ra:topicName>Canadian Space</ra:topicName>
-      <ra:topicPosition>2</ra:topicPosition>
       <ra:storyPosition>10</ra:storyPosition>
-      <ra:publishedAt>2026-12-16T21:41:57+00:00</ra:publishedAt>
+      <ra:publishedAt>2026-12-17T00:35:32+00:00</ra:publishedAt>
       <ra:sourceName>SpaceQ</ra:sourceName>
       <ra:kind>story</ra:kind>
     </item>
@@ -557,13 +555,13 @@ Headline: Alberta students from Elk Point to talk live with Canadian astronaut J
       <ra:kind>story</ra:kind>
     </item>
     <item>
-      <guid isPermaLink="false">4ad90191a6eaa35e1187c97092509d1557a264aaa676d608b355f4a843a19b70</guid>
+      <guid isPermaLink="false">2c376a465d2d8ec0cab10524d8f55a8be91143e60712ee5a509013688ae62db3</guid>
       <title>Canadian Defence (12 stories)</title>
       <link>https://rohaanahmed.com/news.html#topic-canadian-defence</link>
-      <pubDate>Mon, 21 Dec 2026 12:00:37 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 13:00:58 +0000</pubDate>
       <category>Canadian Defence</category>
       <description>Topic: Canadian Defence
-Updated: 2026-12-21T12:00:37+00:00
+Updated: 2026-12-21T13:00:58+00:00
 Stories: 12</description>
       <ra:topicId>canadian-defence</ra:topicId>
       <ra:topicName>Canadian Defence</ra:topicName>
@@ -801,18 +799,60 @@ Headline: Minister of National Defence convenes Public Board of Inquiry to exami
       <ra:kind>story</ra:kind>
     </item>
     <item>
-      <guid isPermaLink="false">98d886c963c5966fffe8c7da80db7d9bf0a68ce3b0d7a421096829458de3143b</guid>
+      <guid isPermaLink="false">275377f2d02302e3f3622c502b3acd14e8f088bf420d7d3de14239a1704496eb</guid>
       <title>International Defence Technology (15 stories)</title>
       <link>https://rohaanahmed.com/news.html#topic-international-defence-technology</link>
-      <pubDate>Mon, 21 Dec 2026 12:00:37 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 13:00:58 +0000</pubDate>
       <category>International Defence Technology</category>
       <description>Topic: International Defence Technology
-Updated: 2026-12-21T12:00:37+00:00
+Updated: 2026-12-21T13:00:58+00:00
 Stories: 15</description>
       <ra:topicId>international-defence-technology</ra:topicId>
       <ra:topicName>International Defence Technology</ra:topicName>
       <ra:topicPosition>4</ra:topicPosition>
       <ra:kind>topic</ra:kind>
+    </item>
+    <item>
+      <title>Pentagon embraces generative AI but results remain unclear, review says</title>
+      <link>https://www.defensenews.com/pentagon/2026/12/21/pentagon-embraces-generative-ai-but-results-remain-unclear</link>
+      <guid isPermaLink="false">c17857995485629d7a3dc9471a5cd0b1760135cff9ab88b495c14e5f339ddeac</guid>
+      <pubDate>Mon, 21 Dec 2026 13:00:00 +0000</pubDate>
+      <category>International Defence Technology</category>
+      <category>Bulletin</category>
+      <source url="https://www.defensenews.com/">Defense News</source>
+      <description>Topic: International Defence Technology
+Source: Defense News
+Published: 2026-12-21T13:00:00+00:00
+Headline: Pentagon embraces generative AI but results remain unclear, review says</description>
+      <ra:topicId>international-defence-technology</ra:topicId>
+      <ra:topicName>International Defence Technology</ra:topicName>
+      <ra:topicPosition>4</ra:topicPosition>
+      <ra:storyPosition>1</ra:storyPosition>
+      <ra:bulletinPosition>6</ra:bulletinPosition>
+      <ra:publishedAt>2026-12-21T13:00:00+00:00</ra:publishedAt>
+      <ra:sourceName>Defense News</ra:sourceName>
+      <ra:kind>story</ra:kind>
+    </item>
+    <item>
+      <title>Vietnam scrambles to shake up its mix of weapon suppliers</title>
+      <link>https://www.defensenews.com/global/asia-pacific/2026/12/21/vietnam-scrambles-to-shake-up-its-mix-of-weapon-suppliers</link>
+      <guid isPermaLink="false">6b27904f993d09625b0c022eb90d60b32828c3eea89514d54863f532621d51fd</guid>
+      <pubDate>Mon, 21 Dec 2026 12:39:14 +0000</pubDate>
+      <category>International Defence Technology</category>
+      <category>Bulletin</category>
+      <source url="https://www.defensenews.com/">Defense News</source>
+      <description>Topic: International Defence Technology
+Source: Defense News
+Published: 2026-12-21T12:39:14+00:00
+Headline: Vietnam scrambles to shake up its mix of weapon suppliers</description>
+      <ra:topicId>international-defence-technology</ra:topicId>
+      <ra:topicName>International Defence Technology</ra:topicName>
+      <ra:topicPosition>4</ra:topicPosition>
+      <ra:storyPosition>2</ra:storyPosition>
+      <ra:bulletinPosition>9</ra:bulletinPosition>
+      <ra:publishedAt>2026-12-21T12:39:14+00:00</ra:publishedAt>
+      <ra:sourceName>Defense News</ra:sourceName>
+      <ra:kind>story</ra:kind>
     </item>
     <item>
       <title>In Middle East, a year of strategic alliances, conflicts and drones: 2026 in review</title>
@@ -829,8 +869,8 @@ Headline: In Middle East, a year of strategic alliances, conflicts and drones: 2
       <ra:topicId>international-defence-technology</ra:topicId>
       <ra:topicName>International Defence Technology</ra:topicName>
       <ra:topicPosition>4</ra:topicPosition>
-      <ra:storyPosition>1</ra:storyPosition>
-      <ra:bulletinPosition>6</ra:bulletinPosition>
+      <ra:storyPosition>3</ra:storyPosition>
+      <ra:bulletinPosition>10</ra:bulletinPosition>
       <ra:publishedAt>2026-12-21T10:00:00+00:00</ra:publishedAt>
       <ra:sourceName>Breaking Defense</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -849,7 +889,7 @@ Headline: L3Harris breaks ground on $1B rocket motor campus as defense bill stal
       <ra:topicId>international-defence-technology</ra:topicId>
       <ra:topicName>International Defence Technology</ra:topicName>
       <ra:topicPosition>4</ra:topicPosition>
-      <ra:storyPosition>2</ra:storyPosition>
+      <ra:storyPosition>4</ra:storyPosition>
       <ra:publishedAt>2026-12-19T02:14:00+00:00</ra:publishedAt>
       <ra:sourceName>Defense News</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -868,7 +908,7 @@ Headline: From the departure of two top Army leaders to a new campaign plan: 202
       <ra:topicId>international-defence-technology</ra:topicId>
       <ra:topicName>International Defence Technology</ra:topicName>
       <ra:topicPosition>4</ra:topicPosition>
-      <ra:storyPosition>3</ra:storyPosition>
+      <ra:storyPosition>5</ra:storyPosition>
       <ra:publishedAt>2026-12-18T20:00:00+00:00</ra:publishedAt>
       <ra:sourceName>Breaking Defense</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -887,7 +927,7 @@ Headline: When high-density edge computing requires a different thermal-manageme
       <ra:topicId>international-defence-technology</ra:topicId>
       <ra:topicName>International Defence Technology</ra:topicName>
       <ra:topicPosition>4</ra:topicPosition>
-      <ra:storyPosition>4</ra:storyPosition>
+      <ra:storyPosition>6</ra:storyPosition>
       <ra:publishedAt>2026-12-18T19:44:00+00:00</ra:publishedAt>
       <ra:sourceName>Breaking Defense</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -906,7 +946,7 @@ Headline: Germany, RTX’s Raytheon ink $1.9 billion deal for Patriot fire units
       <ra:topicId>international-defence-technology</ra:topicId>
       <ra:topicName>International Defence Technology</ra:topicName>
       <ra:topicPosition>4</ra:topicPosition>
-      <ra:storyPosition>5</ra:storyPosition>
+      <ra:storyPosition>7</ra:storyPosition>
       <ra:publishedAt>2026-12-18T20:13:53+00:00</ra:publishedAt>
       <ra:sourceName>Defense News</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -925,27 +965,8 @@ Headline: Ukraine unveils rifle sight that lets soldiers see around corners</des
       <ra:topicId>international-defence-technology</ra:topicId>
       <ra:topicName>International Defence Technology</ra:topicName>
       <ra:topicPosition>4</ra:topicPosition>
-      <ra:storyPosition>6</ra:storyPosition>
+      <ra:storyPosition>8</ra:storyPosition>
       <ra:publishedAt>2026-12-18T17:57:06+00:00</ra:publishedAt>
-      <ra:sourceName>Defense News</ra:sourceName>
-      <ra:kind>story</ra:kind>
-    </item>
-    <item>
-      <title>President is ‘dead wrong’ for supporting Putin in Ukraine negotiations: senator</title>
-      <link>https://www.defensenews.com/video/2026/12/18/president-is-dead-wrong-for-supporting-putin-in-ukraine-negotiations-senator</link>
-      <guid isPermaLink="false">3f8dba09dc1a48c8d00367c848dec4ea78b128d9b6f4229801124f27fa7b15b0</guid>
-      <pubDate>Fri, 18 Dec 2026 17:36:40 +0000</pubDate>
-      <category>International Defence Technology</category>
-      <source url="https://www.defensenews.com/">Defense News</source>
-      <description>Topic: International Defence Technology
-Source: Defense News
-Published: 2026-12-18T17:36:40+00:00
-Headline: President is ‘dead wrong’ for supporting Putin in Ukraine negotiations: senator</description>
-      <ra:topicId>international-defence-technology</ra:topicId>
-      <ra:topicName>International Defence Technology</ra:topicName>
-      <ra:topicPosition>4</ra:topicPosition>
-      <ra:storyPosition>7</ra:storyPosition>
-      <ra:publishedAt>2026-12-18T17:36:40+00:00</ra:publishedAt>
       <ra:sourceName>Defense News</ra:sourceName>
       <ra:kind>story</ra:kind>
     </item>
@@ -963,7 +984,7 @@ Headline: GM Defense to make Tomahawk missile parts in new deal with Raytheon</d
       <ra:topicId>international-defence-technology</ra:topicId>
       <ra:topicName>International Defence Technology</ra:topicName>
       <ra:topicPosition>4</ra:topicPosition>
-      <ra:storyPosition>8</ra:storyPosition>
+      <ra:storyPosition>9</ra:storyPosition>
       <ra:publishedAt>2026-12-18T16:35:00+00:00</ra:publishedAt>
       <ra:sourceName>Breaking Defense</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -982,7 +1003,7 @@ Headline: Finland’s Navy picks Israeli ATMOS artillery to replace fixed coasta
       <ra:topicId>international-defence-technology</ra:topicId>
       <ra:topicName>International Defence Technology</ra:topicName>
       <ra:topicPosition>4</ra:topicPosition>
-      <ra:storyPosition>9</ra:storyPosition>
+      <ra:storyPosition>10</ra:storyPosition>
       <ra:publishedAt>2026-12-18T15:51:34+00:00</ra:publishedAt>
       <ra:sourceName>Breaking Defense</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -1001,28 +1022,9 @@ Headline: Watchdog uncovers major gaps in DOD’s evaluations of the military’
       <ra:topicId>international-defence-technology</ra:topicId>
       <ra:topicName>International Defence Technology</ra:topicName>
       <ra:topicPosition>4</ra:topicPosition>
-      <ra:storyPosition>10</ra:storyPosition>
+      <ra:storyPosition>11</ra:storyPosition>
       <ra:publishedAt>2026-12-18T19:14:18+00:00</ra:publishedAt>
       <ra:sourceName>DefenseScoop</ra:sourceName>
-      <ra:kind>story</ra:kind>
-    </item>
-    <item>
-      <title>Fincantieri tapped to build spy ships for Italy, landing vessels for the US Navy</title>
-      <link>https://www.defensenews.com/global/europe/2026/12/18/fincantieri-tapped-to-build-spy-ships-for-italy-landing-vessels-for-the-us-navy</link>
-      <guid isPermaLink="false">d099a3f8e9c19b05bc0670c9977b30d5fa4d0a2d8f5652decf1171c850b98bb5</guid>
-      <pubDate>Fri, 18 Dec 2026 16:31:25 +0000</pubDate>
-      <category>International Defence Technology</category>
-      <source url="https://www.defensenews.com/">Defense News</source>
-      <description>Topic: International Defence Technology
-Source: Defense News
-Published: 2026-12-18T16:31:25+00:00
-Headline: Fincantieri tapped to build spy ships for Italy, landing vessels for the US Navy</description>
-      <ra:topicId>international-defence-technology</ra:topicId>
-      <ra:topicName>International Defence Technology</ra:topicName>
-      <ra:topicPosition>4</ra:topicPosition>
-      <ra:storyPosition>11</ra:storyPosition>
-      <ra:publishedAt>2026-12-18T16:31:25+00:00</ra:publishedAt>
-      <ra:sourceName>Defense News</ra:sourceName>
       <ra:kind>story</ra:kind>
     </item>
     <item>
@@ -1102,13 +1104,13 @@ Headline: Restructured Sentinel program yields $185B expected cost, Minuteman ex
       <ra:kind>story</ra:kind>
     </item>
     <item>
-      <guid isPermaLink="false">46d368ddb076a4e2d56d515e35455d29f2d081006e908d026af3869be13e0239</guid>
+      <guid isPermaLink="false">e6e4607ebdd6b9c7f39ad8ffe5987c1ed6d2888dd2bd786c0d01e6bd67ac2b4a</guid>
       <title>Artificial Intelligence (15 stories)</title>
       <link>https://rohaanahmed.com/news.html#topic-artificial-intelligence</link>
-      <pubDate>Mon, 21 Dec 2026 12:00:37 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 13:00:58 +0000</pubDate>
       <category>Artificial Intelligence</category>
       <description>Topic: Artificial Intelligence
-Updated: 2026-12-21T12:00:37+00:00
+Updated: 2026-12-21T13:00:58+00:00
 Stories: 15</description>
       <ra:topicId>artificial-intelligence</ra:topicId>
       <ra:topicName>Artificial Intelligence</ra:topicName>
@@ -1163,7 +1165,6 @@ Headline: ‘Dune’ director says ‘there’s no AI in the film’</descriptio
       <guid isPermaLink="false">c65d1376d717be52c494abc83cbf2a303923dfad37a25223100212a113f7a834</guid>
       <pubDate>Sun, 20 Dec 2026 21:05:06 +0000</pubDate>
       <category>Artificial Intelligence</category>
-      <category>Bulletin</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/">TechCrunch AI</source>
       <description>Topic: Artificial Intelligence
 Source: TechCrunch AI
@@ -1173,7 +1174,6 @@ Headline: US Senate passes new chip export controls</description>
       <ra:topicName>Artificial Intelligence</ra:topicName>
       <ra:topicPosition>5</ra:topicPosition>
       <ra:storyPosition>3</ra:storyPosition>
-      <ra:bulletinPosition>10</ra:bulletinPosition>
       <ra:publishedAt>2026-12-20T21:05:06+00:00</ra:publishedAt>
       <ra:sourceName>TechCrunch AI</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -1407,13 +1407,13 @@ Headline: Google’s Lyria 4 makes AI music editable</description>
       <ra:kind>story</ra:kind>
     </item>
     <item>
-      <guid isPermaLink="false">37793329f9efea1a3495e17662a6093b715a443cf01c153ffff67c9b388cd40f</guid>
+      <guid isPermaLink="false">b3862d88cbb75fdcd38eab6b880b806952032421fab36b5bdc7c0a09358dc893</guid>
       <title>Robotics (15 stories)</title>
       <link>https://rohaanahmed.com/news.html#topic-robotics</link>
-      <pubDate>Mon, 21 Dec 2026 12:00:37 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 13:00:58 +0000</pubDate>
       <category>Robotics</category>
       <description>Topic: Robotics
-Updated: 2026-12-21T12:00:37+00:00
+Updated: 2026-12-21T13:00:58+00:00
 Stories: 15</description>
       <ra:topicId>robotics</ra:topicId>
       <ra:topicName>Robotics</ra:topicName>
