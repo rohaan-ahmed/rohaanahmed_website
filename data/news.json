@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-21T10:00:36+00:00",
+  "generatedAt": "2026-12-21T11:00:38+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-21T10:00:36+00:00",
+      "updatedAt": "2026-12-21T11:00:38+00:00",
       "stories": [
         {
           "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-21T10:00:36+00:00",
+      "updatedAt": "2026-12-21T11:00:38+00:00",
       "stories": [
         {
           "title": "Weekly ISS update: Canadarm2 and Dextre stow NICER telescope",
@@ -180,7 +180,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-21T10:00:36+00:00",
+      "updatedAt": "2026-12-21T11:00:38+00:00",
       "stories": [
         {
           "title": "Canada advances naval fleet renewal with naming of future HMCS Preserver",
@@ -259,8 +259,14 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-21T10:00:36+00:00",
+      "updatedAt": "2026-12-21T11:00:38+00:00",
       "stories": [
+        {
+          "title": "In Middle East, a year of strategic alliances, conflicts and drones: 2026 in review",
+          "url": "https://breakingdefense.com/2026/12/a-year-of-strategic-alliances-conflicts-and-drones-2026-in-review",
+          "publishedAt": "2026-12-21T10:00:00+00:00",
+          "source": "Breaking Defense"
+        },
         {
           "title": "L3Harris breaks ground on $1B rocket motor campus as defense bill stalls",
           "url": "https://www.defensenews.com/econ/2026/12/18/l3harris-breaks-ground-on-1b-rocket-motor-campus-as-defense-bill-stalls",
@@ -310,12 +316,6 @@
           "source": "Breaking Defense"
         },
         {
-          "title": "To build drones for the front lines, you have to go to the front lines",
-          "url": "https://breakingdefense.com/2026/12/to-build-drones-for-the-front-lines-you-have-to-go-to-the-front-lines",
-          "publishedAt": "2026-12-18T15:39:00+00:00",
-          "source": "Breaking Defense"
-        },
-        {
           "title": "Watchdog uncovers major gaps in DOD’s evaluations of the military’s expanding southern border ops",
           "url": "https://defensescoop.com/2026/12/18/gao-report-military-operations-southern-border",
           "publishedAt": "2026-12-18T19:14:18+00:00",
@@ -356,7 +356,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-21T10:00:36+00:00",
+      "updatedAt": "2026-12-21T11:00:38+00:00",
       "stories": [
         {
           "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
@@ -453,7 +453,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-21T10:00:36+00:00",
+      "updatedAt": "2026-12-21T11:00:38+00:00",
       "stories": [
         {
           "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
@@ -549,7 +549,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-21T10:00:36+00:00",
+    "updatedAt": "2026-12-21T11:00:38+00:00",
     "stories": [
       {
         "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
@@ -597,10 +597,10 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "L3Harris breaks ground on $1B rocket motor campus as defense bill stalls",
-        "url": "https://www.defensenews.com/econ/2026/12/18/l3harris-breaks-ground-on-1b-rocket-motor-campus-as-defense-bill-stalls",
-        "publishedAt": "2026-12-19T02:14:00+00:00",
-        "source": "Defense News",
+        "title": "In Middle East, a year of strategic alliances, conflicts and drones: 2026 in review",
+        "url": "https://breakingdefense.com/2026/12/a-year-of-strategic-alliances-conflicts-and-drones-2026-in-review",
+        "publishedAt": "2026-12-21T10:00:00+00:00",
+        "source": "Breaking Defense",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
         "bulletinRole": "lead"
