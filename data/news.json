@@ -1,11 +1,17 @@
 {
-  "generatedAt": "2026-12-22T05:00:41+00:00",
+  "generatedAt": "2026-12-22T06:00:39+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-22T05:00:41+00:00",
+      "updatedAt": "2026-12-22T06:00:39+00:00",
       "stories": [
+        {
+          "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia",
+          "publishedAt": "2026-12-22T05:05:00+00:00",
+          "source": "NASA"
+        },
         {
           "title": "NASA working to fix faulty cooling unit on the International Space Station",
           "url": "https://www.space.com/space-exploration/international-space-station/nasa-working-to-fix-faulty-cooling-unit-on-the-international-space-station",
@@ -40,12 +46,6 @@
           "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
           "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers",
           "publishedAt": "2026-12-21T21:27:20+00:00",
-          "source": "NASA"
-        },
-        {
-          "title": "NASA Looks Ahead to Moon Base Mission Control",
-          "url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control",
-          "publishedAt": "2026-12-21T21:05:16+00:00",
           "source": "NASA"
         },
         {
@@ -101,8 +101,14 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-22T05:00:41+00:00",
+      "updatedAt": "2026-12-22T06:00:39+00:00",
       "stories": [
+        {
+          "title": "SpaceX catches its first V3 booster on Starship Flight 16",
+          "url": "https://spaceq.ca/starship-flight-16-first-v3-booster-catch",
+          "publishedAt": "2026-12-22T05:40:20+00:00",
+          "source": "SpaceQ"
+        },
         {
           "title": "NorthStar issues cash warning as Canadian defence orders stop",
           "url": "https://spaceq.ca/northstar-canadian-defence-orders-stop",
@@ -158,12 +164,6 @@
           "source": "SpaceQ"
         },
         {
-          "title": "MDA Space signs Indian customer for CHORUS radar data",
-          "url": "https://spaceq.ca/mda-space-chorus-radar-data-india",
-          "publishedAt": "2026-12-17T16:40:08+00:00",
-          "source": "SpaceQ"
-        },
-        {
           "title": "Statement by Alexander MacDonald, President of the Canadian Space Agency, at the Intermediate ESA Council Meeting at Ministerial Level 2026 (IMM26)",
           "url": "https://www.canada.ca/en/space-agency/news/2026/12/statement-by-alexander-macdonald-president-of-the-canadian-space-agency-at-the-intermediate-esa-council-meeting-at-ministerial-level-2026-imm26.html",
           "publishedAt": "2026-12-15T15:40:17+00:00",
@@ -180,7 +180,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-22T05:00:41+00:00",
+      "updatedAt": "2026-12-22T06:00:39+00:00",
       "stories": [
         {
           "title": "Canadian Armed Forces Highlight 2026 Northern and Arctic Operations",
@@ -247,7 +247,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-22T05:00:41+00:00",
+      "updatedAt": "2026-12-22T06:00:39+00:00",
       "stories": [
         {
           "title": "Cyber operations take a higher-profile role as Pentagon pursues bigger outcomes: 2026 in review",
@@ -344,7 +344,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-22T05:00:41+00:00",
+      "updatedAt": "2026-12-22T06:00:39+00:00",
       "stories": [
         {
           "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
@@ -441,7 +441,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-22T05:00:41+00:00",
+      "updatedAt": "2026-12-22T06:00:39+00:00",
       "stories": [
         {
           "title": "Video Friday: All Terrain Quadruped Rocks Arms",
@@ -477,7 +477,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-22T05:00:41+00:00",
+    "updatedAt": "2026-12-22T06:00:39+00:00",
     "stories": [
       {
         "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
@@ -498,19 +498,19 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "NorthStar issues cash warning as Canadian defence orders stop",
-        "url": "https://spaceq.ca/northstar-canadian-defence-orders-stop",
-        "publishedAt": "2026-12-21T23:42:03+00:00",
+        "title": "SpaceX catches its first V3 booster on Starship Flight 16",
+        "url": "https://spaceq.ca/starship-flight-16-first-v3-booster-catch",
+        "publishedAt": "2026-12-22T05:40:20+00:00",
         "source": "SpaceQ",
         "topicId": "canadian-space",
         "topicName": "Canadian Space",
         "bulletinRole": "lead"
       },
       {
-        "title": "NASA working to fix faulty cooling unit on the International Space Station",
-        "url": "https://www.space.com/space-exploration/international-space-station/nasa-working-to-fix-faulty-cooling-unit-on-the-international-space-station",
-        "publishedAt": "2026-12-22T02:49:33+00:00",
-        "source": "Space.com",
+        "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia",
+        "publishedAt": "2026-12-22T05:05:00+00:00",
+        "source": "NASA",
         "topicId": "international-space",
         "topicName": "International Space",
         "bulletinRole": "lead"
@@ -543,6 +543,15 @@
         "bulletinRole": "lead"
       },
       {
+        "title": "NorthStar issues cash warning as Canadian defence orders stop",
+        "url": "https://spaceq.ca/northstar-canadian-defence-orders-stop",
+        "publishedAt": "2026-12-21T23:42:03+00:00",
+        "source": "SpaceQ",
+        "topicId": "canadian-space",
+        "topicName": "Canadian Space",
+        "bulletinRole": "noteworthy"
+      },
+      {
         "title": "On stage in 2026: what Canada’s space industry wanted",
         "url": "https://spaceq.ca/canadas-space-industry-2026-on-stage",
         "publishedAt": "2026-12-21T17:03:42+00:00",
@@ -552,19 +561,10 @@
         "bulletinRole": "noteworthy"
       },
       {
-        "title": "In Defence of Canada briefing: Beware “spaceportopia”",
-        "url": "https://spaceq.ca/in-defence-of-canada-beware-spaceportopia",
-        "publishedAt": "2026-12-21T12:19:00+00:00",
-        "source": "SpaceQ",
-        "topicId": "canadian-space",
-        "topicName": "Canadian Space",
-        "bulletinRole": "noteworthy"
-      },
-      {
-        "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
-        "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande",
-        "publishedAt": "2026-12-21T23:43:48+00:00",
-        "source": "NASA",
+        "title": "NASA working to fix faulty cooling unit on the International Space Station",
+        "url": "https://www.space.com/space-exploration/international-space-station/nasa-working-to-fix-faulty-cooling-unit-on-the-international-space-station",
+        "publishedAt": "2026-12-22T02:49:33+00:00",
+        "source": "Space.com",
         "topicId": "international-space",
         "topicName": "International Space",
         "bulletinRole": "noteworthy"
@@ -682,7 +682,7 @@
     }
   ],
   "warnings": [
-    "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
+    "Ottawa Citizen Defence Watch: 403 Client Error: Forbidden for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
     "The Robot Report: 403 Client Error: Forbidden for url: https://www.therobotreport.com/feed/",
     "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
     "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
