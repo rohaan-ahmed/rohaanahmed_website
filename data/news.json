@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-22T12:00:36+00:00",
+  "generatedAt": "2026-12-22T13:01:03+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-22T12:00:36+00:00",
+      "updatedAt": "2026-12-22T13:01:03+00:00",
       "stories": [
         {
           "title": "SpaceX will try to recover Starship upper stage today, wrapping up epic double-catch Flight 16: Watch it live",
@@ -101,8 +101,14 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-22T12:00:36+00:00",
+      "updatedAt": "2026-12-22T13:01:03+00:00",
       "stories": [
+        {
+          "title": "Telesat GEO lenders seek a 22.5 per cent stake and Lightspeed",
+          "url": "https://spaceq.ca/telesat-geo-lenders-lightspeed-stake-offers",
+          "publishedAt": "2026-12-22T12:01:00+00:00",
+          "source": "SpaceQ"
+        },
         {
           "title": "SpaceX catches its first V3 booster on Starship Flight 16",
           "url": "https://spaceq.ca/starship-flight-16-first-v3-booster-catch",
@@ -158,12 +164,6 @@
           "source": "SpaceQ"
         },
         {
-          "title": "Axiom Space tests post-quantum cryptography on Kepler satellites",
-          "url": "https://spaceq.ca/axiom-space-post-quantum-cryptography-kepler",
-          "publishedAt": "2026-12-18T19:41:28+00:00",
-          "source": "SpaceQ"
-        },
-        {
           "title": "Statement by Alexander MacDonald, President of the Canadian Space Agency, at the Intermediate ESA Council Meeting at Ministerial Level 2026 (IMM26)",
           "url": "https://www.canada.ca/en/space-agency/news/2026/12/statement-by-alexander-macdonald-president-of-the-canadian-space-agency-at-the-intermediate-esa-council-meeting-at-ministerial-level-2026-imm26.html",
           "publishedAt": "2026-12-15T15:40:17+00:00",
@@ -180,7 +180,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-22T12:00:36+00:00",
+      "updatedAt": "2026-12-22T13:01:03+00:00",
       "stories": [
         {
           "title": "Canadian Armed Forces Highlight 2026 Northern and Arctic Operations",
@@ -247,7 +247,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-22T12:00:36+00:00",
+      "updatedAt": "2026-12-22T13:01:03+00:00",
       "stories": [
         {
           "title": "Cyber operations take a higher-profile role as Pentagon pursues bigger outcomes: 2026 in review",
@@ -344,7 +344,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-22T12:00:36+00:00",
+      "updatedAt": "2026-12-22T13:01:03+00:00",
       "stories": [
         {
           "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
@@ -441,7 +441,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-22T12:00:36+00:00",
+      "updatedAt": "2026-12-22T13:01:03+00:00",
       "stories": [
         {
           "title": "Video Friday: All Terrain Quadruped Rocks Arms",
@@ -477,7 +477,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-22T12:00:36+00:00",
+    "updatedAt": "2026-12-22T13:01:03+00:00",
     "stories": [
       {
         "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
@@ -498,9 +498,9 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "SpaceX catches its first V3 booster on Starship Flight 16",
-        "url": "https://spaceq.ca/starship-flight-16-first-v3-booster-catch",
-        "publishedAt": "2026-12-22T05:40:20+00:00",
+        "title": "Telesat GEO lenders seek a 22.5 per cent stake and Lightspeed",
+        "url": "https://spaceq.ca/telesat-geo-lenders-lightspeed-stake-offers",
+        "publishedAt": "2026-12-22T12:01:00+00:00",
         "source": "SpaceQ",
         "topicId": "canadian-space",
         "topicName": "Canadian Space",
@@ -543,6 +543,15 @@
         "bulletinRole": "lead"
       },
       {
+        "title": "SpaceX catches its first V3 booster on Starship Flight 16",
+        "url": "https://spaceq.ca/starship-flight-16-first-v3-booster-catch",
+        "publishedAt": "2026-12-22T05:40:20+00:00",
+        "source": "SpaceQ",
+        "topicId": "canadian-space",
+        "topicName": "Canadian Space",
+        "bulletinRole": "noteworthy"
+      },
+      {
         "title": "NorthStar issues cash warning as Canadian defence orders stop",
         "url": "https://spaceq.ca/northstar-canadian-defence-orders-stop",
         "publishedAt": "2026-12-21T23:42:03+00:00",
@@ -558,15 +567,6 @@
         "source": "SpaceQ",
         "topicId": "canadian-space",
         "topicName": "Canadian Space",
-        "bulletinRole": "noteworthy"
-      },
-      {
-        "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
-        "url": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia",
-        "publishedAt": "2026-12-22T05:05:00+00:00",
-        "source": "NASA",
-        "topicId": "international-space",
-        "topicName": "International Space",
         "bulletinRole": "noteworthy"
       }
     ]

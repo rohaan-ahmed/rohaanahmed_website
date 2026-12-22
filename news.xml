@@ -5,16 +5,16 @@
     <link>https://rohaanahmed.com/news.html</link>
     <description>An automatically curated news feed built around my areas of interest</description>
     <language>en-ca</language>
-    <lastBuildDate>Tue, 22 Dec 2026 12:00:36 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:01:03 +0000</lastBuildDate>
     <atom:link href="https://rohaanahmed.com/news.xml" rel="self" type="application/rss+xml" />
     <item>
-      <guid isPermaLink="false">4279babf58d72e88cebe6e07e77f53a3120aa6107737bd4ab2eb7bab12effc75</guid>
+      <guid isPermaLink="false">2f7eea763cdfe9275df2e836dacf86bfc6f2cd3e7d15119106669d00a1ff1945</guid>
       <title>International Space (15 stories)</title>
       <link>https://rohaanahmed.com/news.html#topic-international-space</link>
-      <pubDate>Tue, 22 Dec 2026 12:00:36 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 13:01:03 +0000</pubDate>
       <category>International Space</category>
       <description>Topic: International Space
-Updated: 2026-12-22T12:00:36+00:00
+Updated: 2026-12-22T13:01:03+00:00
 Stories: 15</description>
       <ra:topicId>international-space</ra:topicId>
       <ra:topicName>International Space</ra:topicName>
@@ -48,7 +48,6 @@ Headline: SpaceX will try to recover Starship upper stage today, wrapping up epi
       <guid isPermaLink="false">733d0db5912a9a74410b35572bb745ec986fdfdf4f9b2f21c4671a25c9b9f7b4</guid>
       <pubDate>Tue, 22 Dec 2026 05:05:00 +0000</pubDate>
       <category>International Space</category>
-      <category>Bulletin</category>
       <source url="https://www.nasa.gov/">NASA</source>
       <description>Topic: International Space
 Source: NASA
@@ -58,7 +57,6 @@ Headline: APOD: 2026 December 22 – Stars Dance and Sing with Gaia</description
       <ra:topicName>International Space</ra:topicName>
       <ra:topicPosition>1</ra:topicPosition>
       <ra:storyPosition>2</ra:storyPosition>
-      <ra:bulletinPosition>10</ra:bulletinPosition>
       <ra:publishedAt>2026-12-22T05:05:00+00:00</ra:publishedAt>
       <ra:sourceName>NASA</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -311,18 +309,39 @@ Headline: The Space Industry’s Next Giant Leap Starts at Purdue</description>
       <ra:kind>story</ra:kind>
     </item>
     <item>
-      <guid isPermaLink="false">06b03923e718ddfd2f184d659875c6faf8a1d25ad6342eae6cd641cf10a703ca</guid>
+      <guid isPermaLink="false">936952adc21613190271fe578e129109bb0b8f91e377dcfbf92dff74eb014fa8</guid>
       <title>Canadian Space (12 stories)</title>
       <link>https://rohaanahmed.com/news.html#topic-canadian-space</link>
-      <pubDate>Tue, 22 Dec 2026 12:00:36 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 13:01:03 +0000</pubDate>
       <category>Canadian Space</category>
       <description>Topic: Canadian Space
-Updated: 2026-12-22T12:00:36+00:00
+Updated: 2026-12-22T13:01:03+00:00
 Stories: 12</description>
       <ra:topicId>canadian-space</ra:topicId>
       <ra:topicName>Canadian Space</ra:topicName>
       <ra:topicPosition>2</ra:topicPosition>
       <ra:kind>topic</ra:kind>
+    </item>
+    <item>
+      <title>Telesat GEO lenders seek a 22.5 per cent stake and Lightspeed</title>
+      <link>https://spaceq.ca/telesat-geo-lenders-lightspeed-stake-offers</link>
+      <guid isPermaLink="false">7f7b4c8fc4ffceac7e2382b9934e7b7f007cfb4a4f7a46679d7db6d9efd620e4</guid>
+      <pubDate>Tue, 22 Dec 2026 12:01:00 +0000</pubDate>
+      <category>Canadian Space</category>
+      <category>Bulletin</category>
+      <source url="https://spaceq.ca/">SpaceQ</source>
+      <description>Topic: Canadian Space
+Source: SpaceQ
+Published: 2026-12-22T12:01:00+00:00
+Headline: Telesat GEO lenders seek a 22.5 per cent stake and Lightspeed</description>
+      <ra:topicId>canadian-space</ra:topicId>
+      <ra:topicName>Canadian Space</ra:topicName>
+      <ra:topicPosition>2</ra:topicPosition>
+      <ra:storyPosition>1</ra:storyPosition>
+      <ra:bulletinPosition>3</ra:bulletinPosition>
+      <ra:publishedAt>2026-12-22T12:01:00+00:00</ra:publishedAt>
+      <ra:sourceName>SpaceQ</ra:sourceName>
+      <ra:kind>story</ra:kind>
     </item>
     <item>
       <title>SpaceX catches its first V3 booster on Starship Flight 16</title>
@@ -339,8 +358,8 @@ Headline: SpaceX catches its first V3 booster on Starship Flight 16</description
       <ra:topicId>canadian-space</ra:topicId>
       <ra:topicName>Canadian Space</ra:topicName>
       <ra:topicPosition>2</ra:topicPosition>
-      <ra:storyPosition>1</ra:storyPosition>
-      <ra:bulletinPosition>3</ra:bulletinPosition>
+      <ra:storyPosition>2</ra:storyPosition>
+      <ra:bulletinPosition>8</ra:bulletinPosition>
       <ra:publishedAt>2026-12-22T05:40:20+00:00</ra:publishedAt>
       <ra:sourceName>SpaceQ</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -360,8 +379,8 @@ Headline: NorthStar issues cash warning as Canadian defence orders stop</descrip
       <ra:topicId>canadian-space</ra:topicId>
       <ra:topicName>Canadian Space</ra:topicName>
       <ra:topicPosition>2</ra:topicPosition>
-      <ra:storyPosition>2</ra:storyPosition>
-      <ra:bulletinPosition>8</ra:bulletinPosition>
+      <ra:storyPosition>3</ra:storyPosition>
+      <ra:bulletinPosition>9</ra:bulletinPosition>
       <ra:publishedAt>2026-12-21T23:42:03+00:00</ra:publishedAt>
       <ra:sourceName>SpaceQ</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -381,8 +400,8 @@ Headline: On stage in 2026: what Canada’s space industry wanted</description>
       <ra:topicId>canadian-space</ra:topicId>
       <ra:topicName>Canadian Space</ra:topicName>
       <ra:topicPosition>2</ra:topicPosition>
-      <ra:storyPosition>3</ra:storyPosition>
-      <ra:bulletinPosition>9</ra:bulletinPosition>
+      <ra:storyPosition>4</ra:storyPosition>
+      <ra:bulletinPosition>10</ra:bulletinPosition>
       <ra:publishedAt>2026-12-21T17:03:42+00:00</ra:publishedAt>
       <ra:sourceName>SpaceQ</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -401,7 +420,7 @@ Headline: In Defence of Canada briefing: Beware “spaceportopia”</description
       <ra:topicId>canadian-space</ra:topicId>
       <ra:topicName>Canadian Space</ra:topicName>
       <ra:topicPosition>2</ra:topicPosition>
-      <ra:storyPosition>4</ra:storyPosition>
+      <ra:storyPosition>5</ra:storyPosition>
       <ra:publishedAt>2026-12-21T12:19:00+00:00</ra:publishedAt>
       <ra:sourceName>SpaceQ</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -420,7 +439,7 @@ Headline: Weekly ISS update: Canadarm2 and Dextre stow NICER telescope</descript
       <ra:topicId>canadian-space</ra:topicId>
       <ra:topicName>Canadian Space</ra:topicName>
       <ra:topicPosition>2</ra:topicPosition>
-      <ra:storyPosition>5</ra:storyPosition>
+      <ra:storyPosition>6</ra:storyPosition>
       <ra:publishedAt>2026-12-21T04:28:42+00:00</ra:publishedAt>
       <ra:sourceName>SpaceQ</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -439,7 +458,7 @@ Headline: Telesat surges as the Canadian Space Index rises 7.2 per cent</descrip
       <ra:topicId>canadian-space</ra:topicId>
       <ra:topicName>Canadian Space</ra:topicName>
       <ra:topicPosition>2</ra:topicPosition>
-      <ra:storyPosition>6</ra:storyPosition>
+      <ra:storyPosition>7</ra:storyPosition>
       <ra:publishedAt>2026-12-19T17:20:26+00:00</ra:publishedAt>
       <ra:sourceName>SpaceQ</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -458,7 +477,7 @@ Headline: Canadian space sovereignty became policy in 2026</description>
       <ra:topicId>canadian-space</ra:topicId>
       <ra:topicName>Canadian Space</ra:topicName>
       <ra:topicPosition>2</ra:topicPosition>
-      <ra:storyPosition>7</ra:storyPosition>
+      <ra:storyPosition>8</ra:storyPosition>
       <ra:publishedAt>2026-12-18T23:06:25+00:00</ra:publishedAt>
       <ra:sourceName>SpaceQ</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -477,7 +496,7 @@ Headline: Canadian Lunar Symposium opens call for abstracts for May 2027</descri
       <ra:topicId>canadian-space</ra:topicId>
       <ra:topicName>Canadian Space</ra:topicName>
       <ra:topicPosition>2</ra:topicPosition>
-      <ra:storyPosition>8</ra:storyPosition>
+      <ra:storyPosition>9</ra:storyPosition>
       <ra:publishedAt>2026-12-18T21:06:30+00:00</ra:publishedAt>
       <ra:sourceName>SpaceQ</ra:sourceName>
       <ra:kind>story</ra:kind>
@@ -496,27 +515,8 @@ Headline: NorthStar DARPA program ends with U.S. sales pipeline</description>
       <ra:topicId>canadian-space</ra:topicId>
       <ra:topicName>Canadian Space</ra:topicName>
       <ra:topicPosition>2</ra:topicPosition>
-      <ra:storyPosition>9</ra:storyPosition>
-      <ra:publishedAt>2026-12-18T20:44:37+00:00</ra:publishedAt>
-      <ra:sourceName>SpaceQ</ra:sourceName>
-      <ra:kind>story</ra:kind>
-    </item>
-    <item>
-      <title>Axiom Space tests post-quantum cryptography on Kepler satellites</title>
-      <link>https://spaceq.ca/axiom-space-post-quantum-cryptography-kepler</link>
-      <guid isPermaLink="false">08ca9844ca85c3bfe486cacb686ad8a323bd738a3dd01a889a9263ea5a391413</guid>
-      <pubDate>Fri, 18 Dec 2026 19:41:28 +0000</pubDate>
-      <category>Canadian Space</category>
-      <source url="https://spaceq.ca/">SpaceQ</source>
-      <description>Topic: Canadian Space
-Source: SpaceQ
-Published: 2026-12-18T19:41:28+00:00
-Headline: Axiom Space tests post-quantum cryptography on Kepler satellites</description>
-      <ra:topicId>canadian-space</ra:topicId>
-      <ra:topicName>Canadian Space</ra:topicName>
-      <ra:topicPosition>2</ra:topicPosition>
       <ra:storyPosition>10</ra:storyPosition>
-      <ra:publishedAt>2026-12-18T19:41:28+00:00</ra:publishedAt>
+      <ra:publishedAt>2026-12-18T20:44:37+00:00</ra:publishedAt>
       <ra:sourceName>SpaceQ</ra:sourceName>
       <ra:kind>story</ra:kind>
     </item>
@@ -559,13 +559,13 @@ Headline: Alberta students from Elk Point to talk live with Canadian astronaut J
       <ra:kind>story</ra:kind>
     </item>
     <item>
-      <guid isPermaLink="false">9994452b4bd7529097ec0c73b081e107591c916a8bff64485551b5c8d5c796e8</guid>
+      <guid isPermaLink="false">1a4edf1819b6dcc1609719620fedd9b3369567f566b87cd06484e4a85476913e</guid>
       <title>Canadian Defence (10 stories)</title>
       <link>https://rohaanahmed.com/news.html#topic-canadian-defence</link>
-      <pubDate>Tue, 22 Dec 2026 12:00:36 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 13:01:03 +0000</pubDate>
       <category>Canadian Defence</category>
       <description>Topic: Canadian Defence
-Updated: 2026-12-22T12:00:36+00:00
+Updated: 2026-12-22T13:01:03+00:00
 Stories: 10</description>
       <ra:topicId>canadian-defence</ra:topicId>
       <ra:topicName>Canadian Defence</ra:topicName>
@@ -765,13 +765,13 @@ Headline: Government of Canada announces first-ever Defence Critical Minerals Fr
       <ra:kind>story</ra:kind>
     </item>
     <item>
-      <guid isPermaLink="false">d2fb0bff8cecf095269c169568abcfd9ea3b1be33c067138bb341f2b2fecb564</guid>
+      <guid isPermaLink="false">b7e9745474b984b1ca4ef28255419ff427f059859867a54550510baf03eab394</guid>
       <title>International Defence Technology (15 stories)</title>
       <link>https://rohaanahmed.com/news.html#topic-international-defence-technology</link>
-      <pubDate>Tue, 22 Dec 2026 12:00:36 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 13:01:03 +0000</pubDate>
       <category>International Defence Technology</category>
       <description>Topic: International Defence Technology
-Updated: 2026-12-22T12:00:36+00:00
+Updated: 2026-12-22T13:01:03+00:00
 Stories: 15</description>
       <ra:topicId>international-defence-technology</ra:topicId>
       <ra:topicName>International Defence Technology</ra:topicName>
@@ -1066,13 +1066,13 @@ Headline: Sempulse prototyping AI triage device following DIU, Army prize challe
       <ra:kind>story</ra:kind>
     </item>
     <item>
-      <guid isPermaLink="false">69b78cfbcf68d0a4626ea0c9125c6b779085711993c5922867731d643e6cec50</guid>
+      <guid isPermaLink="false">028cdd58655aabc28ef1e4902e638341d9317e46c05650c8d2ee3c607efc41de</guid>
       <title>Artificial Intelligence (15 stories)</title>
       <link>https://rohaanahmed.com/news.html#topic-artificial-intelligence</link>
-      <pubDate>Tue, 22 Dec 2026 12:00:36 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 13:01:03 +0000</pubDate>
       <category>Artificial Intelligence</category>
       <description>Topic: Artificial Intelligence
-Updated: 2026-12-22T12:00:36+00:00
+Updated: 2026-12-22T13:01:03+00:00
 Stories: 15</description>
       <ra:topicId>artificial-intelligence</ra:topicId>
       <ra:topicName>Artificial Intelligence</ra:topicName>
@@ -1369,13 +1369,13 @@ Headline: Google’s Lyria 4 makes AI music editable</description>
       <ra:kind>story</ra:kind>
     </item>
     <item>
-      <guid isPermaLink="false">82ff180d3ecb14847285d7013f15a10c66e3aee9abdbba4dad13ca43211df30c</guid>
+      <guid isPermaLink="false">f2f0826d99935c8f11ea8c82c2938243898cff75f9a10b1686e4f6e6dbdb5196</guid>
       <title>Robotics (5 stories)</title>
       <link>https://rohaanahmed.com/news.html#topic-robotics</link>
-      <pubDate>Tue, 22 Dec 2026 12:00:36 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 13:01:03 +0000</pubDate>
       <category>Robotics</category>
       <description>Topic: Robotics
-Updated: 2026-12-22T12:00:36+00:00
+Updated: 2026-12-22T13:01:03+00:00
 Stories: 5</description>
       <ra:topicId>robotics</ra:topicId>
       <ra:topicName>Robotics</ra:topicName>
