@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-21T23:00:40+00:00",
+  "generatedAt": "2026-12-22T00:00:38+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-21T23:00:40+00:00",
+      "updatedAt": "2026-12-22T00:00:38+00:00",
       "stories": [
         {
           "title": "SpaceX launches Starship Flight 16 megarocket, catches giant booster in double landing attempt (video)",
@@ -101,8 +101,14 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-21T23:00:40+00:00",
+      "updatedAt": "2026-12-22T00:00:38+00:00",
       "stories": [
+        {
+          "title": "NorthStar issues cash warning as Canadian defence orders stop",
+          "url": "https://spaceq.ca/northstar-canadian-defence-orders-stop",
+          "publishedAt": "2026-12-21T23:42:03+00:00",
+          "source": "SpaceQ"
+        },
         {
           "title": "On stage in 2026: what Canada’s space industry wanted",
           "url": "https://spaceq.ca/canadas-space-industry-2026-on-stage",
@@ -158,12 +164,6 @@
           "source": "SpaceQ"
         },
         {
-          "title": "AI Compute Access Fund ties $700 million to computing in Canada",
-          "url": "https://spaceq.ca/ai-compute-access-fund-1-billion",
-          "publishedAt": "2026-12-17T12:26:00+00:00",
-          "source": "SpaceQ"
-        },
-        {
           "title": "Statement by Alexander MacDonald, President of the Canadian Space Agency, at the Intermediate ESA Council Meeting at Ministerial Level 2026 (IMM26)",
           "url": "https://www.canada.ca/en/space-agency/news/2026/12/statement-by-alexander-macdonald-president-of-the-canadian-space-agency-at-the-intermediate-esa-council-meeting-at-ministerial-level-2026-imm26.html",
           "publishedAt": "2026-12-15T15:40:17+00:00",
@@ -180,7 +180,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-21T23:00:40+00:00",
+      "updatedAt": "2026-12-22T00:00:38+00:00",
       "stories": [
         {
           "title": "Canadian Armed Forces Highlight 2026 Northern and Arctic Operations",
@@ -247,7 +247,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-21T23:00:40+00:00",
+      "updatedAt": "2026-12-22T00:00:38+00:00",
       "stories": [
         {
           "title": "Cyber operations take a higher-profile role as Pentagon pursues bigger outcomes: 2026 in review",
@@ -344,7 +344,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-21T23:00:40+00:00",
+      "updatedAt": "2026-12-22T00:00:38+00:00",
       "stories": [
         {
           "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
@@ -441,7 +441,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-21T23:00:40+00:00",
+      "updatedAt": "2026-12-22T00:00:38+00:00",
       "stories": [
         {
           "title": "Video Friday: All Terrain Quadruped Rocks Arms",
@@ -477,7 +477,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-21T23:00:40+00:00",
+    "updatedAt": "2026-12-22T00:00:38+00:00",
     "stories": [
       {
         "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
@@ -498,9 +498,9 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "On stage in 2026: what Canada’s space industry wanted",
-        "url": "https://spaceq.ca/canadas-space-industry-2026-on-stage",
-        "publishedAt": "2026-12-21T17:03:42+00:00",
+        "title": "NorthStar issues cash warning as Canadian defence orders stop",
+        "url": "https://spaceq.ca/northstar-canadian-defence-orders-stop",
+        "publishedAt": "2026-12-21T23:42:03+00:00",
         "source": "SpaceQ",
         "topicId": "canadian-space",
         "topicName": "Canadian Space",
@@ -543,6 +543,15 @@
         "bulletinRole": "lead"
       },
       {
+        "title": "On stage in 2026: what Canada’s space industry wanted",
+        "url": "https://spaceq.ca/canadas-space-industry-2026-on-stage",
+        "publishedAt": "2026-12-21T17:03:42+00:00",
+        "source": "SpaceQ",
+        "topicId": "canadian-space",
+        "topicName": "Canadian Space",
+        "bulletinRole": "noteworthy"
+      },
+      {
         "title": "In Defence of Canada briefing: Beware “spaceportopia”",
         "url": "https://spaceq.ca/in-defence-of-canada-beware-spaceportopia",
         "publishedAt": "2026-12-21T12:19:00+00:00",
@@ -556,15 +565,6 @@
         "url": "https://www.defensenews.com/congress/2026/12/21/us-house-adopts-ban-on-prediction-markets-for-war-and-terrorism",
         "publishedAt": "2026-12-21T20:53:35+00:00",
         "source": "Defense News",
-        "topicId": "international-defence-technology",
-        "topicName": "International Defence Technology",
-        "bulletinRole": "noteworthy"
-      },
-      {
-        "title": "DARPA to map out U.S. military’s scattered, multi-tiered supply chain with AI",
-        "url": "https://defensescoop.com/2026/12/21/darpa-military-supply-chain-mapping-ai",
-        "publishedAt": "2026-12-21T22:19:29+00:00",
-        "source": "DefenseScoop",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
         "bulletinRole": "noteworthy"
