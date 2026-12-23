@@ -1,16 +1,22 @@
 {
-  "generatedAt": "2026-12-23T16:00:46+00:00",
+  "generatedAt": "2026-12-23T16:03:05+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-23T16:00:46+00:00",
+      "updatedAt": "2026-12-23T16:03:05+00:00",
       "stories": [
         {
           "title": "On this day in space! Dec. 23, 1672: The 2nd largest moon of Saturn, Rhea, is discovered by Italian astronomer Giovanni Cassini",
           "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-23-2026",
           "publishedAt": "2026-12-23T15:32:14+00:00",
           "source": "Space.com"
+        },
+        {
+          "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+          "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission",
+          "publishedAt": "2026-12-23T16:02:41+00:00",
+          "source": "NASA"
         },
         {
           "title": "Christmas in Low Earth Orbit",
@@ -61,12 +67,6 @@
           "source": "NASA"
         },
         {
-          "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
-          "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module",
-          "publishedAt": "2026-12-22T21:57:06+00:00",
-          "source": "NASA"
-        },
-        {
           "title": "Using space to fix the weather forecast with Rei Goffer",
           "url": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer",
           "publishedAt": "2026-12-17T18:31:12+00:00",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-23T16:00:46+00:00",
+      "updatedAt": "2026-12-23T16:03:05+00:00",
       "stories": [
         {
           "title": "Kutryk spacewalk to start repair of failed ISS cooling pump",
@@ -186,7 +186,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-23T16:00:46+00:00",
+      "updatedAt": "2026-12-23T16:03:05+00:00",
       "stories": [
         {
           "title": "Canadian Armed Forces Highlight 2026 Northern and Arctic Operations",
@@ -253,7 +253,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-23T16:00:46+00:00",
+      "updatedAt": "2026-12-23T16:03:05+00:00",
       "stories": [
         {
           "title": "Japan to fortify Iwo Jima with new military base",
@@ -350,7 +350,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-23T16:00:46+00:00",
+      "updatedAt": "2026-12-23T16:03:05+00:00",
       "stories": [
         {
           "title": "Independent Assessment of Anthropic's Agent Control and Monitoring Systems (4 hour read)",
@@ -447,7 +447,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-23T16:00:46+00:00",
+      "updatedAt": "2026-12-23T16:03:05+00:00",
       "stories": [
         {
           "title": "The Top 5 Robotics Stories of 2026",
@@ -489,7 +489,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-23T16:00:46+00:00",
+    "updatedAt": "2026-12-23T16:03:05+00:00",
     "stories": [
       {
         "title": "Independent Assessment of Anthropic's Agent Control and Monitoring Systems (4 hour read)",
@@ -573,9 +573,9 @@
         "bulletinRole": "noteworthy"
       },
       {
-        "title": "Christmas in Low Earth Orbit",
-        "url": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit",
-        "publishedAt": "2026-12-23T15:53:02+00:00",
+        "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+        "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission",
+        "publishedAt": "2026-12-23T16:02:41+00:00",
         "source": "NASA",
         "topicId": "international-space",
         "topicName": "International Space",
@@ -694,9 +694,9 @@
     }
   ],
   "warnings": [
+    "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
     "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
     "The Robot Report: 403 Client Error: Forbidden for url: https://www.therobotreport.com/feed/",
-    "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
     "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
   ]
 }
