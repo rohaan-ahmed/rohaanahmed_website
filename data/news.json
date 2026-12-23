@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-23T05:00:43+00:00",
+  "generatedAt": "2026-12-23T06:00:39+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-23T05:00:43+00:00",
+      "updatedAt": "2026-12-23T06:00:39+00:00",
       "stories": [
         {
           "title": "Italian startup Space Industries maps growth plans for new factory",
@@ -17,6 +17,12 @@
           "url": "https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat",
           "publishedAt": "2026-12-22T15:00:00+00:00",
           "source": "SpaceNews"
+        },
+        {
+          "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7",
+          "publishedAt": "2026-12-23T05:05:00+00:00",
+          "source": "NASA"
         },
         {
           "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
@@ -61,12 +67,6 @@
           "source": "Space.com"
         },
         {
-          "title": "Space Out in the Large Magellanic Cloud",
-          "url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud",
-          "publishedAt": "2026-12-22T15:57:10+00:00",
-          "source": "NASA"
-        },
-        {
           "title": "Using space to fix the weather forecast with Rei Goffer",
           "url": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer",
           "publishedAt": "2026-12-17T18:31:12+00:00",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-23T05:00:43+00:00",
+      "updatedAt": "2026-12-23T06:00:39+00:00",
       "stories": [
         {
           "title": "Canadian Space Agency in 2026: a year of resets",
@@ -180,7 +180,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-23T05:00:43+00:00",
+      "updatedAt": "2026-12-23T06:00:39+00:00",
       "stories": [
         {
           "title": "Canadian Armed Forces Highlight 2026 Northern and Arctic Operations",
@@ -247,7 +247,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-23T05:00:43+00:00",
+      "updatedAt": "2026-12-23T06:00:39+00:00",
       "stories": [
         {
           "title": "AI is everywhere, from Iran airstrikes to muddy fields: 2026 in review",
@@ -344,7 +344,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-23T05:00:43+00:00",
+      "updatedAt": "2026-12-23T06:00:39+00:00",
       "stories": [
         {
           "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
@@ -441,7 +441,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-23T05:00:43+00:00",
+      "updatedAt": "2026-12-23T06:00:39+00:00",
       "stories": [
         {
           "title": "Video Friday: All-Terrain Quadruped Rocks Arms",
@@ -477,7 +477,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-23T05:00:43+00:00",
+    "updatedAt": "2026-12-23T06:00:39+00:00",
     "stories": [
       {
         "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
@@ -552,21 +552,21 @@
         "bulletinRole": "noteworthy"
       },
       {
+        "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7",
+        "publishedAt": "2026-12-23T05:05:00+00:00",
+        "source": "NASA",
+        "topicId": "international-space",
+        "topicName": "International Space",
+        "bulletinRole": "noteworthy"
+      },
+      {
         "title": "Telesat GEO lenders seek a 22.5 per cent stake and Lightspeed",
         "url": "https://spaceq.ca/telesat-geo-lenders-lightspeed-stake-offers",
         "publishedAt": "2026-12-22T12:01:00+00:00",
         "source": "SpaceQ",
         "topicId": "canadian-space",
         "topicName": "Canadian Space",
-        "bulletinRole": "noteworthy"
-      },
-      {
-        "title": "The changing landscape of military space",
-        "url": "https://breakingdefense.com/2026/12/the-changing-landscape-of-military-space",
-        "publishedAt": "2026-12-22T19:24:18+00:00",
-        "source": "Breaking Defense",
-        "topicId": "international-defence-technology",
-        "topicName": "International Defence Technology",
         "bulletinRole": "noteworthy"
       }
     ]
