@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-23T22:00:39+00:00",
+  "generatedAt": "2026-12-23T23:00:39+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-23T22:00:39+00:00",
+      "updatedAt": "2026-12-23T23:00:39+00:00",
       "stories": [
         {
           "title": "'Avengers: Doomsday' mid-credits and post-credits scenes explained",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-23T22:00:39+00:00",
+      "updatedAt": "2026-12-23T23:00:39+00:00",
       "stories": [
         {
           "title": "MDA Space adopts a takeover defence, says no bid is pending",
@@ -186,7 +186,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-23T22:00:39+00:00",
+      "updatedAt": "2026-12-23T23:00:39+00:00",
       "stories": [
         {
           "title": "Canadian Armed Forces Highlight 2026 Northern and Arctic Operations",
@@ -253,8 +253,14 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-23T22:00:39+00:00",
+      "updatedAt": "2026-12-23T23:00:39+00:00",
       "stories": [
+        {
+          "title": "Ukraine takes out first Russian target with homegrown ballistic missile",
+          "url": "https://www.defensenews.com/global/europe/2026/12/23/ukraine-takes-out-first-russian-target-with-homegrown-ballistic-missile",
+          "publishedAt": "2026-12-23T22:54:56+00:00",
+          "source": "Defense News"
+        },
         {
           "title": "SpaceX admits to slowing Ukrainian Starshield speeds, citing contract violations",
           "url": "https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations",
@@ -266,6 +272,12 @@
           "url": "https://breakingdefense.com/2026/12/a-major-weapons-buildup-and-a-blue-wave-2026-in-review",
           "publishedAt": "2026-12-23T20:00:00+00:00",
           "source": "Breaking Defense"
+        },
+        {
+          "title": "New Air Force org aims to unify service-wide drone, robotics work",
+          "url": "https://defensescoop.com/2026/12/23/new-air-force-org-aims-to-unify-service-wide-drone-robotics-work",
+          "publishedAt": "2026-12-23T22:08:16+00:00",
+          "source": "DefenseScoop"
         },
         {
           "title": "SpaceX says it slowed Starlink in Ukraine, claims unauthorized drone use",
@@ -322,12 +334,6 @@
           "source": "Breaking Defense"
         },
         {
-          "title": "Greenland wants prosperity payoff from US and Danish military buildup",
-          "url": "https://www.defensenews.com/global/europe/2026/12/22/greenland-wants-prosperity-payoff-from-us-and-danish-military-buildup",
-          "publishedAt": "2026-12-22T18:00:00+00:00",
-          "source": "Defense News"
-        },
-        {
           "title": "Space Force mulls data integration effort worth billions",
           "url": "https://defensescoop.com/2026/12/22/space-force-mulls-data-integration-effort-worth-billions",
           "publishedAt": "2026-12-22T18:10:51+00:00",
@@ -338,20 +344,20 @@
           "url": "https://defensescoop.com/2026/12/22/army-autonomous-drone-tactical-resupply",
           "publishedAt": "2026-12-22T18:01:21+00:00",
           "source": "DefenseScoop"
-        },
-        {
-          "title": "DARPA to map out U.S. military’s scattered, multi-tiered supply chain with AI",
-          "url": "https://defensescoop.com/2026/12/21/darpa-military-supply-chain-mapping-ai",
-          "publishedAt": "2026-12-21T22:19:29+00:00",
-          "source": "DefenseScoop"
         }
       ]
     },
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-23T22:00:39+00:00",
+      "updatedAt": "2026-12-23T23:00:39+00:00",
       "stories": [
+        {
+          "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
+          "publishedAt": "2026-12-23T22:19:38+00:00",
+          "source": "TechCrunch AI"
+        },
         {
           "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
           "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
@@ -401,12 +407,6 @@
           "source": "TLDR AI"
         },
         {
-          "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-          "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month",
-          "publishedAt": "2026-12-22T21:13:30+00:00",
-          "source": "TechCrunch AI"
-        },
-        {
           "title": "Anthropic shares Claude’s biology discoveries",
           "url": "https://www.anthropic.com/conjectures",
           "publishedAt": "2026-12-18T10:00:00+00:00",
@@ -447,7 +447,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-23T22:00:39+00:00",
+      "updatedAt": "2026-12-23T23:00:39+00:00",
       "stories": [
         {
           "title": "The Top 5 Robotics Stories of 2026",
@@ -489,21 +489,21 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-23T22:00:39+00:00",
+    "updatedAt": "2026-12-23T23:00:39+00:00",
     "stories": [
       {
-        "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-        "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
-        "publishedAt": "2026-12-23T18:51:10+00:00",
+        "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+        "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
+        "publishedAt": "2026-12-23T22:19:38+00:00",
         "source": "TechCrunch AI",
         "topicId": "artificial-intelligence",
         "topicName": "Artificial Intelligence",
         "bulletinRole": "lead"
       },
       {
-        "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-        "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off",
-        "publishedAt": "2026-12-23T16:43:29+00:00",
+        "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+        "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
+        "publishedAt": "2026-12-23T18:51:10+00:00",
         "source": "TechCrunch AI",
         "topicId": "artificial-intelligence",
         "topicName": "Artificial Intelligence",
@@ -537,10 +537,10 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "SpaceX admits to slowing Ukrainian Starshield speeds, citing contract violations",
-        "url": "https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations",
-        "publishedAt": "2026-12-23T20:42:43+00:00",
-        "source": "Breaking Defense",
+        "title": "Ukraine takes out first Russian target with homegrown ballistic missile",
+        "url": "https://www.defensenews.com/global/europe/2026/12/23/ukraine-takes-out-first-russian-target-with-homegrown-ballistic-missile",
+        "publishedAt": "2026-12-23T22:54:56+00:00",
+        "source": "Defense News",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
         "bulletinRole": "lead"
@@ -694,9 +694,9 @@
     }
   ],
   "warnings": [
-    "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
+    "Ottawa Citizen Defence Watch: 403 Client Error: Forbidden for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
     "The Robot Report: 403 Client Error: Forbidden for url: https://www.therobotreport.com/feed/",
-    "Vanguard: <unknown>:662:33: not well-formed (invalid token)",
-    "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News"
+    "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
+    "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
   ]
 }
