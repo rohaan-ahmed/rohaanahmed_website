@@ -1,11 +1,17 @@
 {
-  "generatedAt": "2026-12-24T14:01:01+00:00",
+  "generatedAt": "2026-12-24T15:00:56+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-24T14:01:01+00:00",
+      "updatedAt": "2026-12-24T15:00:56+00:00",
       "stories": [
+        {
+          "title": "Emmy-winning puppeteer John Tartaglia on filming at the Kennedy Space Center for 'Fraggle Rock: A Holiday Gift' (video)",
+          "url": "https://www.space.com/entertainment/space-movies-shows/emmy-winning-puppeteer-john-tartaglia-on-filming-at-the-kennedy-space-center-for-fraggle-rock-a-holiday-gift-video",
+          "publishedAt": "2026-12-24T14:00:00+00:00",
+          "source": "Space.com"
+        },
         {
           "title": "On this day in space! Dec. 24, 1978: The Soviet Union's Venera 11 lands on Venus but took no pictures",
           "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-24-2026",
@@ -41,12 +47,6 @@
           "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars",
           "publishedAt": "2026-12-23T22:42:08+00:00",
           "source": "NASA"
-        },
-        {
-          "title": "'Avengers: Doomsday' mid-credits and post-credits scenes explained",
-          "url": "https://www.space.com/entertainment/space-movies-shows/avengers-doomsday-mid-credits-and-post-credits-scenes-explained",
-          "publishedAt": "2026-12-23T19:00:00+00:00",
-          "source": "Space.com"
         },
         {
           "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-24T14:01:01+00:00",
+      "updatedAt": "2026-12-24T15:00:56+00:00",
       "stories": [
         {
           "title": "Canadian space launch in 2026: DND backs rockets, spaceports",
@@ -174,19 +174,13 @@
           "url": "https://www.canada.ca/en/space-agency/news/2026/12/statement-by-alexander-macdonald-president-of-the-canadian-space-agency-at-the-intermediate-esa-council-meeting-at-ministerial-level-2026-imm26.html",
           "publishedAt": "2026-12-15T15:40:17+00:00",
           "source": "Canadian Space Agency"
-        },
-        {
-          "title": "Alberta students from Elk Point to talk live with Canadian astronaut Joshua Kutryk in space",
-          "url": "https://www.canada.ca/en/space-agency/news/2026/12/alberta-students-from-elk-point-to-talk-live-with-canadian-astronaut-joshua-kutryk-in-space.html",
-          "publishedAt": "2026-12-14T14:55:46+00:00",
-          "source": "Canadian Space Agency"
         }
       ]
     },
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-24T14:01:01+00:00",
+      "updatedAt": "2026-12-24T15:00:56+00:00",
       "stories": [
         {
           "title": "Canadian Armed Forces Highlight 2026 Northern and Arctic Operations",
@@ -253,8 +247,14 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-24T14:01:01+00:00",
+      "updatedAt": "2026-12-24T15:00:56+00:00",
       "stories": [
+        {
+          "title": "Breaking Defense’s 5 most-clicked stories: 2026 in review",
+          "url": "https://breakingdefense.com/2026/12/breaking-defenses-5-most-clicked-stories-2026-in-review",
+          "publishedAt": "2026-12-24T14:00:00+00:00",
+          "source": "Breaking Defense"
+        },
         {
           "title": "Italy flexes regulatory muscles in bid to keep tabs on local defense firms eyed for M&A",
           "url": "https://www.defensenews.com/global/europe/2026/12/24/italy-flexes-regulatory-muscles-in-bid-to-keep-tabs-on-local-defense-firms-eyed-for-ma",
@@ -328,12 +328,6 @@
           "source": "Breaking Defense"
         },
         {
-          "title": "AI is everywhere, from Iran airstrikes to muddy fields: 2026 in review",
-          "url": "https://breakingdefense.com/2026/12/ai-is-everywhere-from-iran-airstrikes-to-muddy-fields-2026-in-review",
-          "publishedAt": "2026-12-22T20:00:00+00:00",
-          "source": "Breaking Defense"
-        },
-        {
           "title": "Space Force mulls data integration effort worth billions",
           "url": "https://defensescoop.com/2026/12/22/space-force-mulls-data-integration-effort-worth-billions",
           "publishedAt": "2026-12-22T18:10:51+00:00",
@@ -350,8 +344,44 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-24T14:01:01+00:00",
+      "updatedAt": "2026-12-24T15:00:56+00:00",
       "stories": [
+        {
+          "title": "OpenAI's Animating Worlds (4 minute read)",
+          "url": "https://openai.com/index/animating-worlds",
+          "publishedAt": "2026-12-24T00:00:00+00:00",
+          "source": "TLDR AI"
+        },
+        {
+          "title": "Sound System Card (3 minute read)",
+          "url": "https://deploymentsafety.openai.com/sound",
+          "publishedAt": "2026-12-24T00:00:00+00:00",
+          "source": "TLDR AI"
+        },
+        {
+          "title": "Cohere and Aleph Alpha complete business combination, creating a global sovereign AI powerhouse (4 minute read)",
+          "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
+          "publishedAt": "2026-12-24T00:00:00+00:00",
+          "source": "TLDR AI"
+        },
+        {
+          "title": "Will Nvidia's Rubin accelerate the AI compute buildout? (21 minute read)",
+          "url": "https://epoch.ai/latest/nvidia-rubin-ai-compute-buildout",
+          "publishedAt": "2026-12-24T00:00:00+00:00",
+          "source": "TLDR AI"
+        },
+        {
+          "title": "Brake before reaching the cliff (14 minute read)",
+          "url": "https://blog.aifutures.org/p/brake-before-reaching-the-cliff",
+          "publishedAt": "2026-12-24T00:00:00+00:00",
+          "source": "TLDR AI"
+        },
+        {
+          "title": "Taming Reward Seeking in Inkling 2 (24 minute read)",
+          "url": "https://thinkingmachines.ai/blog/taming-reward-seeking",
+          "publishedAt": "2026-12-24T00:00:00+00:00",
+          "source": "TLDR AI"
+        },
         {
           "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
           "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
@@ -369,42 +399,6 @@
           "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats",
           "publishedAt": "2026-12-23T18:12:10+00:00",
           "source": "TechCrunch AI"
-        },
-        {
-          "title": "Independent Assessment of Anthropic's Agent Control and Monitoring Systems (4 hour read)",
-          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment",
-          "publishedAt": "2026-12-23T00:00:00+00:00",
-          "source": "TLDR AI"
-        },
-        {
-          "title": "China's Scrappy AI Industry Rewires for a World Without Nvidia Chips (9 minute read)",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/china-s-scrappy-ai-industry-rewires-for-a-world-without-nvidia-chips?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODAwNDg1NiwiZXhwIjoxNzk4NjA5NjU2LCJhcnRpY2xlSWQiOiJUUTVYSjJUOTZPU0cwMCIsImJjb25uZWN0SWQiOiIwOThFNzNDQTE5QTA0RDkxODEyQzQ4MjcwRDZERTI0QiJ9.TVaf4JpTOxowLfLw_0suZXl8bdoVUnervGZpa_sRPgI&amp%3Butm_source=tldrai",
-          "publishedAt": "2026-12-23T00:00:00+00:00",
-          "source": "TLDR AI"
-        },
-        {
-          "title": "Laptop-sized open models match frontier 11 months later (2 minute read)",
-          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-          "publishedAt": "2026-12-23T00:00:00+00:00",
-          "source": "TLDR AI"
-        },
-        {
-          "title": "A Language Model Built by Hand (14 minute read)",
-          "url": "https://www.vals.ai/research/hand-built-language-model",
-          "publishedAt": "2026-12-23T00:00:00+00:00",
-          "source": "TLDR AI"
-        },
-        {
-          "title": "INTELLECT-5-mini: Automating Pretraining Research (12 minute read)",
-          "url": "https://www.primeintellect.ai/pretraining",
-          "publishedAt": "2026-12-23T00:00:00+00:00",
-          "source": "TLDR AI"
-        },
-        {
-          "title": "How we got Gemini back to the frontier (6 minute read)",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
-          "publishedAt": "2026-12-23T00:00:00+00:00",
-          "source": "TLDR AI"
         },
         {
           "title": "Anthropic shares Claude’s biology discoveries",
@@ -447,8 +441,14 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-24T14:01:01+00:00",
+      "updatedAt": "2026-12-24T15:00:56+00:00",
       "stories": [
+        {
+          "title": "Humanoid Robots Take a Step Back From Legs",
+          "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+          "publishedAt": "2026-12-24T14:00:03+00:00",
+          "source": "IEEE Spectrum Robotics"
+        },
         {
           "title": "The Top 5 Robotics Stories of 2026",
           "url": "https://spectrum.ieee.org/top-robots-stories-2026",
@@ -489,22 +489,22 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-24T14:01:01+00:00",
+    "updatedAt": "2026-12-24T15:00:56+00:00",
     "stories": [
       {
-        "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-        "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
-        "publishedAt": "2026-12-23T22:19:38+00:00",
-        "source": "TechCrunch AI",
+        "title": "OpenAI's Animating Worlds (4 minute read)",
+        "url": "https://openai.com/index/animating-worlds",
+        "publishedAt": "2026-12-24T00:00:00+00:00",
+        "source": "TLDR AI",
         "topicId": "artificial-intelligence",
         "topicName": "Artificial Intelligence",
         "bulletinRole": "lead"
       },
       {
-        "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-        "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
-        "publishedAt": "2026-12-23T18:51:10+00:00",
-        "source": "TechCrunch AI",
+        "title": "Sound System Card (3 minute read)",
+        "url": "https://deploymentsafety.openai.com/sound",
+        "publishedAt": "2026-12-24T00:00:00+00:00",
+        "source": "TLDR AI",
         "topicId": "artificial-intelligence",
         "topicName": "Artificial Intelligence",
         "bulletinRole": "lead"
@@ -519,9 +519,9 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "On this day in space! Dec. 24, 1978: The Soviet Union's Venera 11 lands on Venus but took no pictures",
-        "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-24-2026",
-        "publishedAt": "2026-12-24T13:21:05+00:00",
+        "title": "Emmy-winning puppeteer John Tartaglia on filming at the Kennedy Space Center for 'Fraggle Rock: A Holiday Gift' (video)",
+        "url": "https://www.space.com/entertainment/space-movies-shows/emmy-winning-puppeteer-john-tartaglia-on-filming-at-the-kennedy-space-center-for-fraggle-rock-a-holiday-gift-video",
+        "publishedAt": "2026-12-24T14:00:00+00:00",
         "source": "Space.com",
         "topicId": "international-space",
         "topicName": "International Space",
@@ -537,22 +537,40 @@
         "bulletinRole": "lead"
       },
       {
+        "title": "Breaking Defense’s 5 most-clicked stories: 2026 in review",
+        "url": "https://breakingdefense.com/2026/12/breaking-defenses-5-most-clicked-stories-2026-in-review",
+        "publishedAt": "2026-12-24T14:00:00+00:00",
+        "source": "Breaking Defense",
+        "topicId": "international-defence-technology",
+        "topicName": "International Defence Technology",
+        "bulletinRole": "lead"
+      },
+      {
+        "title": "Humanoid Robots Take a Step Back From Legs",
+        "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+        "publishedAt": "2026-12-24T14:00:03+00:00",
+        "source": "IEEE Spectrum Robotics",
+        "topicId": "robotics",
+        "topicName": "Robotics",
+        "bulletinRole": "lead"
+      },
+      {
         "title": "Italy flexes regulatory muscles in bid to keep tabs on local defense firms eyed for M&A",
         "url": "https://www.defensenews.com/global/europe/2026/12/24/italy-flexes-regulatory-muscles-in-bid-to-keep-tabs-on-local-defense-firms-eyed-for-ma",
         "publishedAt": "2026-12-24T11:53:30+00:00",
         "source": "Defense News",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
-        "bulletinRole": "lead"
+        "bulletinRole": "noteworthy"
       },
       {
-        "title": "The Top 5 Robotics Stories of 2026",
-        "url": "https://spectrum.ieee.org/top-robots-stories-2026",
-        "publishedAt": "2026-12-23T15:00:02+00:00",
-        "source": "IEEE Spectrum Robotics",
-        "topicId": "robotics",
-        "topicName": "Robotics",
-        "bulletinRole": "lead"
+        "title": "On this day in space! Dec. 24, 1978: The Soviet Union's Venera 11 lands on Venus but took no pictures",
+        "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-24-2026",
+        "publishedAt": "2026-12-24T13:21:05+00:00",
+        "source": "Space.com",
+        "topicId": "international-space",
+        "topicName": "International Space",
+        "bulletinRole": "noteworthy"
       },
       {
         "title": "6 skywatching highlights that made 2026 unforgettable",
@@ -561,24 +579,6 @@
         "source": "Space.com",
         "topicId": "international-space",
         "topicName": "International Space",
-        "bulletinRole": "noteworthy"
-      },
-      {
-        "title": "Biggest supermoon of 2026 dazzles skywatchers as December's full Cold Moon lights up the night (photos)",
-        "url": "https://www.space.com/stargazing/biggest-supermoon-of-2026-dazzles-skywatchers-as-decembers-full-cold-moon-lights-up-the-night-photos",
-        "publishedAt": "2026-12-24T11:30:37+00:00",
-        "source": "Space.com",
-        "topicId": "international-space",
-        "topicName": "International Space",
-        "bulletinRole": "noteworthy"
-      },
-      {
-        "title": "MDA Space adopts a takeover defence, says no bid is pending",
-        "url": "https://spaceq.ca/mda-space-shareholder-rights-plan",
-        "publishedAt": "2026-12-23T21:32:07+00:00",
-        "source": "SpaceQ",
-        "topicId": "canadian-space",
-        "topicName": "Canadian Space",
         "bulletinRole": "noteworthy"
       }
     ]
@@ -694,9 +694,9 @@
     }
   ],
   "warnings": [
+    "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
     "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
     "The Robot Report: 403 Client Error: Forbidden for url: https://www.therobotreport.com/feed/",
-    "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
     "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
   ]
 }
