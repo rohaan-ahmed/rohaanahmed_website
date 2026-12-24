@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-24T12:00:39+00:00",
+  "generatedAt": "2026-12-24T13:00:43+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-24T12:00:39+00:00",
+      "updatedAt": "2026-12-24T13:00:43+00:00",
       "stories": [
         {
           "title": "Biggest supermoon of 2026 dazzles skywatchers as December's full Cold Moon lights up the night (photos)",
@@ -101,8 +101,14 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-24T12:00:39+00:00",
+      "updatedAt": "2026-12-24T13:00:43+00:00",
       "stories": [
+        {
+          "title": "Canadian space launch in 2026: DND backs rockets, spaceports",
+          "url": "https://spaceq.ca/canadian-space-launch-2026",
+          "publishedAt": "2026-12-24T12:02:00+00:00",
+          "source": "SpaceQ"
+        },
         {
           "title": "MDA Space adopts a takeover defence, says no bid is pending",
           "url": "https://spaceq.ca/mda-space-shareholder-rights-plan",
@@ -164,12 +170,6 @@
           "source": "SpaceQ"
         },
         {
-          "title": "In Defence of Canada briefing: Beware “spaceportopia”",
-          "url": "https://spaceq.ca/in-defence-of-canada-beware-spaceportopia",
-          "publishedAt": "2026-12-21T12:19:00+00:00",
-          "source": "SpaceQ"
-        },
-        {
           "title": "Statement by Alexander MacDonald, President of the Canadian Space Agency, at the Intermediate ESA Council Meeting at Ministerial Level 2026 (IMM26)",
           "url": "https://www.canada.ca/en/space-agency/news/2026/12/statement-by-alexander-macdonald-president-of-the-canadian-space-agency-at-the-intermediate-esa-council-meeting-at-ministerial-level-2026-imm26.html",
           "publishedAt": "2026-12-15T15:40:17+00:00",
@@ -186,7 +186,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-24T12:00:39+00:00",
+      "updatedAt": "2026-12-24T13:00:43+00:00",
       "stories": [
         {
           "title": "Canadian Armed Forces Highlight 2026 Northern and Arctic Operations",
@@ -253,7 +253,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-24T12:00:39+00:00",
+      "updatedAt": "2026-12-24T13:00:43+00:00",
       "stories": [
         {
           "title": "Italy flexes regulatory muscles in bid to keep tabs on local defense firms eyed for M&A",
@@ -350,7 +350,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-24T12:00:39+00:00",
+      "updatedAt": "2026-12-24T13:00:43+00:00",
       "stories": [
         {
           "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
@@ -447,7 +447,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-24T12:00:39+00:00",
+      "updatedAt": "2026-12-24T13:00:43+00:00",
       "stories": [
         {
           "title": "The Top 5 Robotics Stories of 2026",
@@ -489,7 +489,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-24T12:00:39+00:00",
+    "updatedAt": "2026-12-24T13:00:43+00:00",
     "stories": [
       {
         "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
@@ -510,9 +510,9 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "MDA Space adopts a takeover defence, says no bid is pending",
-        "url": "https://spaceq.ca/mda-space-shareholder-rights-plan",
-        "publishedAt": "2026-12-23T21:32:07+00:00",
+        "title": "Canadian space launch in 2026: DND backs rockets, spaceports",
+        "url": "https://spaceq.ca/canadian-space-launch-2026",
+        "publishedAt": "2026-12-24T12:02:00+00:00",
         "source": "SpaceQ",
         "topicId": "canadian-space",
         "topicName": "Canadian Space",
@@ -555,6 +555,15 @@
         "bulletinRole": "lead"
       },
       {
+        "title": "MDA Space adopts a takeover defence, says no bid is pending",
+        "url": "https://spaceq.ca/mda-space-shareholder-rights-plan",
+        "publishedAt": "2026-12-23T21:32:07+00:00",
+        "source": "SpaceQ",
+        "topicId": "canadian-space",
+        "topicName": "Canadian Space",
+        "bulletinRole": "noteworthy"
+      },
+      {
         "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
         "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere",
         "publishedAt": "2026-12-24T10:00:00+00:00",
@@ -570,15 +579,6 @@
         "source": "SpaceQ",
         "topicId": "canadian-space",
         "topicName": "Canadian Space",
-        "bulletinRole": "noteworthy"
-      },
-      {
-        "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
-        "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays",
-        "publishedAt": "2026-12-24T05:05:00+00:00",
-        "source": "NASA",
-        "topicId": "international-space",
-        "topicName": "International Space",
         "bulletinRole": "noteworthy"
       }
     ]
@@ -695,8 +695,8 @@
   ],
   "warnings": [
     "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
-    "The Robot Report: 403 Client Error: Forbidden for url: https://www.therobotreport.com/feed/",
     "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
+    "The Robot Report: 403 Client Error: Forbidden for url: https://www.therobotreport.com/feed/",
     "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
   ]
 }
