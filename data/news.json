@@ -1,11 +1,17 @@
 {
-  "generatedAt": "2026-12-24T10:00:43+00:00",
+  "generatedAt": "2026-12-24T11:00:42+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-24T10:00:43+00:00",
+      "updatedAt": "2026-12-24T11:00:42+00:00",
       "stories": [
+        {
+          "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+          "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere",
+          "publishedAt": "2026-12-24T10:00:00+00:00",
+          "source": "NASA"
+        },
         {
           "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
           "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays",
@@ -47,12 +53,6 @@
           "url": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet",
           "publishedAt": "2026-12-23T16:00:00+00:00",
           "source": "Space.com"
-        },
-        {
-          "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
-          "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission",
-          "publishedAt": "2026-12-23T16:02:41+00:00",
-          "source": "NASA"
         },
         {
           "title": "Italian startup Space Industries maps growth plans for new factory",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-24T10:00:43+00:00",
+      "updatedAt": "2026-12-24T11:00:42+00:00",
       "stories": [
         {
           "title": "MDA Space adopts a takeover defence, says no bid is pending",
@@ -186,7 +186,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-24T10:00:43+00:00",
+      "updatedAt": "2026-12-24T11:00:42+00:00",
       "stories": [
         {
           "title": "Canadian Armed Forces Highlight 2026 Northern and Arctic Operations",
@@ -253,7 +253,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-24T10:00:43+00:00",
+      "updatedAt": "2026-12-24T11:00:42+00:00",
       "stories": [
         {
           "title": "Ukraine takes out first Russian target with homegrown ballistic missile",
@@ -350,7 +350,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-24T10:00:43+00:00",
+      "updatedAt": "2026-12-24T11:00:42+00:00",
       "stories": [
         {
           "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
@@ -447,7 +447,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-24T10:00:43+00:00",
+      "updatedAt": "2026-12-24T11:00:42+00:00",
       "stories": [
         {
           "title": "The Top 5 Robotics Stories of 2026",
@@ -489,7 +489,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-24T10:00:43+00:00",
+    "updatedAt": "2026-12-24T11:00:42+00:00",
     "stories": [
       {
         "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
@@ -519,9 +519,9 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
-        "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays",
-        "publishedAt": "2026-12-24T05:05:00+00:00",
+        "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+        "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere",
+        "publishedAt": "2026-12-24T10:00:00+00:00",
         "source": "NASA",
         "topicId": "international-space",
         "topicName": "International Space",
@@ -564,18 +564,18 @@
         "bulletinRole": "noteworthy"
       },
       {
-        "title": "Kutryk spacewalk to start repair of failed ISS cooling pump",
-        "url": "https://spaceq.ca/kutryk-spacewalk-failed-iss-cooling-pump",
-        "publishedAt": "2026-12-23T14:44:08+00:00",
-        "source": "SpaceQ",
-        "topicId": "canadian-space",
-        "topicName": "Canadian Space",
+        "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays",
+        "publishedAt": "2026-12-24T05:05:00+00:00",
+        "source": "NASA",
+        "topicId": "international-space",
+        "topicName": "International Space",
         "bulletinRole": "noteworthy"
       },
       {
-        "title": "Vyoma joins DND space-tracking roster",
-        "url": "https://spaceq.ca/vyoma-dnd-space-tracking",
-        "publishedAt": "2026-12-23T12:36:00+00:00",
+        "title": "Kutryk spacewalk to start repair of failed ISS cooling pump",
+        "url": "https://spaceq.ca/kutryk-spacewalk-failed-iss-cooling-pump",
+        "publishedAt": "2026-12-23T14:44:08+00:00",
         "source": "SpaceQ",
         "topicId": "canadian-space",
         "topicName": "Canadian Space",
@@ -694,7 +694,7 @@
     }
   ],
   "warnings": [
-    "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
+    "Ottawa Citizen Defence Watch: 403 Client Error: Forbidden for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
     "The Robot Report: 403 Client Error: Forbidden for url: https://www.therobotreport.com/feed/",
     "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
     "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
