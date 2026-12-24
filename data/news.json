@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-24T17:00:37+00:00",
+  "generatedAt": "2026-12-24T18:00:41+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-24T17:00:37+00:00",
+      "updatedAt": "2026-12-24T18:00:41+00:00",
       "stories": [
         {
           "title": "My favorite 'Christmas Star' is back, but why is it flashing red and blue?",
@@ -101,8 +101,14 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-24T17:00:37+00:00",
+      "updatedAt": "2026-12-24T18:00:41+00:00",
       "stories": [
+        {
+          "title": "Player One Space raises $1M to help satellites avoid collisions",
+          "url": "https://spaceq.ca/player-one-space-planet-ventures-investment",
+          "publishedAt": "2026-12-24T17:01:31+00:00",
+          "source": "SpaceQ"
+        },
         {
           "title": "Canadian space launch in 2026: DND backs rockets, spaceports",
           "url": "https://spaceq.ca/canadian-space-launch-2026",
@@ -164,12 +170,6 @@
           "source": "SpaceQ"
         },
         {
-          "title": "On stage in 2026: what Canada’s space industry wanted",
-          "url": "https://spaceq.ca/canadas-space-industry-2026-on-stage",
-          "publishedAt": "2026-12-21T17:03:42+00:00",
-          "source": "SpaceQ"
-        },
-        {
           "title": "Statement by Alexander MacDonald, President of the Canadian Space Agency, at the Intermediate ESA Council Meeting at Ministerial Level 2026 (IMM26)",
           "url": "https://www.canada.ca/en/space-agency/news/2026/12/statement-by-alexander-macdonald-president-of-the-canadian-space-agency-at-the-intermediate-esa-council-meeting-at-ministerial-level-2026-imm26.html",
           "publishedAt": "2026-12-15T15:40:17+00:00",
@@ -180,7 +180,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-24T17:00:37+00:00",
+      "updatedAt": "2026-12-24T18:00:41+00:00",
       "stories": [
         {
           "title": "Canadian Armed Forces Highlight 2026 Northern and Arctic Operations",
@@ -235,20 +235,20 @@
           "url": "https://www.canada.ca/en/department-national-defence/news/2026/12/hmcs-ville-de-quebec-concludes-five-month-deployment-on-operation-reassurance.html",
           "publishedAt": "2026-12-15T14:46:02+00:00",
           "source": "National Defence"
-        },
-        {
-          "title": "Government of Canada announces first-ever Defence Critical Minerals Framework",
-          "url": "https://www.canada.ca/en/department-national-defence/news/2026/12/government-of-canada-announces-first-ever-defence-critical-minerals-framework.html",
-          "publishedAt": "2026-12-14T17:31:21+00:00",
-          "source": "National Defence"
         }
       ]
     },
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-24T17:00:37+00:00",
+      "updatedAt": "2026-12-24T18:00:41+00:00",
       "stories": [
+        {
+          "title": "Breaking Defense Europe’s 5 most-clicked stories: 2026 in review",
+          "url": "https://breakingdefense.com/2026/12/breaking-defense-europes-5-most-clicked-stories-2026-in-review",
+          "publishedAt": "2026-12-24T17:00:00+00:00",
+          "source": "Breaking Defense"
+        },
         {
           "title": "DoD cyber strategy seeks ‘new normal’ for integration of digital capabilities in campaign plans",
           "url": "https://breakingdefense.com/2026/12/dod-cyber-strategy-seeks-new-normal-for-integration-of-digital-capabilities-in-campaign-plans",
@@ -256,10 +256,10 @@
           "source": "Breaking Defense"
         },
         {
-          "title": "Breaking Defense’s 5 most-clicked stories: 2026 in review",
-          "url": "https://breakingdefense.com/2026/12/breaking-defenses-5-most-clicked-stories-2026-in-review",
-          "publishedAt": "2026-12-24T14:00:00+00:00",
-          "source": "Breaking Defense"
+          "title": "Pentagon unveils new cyber strategy that highlights AI threats and opportunities",
+          "url": "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth",
+          "publishedAt": "2026-12-24T17:30:05+00:00",
+          "source": "DefenseScoop"
         },
         {
           "title": "Italy flexes regulatory muscles in bid to keep tabs on local defense firms eyed for M&A",
@@ -332,19 +332,13 @@
           "url": "https://defensescoop.com/2026/12/22/space-force-mulls-data-integration-effort-worth-billions",
           "publishedAt": "2026-12-22T18:10:51+00:00",
           "source": "DefenseScoop"
-        },
-        {
-          "title": "Army eyeing new autonomous, runway-independent drones for tactical resupply missions",
-          "url": "https://defensescoop.com/2026/12/22/army-autonomous-drone-tactical-resupply",
-          "publishedAt": "2026-12-22T18:01:21+00:00",
-          "source": "DefenseScoop"
         }
       ]
     },
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-24T17:00:37+00:00",
+      "updatedAt": "2026-12-24T18:00:41+00:00",
       "stories": [
         {
           "title": "Why tech made us feel insane this year",
@@ -441,7 +435,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-24T17:00:37+00:00",
+      "updatedAt": "2026-12-24T18:00:41+00:00",
       "stories": [
         {
           "title": "Humanoid Robots Take a Step Back From Legs",
@@ -489,7 +483,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-24T17:00:37+00:00",
+    "updatedAt": "2026-12-24T18:00:41+00:00",
     "stories": [
       {
         "title": "Why tech made us feel insane this year",
@@ -510,9 +504,9 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "Canadian space launch in 2026: DND backs rockets, spaceports",
-        "url": "https://spaceq.ca/canadian-space-launch-2026",
-        "publishedAt": "2026-12-24T12:02:00+00:00",
+        "title": "Player One Space raises $1M to help satellites avoid collisions",
+        "url": "https://spaceq.ca/player-one-space-planet-ventures-investment",
+        "publishedAt": "2026-12-24T17:01:31+00:00",
         "source": "SpaceQ",
         "topicId": "canadian-space",
         "topicName": "Canadian Space",
@@ -537,9 +531,9 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "DoD cyber strategy seeks ‘new normal’ for integration of digital capabilities in campaign plans",
-        "url": "https://breakingdefense.com/2026/12/dod-cyber-strategy-seeks-new-normal-for-integration-of-digital-capabilities-in-campaign-plans",
-        "publishedAt": "2026-12-24T15:00:00+00:00",
+        "title": "Breaking Defense Europe’s 5 most-clicked stories: 2026 in review",
+        "url": "https://breakingdefense.com/2026/12/breaking-defense-europes-5-most-clicked-stories-2026-in-review",
+        "publishedAt": "2026-12-24T17:00:00+00:00",
         "source": "Breaking Defense",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
@@ -555,30 +549,30 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "Breaking Defense’s 5 most-clicked stories: 2026 in review",
-        "url": "https://breakingdefense.com/2026/12/breaking-defenses-5-most-clicked-stories-2026-in-review",
-        "publishedAt": "2026-12-24T14:00:00+00:00",
+        "title": "Canadian space launch in 2026: DND backs rockets, spaceports",
+        "url": "https://spaceq.ca/canadian-space-launch-2026",
+        "publishedAt": "2026-12-24T12:02:00+00:00",
+        "source": "SpaceQ",
+        "topicId": "canadian-space",
+        "topicName": "Canadian Space",
+        "bulletinRole": "noteworthy"
+      },
+      {
+        "title": "DoD cyber strategy seeks ‘new normal’ for integration of digital capabilities in campaign plans",
+        "url": "https://breakingdefense.com/2026/12/dod-cyber-strategy-seeks-new-normal-for-integration-of-digital-capabilities-in-campaign-plans",
+        "publishedAt": "2026-12-24T15:00:00+00:00",
         "source": "Breaking Defense",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
         "bulletinRole": "noteworthy"
       },
       {
-        "title": "Earth glows like Christmas lights | Space photo of the day for Dec. 24, 2026",
-        "url": "https://www.space.com/astronomy/earth/earth-glows-like-christmas-lights-space-photo-of-the-day-for-dec-24-2026",
-        "publishedAt": "2026-12-24T15:24:19+00:00",
-        "source": "Space.com",
-        "topicId": "international-space",
-        "topicName": "International Space",
-        "bulletinRole": "noteworthy"
-      },
-      {
-        "title": "Emmy-winning puppeteer John Tartaglia on filming at the Kennedy Space Center for 'Fraggle Rock: A Holiday Gift' (video)",
-        "url": "https://www.space.com/entertainment/space-movies-shows/emmy-winning-puppeteer-john-tartaglia-on-filming-at-the-kennedy-space-center-for-fraggle-rock-a-holiday-gift-video",
-        "publishedAt": "2026-12-24T14:00:00+00:00",
-        "source": "Space.com",
-        "topicId": "international-space",
-        "topicName": "International Space",
+        "title": "Pentagon unveils new cyber strategy that highlights AI threats and opportunities",
+        "url": "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth",
+        "publishedAt": "2026-12-24T17:30:05+00:00",
+        "source": "DefenseScoop",
+        "topicId": "international-defence-technology",
+        "topicName": "International Defence Technology",
         "bulletinRole": "noteworthy"
       }
     ]
@@ -696,7 +690,7 @@
   "warnings": [
     "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
     "The Robot Report: 403 Client Error: Forbidden for url: https://www.therobotreport.com/feed/",
-    "Vanguard: <unknown>:662:33: not well-formed (invalid token)",
-    "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News"
+    "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
+    "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
   ]
 }
