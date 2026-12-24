@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-24T00:00:40+00:00",
+  "generatedAt": "2026-12-24T01:00:59+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-24T00:00:40+00:00",
+      "updatedAt": "2026-12-24T01:00:59+00:00",
       "stories": [
         {
           "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-24T00:00:40+00:00",
+      "updatedAt": "2026-12-24T01:00:59+00:00",
       "stories": [
         {
           "title": "MDA Space adopts a takeover defence, says no bid is pending",
@@ -186,7 +186,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-24T00:00:40+00:00",
+      "updatedAt": "2026-12-24T01:00:59+00:00",
       "stories": [
         {
           "title": "Canadian Armed Forces Highlight 2026 Northern and Arctic Operations",
@@ -253,7 +253,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-24T00:00:40+00:00",
+      "updatedAt": "2026-12-24T01:00:59+00:00",
       "stories": [
         {
           "title": "Ukraine takes out first Russian target with homegrown ballistic missile",
@@ -350,7 +350,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-24T00:00:40+00:00",
+      "updatedAt": "2026-12-24T01:00:59+00:00",
       "stories": [
         {
           "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
@@ -447,7 +447,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-24T00:00:40+00:00",
+      "updatedAt": "2026-12-24T01:00:59+00:00",
       "stories": [
         {
           "title": "The Top 5 Robotics Stories of 2026",
@@ -489,7 +489,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-24T00:00:40+00:00",
+    "updatedAt": "2026-12-24T01:00:59+00:00",
     "stories": [
       {
         "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
@@ -694,9 +694,9 @@
     }
   ],
   "warnings": [
-    "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
-    "The Robot Report: 403 Client Error: Forbidden for url: https://www.therobotreport.com/feed/",
+    "Ottawa Citizen Defence Watch: 403 Client Error: Forbidden for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
     "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
+    "The Robot Report: 403 Client Error: Forbidden for url: https://www.therobotreport.com/feed/",
     "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
   ]
 }
