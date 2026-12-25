@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-25T00:00:55+00:00",
+  "generatedAt": "2026-12-25T00:39:07+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-25T00:00:55+00:00",
+      "updatedAt": "2026-12-25T00:39:07+00:00",
       "stories": [
         {
           "title": "Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwarted by stuck fluid line",
@@ -101,8 +101,14 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-25T00:00:55+00:00",
+      "updatedAt": "2026-12-25T00:39:07+00:00",
       "stories": [
+        {
+          "title": "Telesat’s lenders seek a 22.5% stake as the space index falls 1.4%",
+          "url": "https://spaceq.ca/the-weekly-close-december-24-2026",
+          "publishedAt": "2026-12-25T00:14:25+00:00",
+          "source": "SpaceQ"
+        },
         {
           "title": "Player One Space raises $1M to help satellites avoid collisions",
           "url": "https://spaceq.ca/player-one-space-planet-ventures-investment",
@@ -164,12 +170,6 @@
           "source": "SpaceQ"
         },
         {
-          "title": "NorthStar issues cash warning as Canadian defence orders stop",
-          "url": "https://spaceq.ca/northstar-canadian-defence-orders-stop",
-          "publishedAt": "2026-12-21T23:42:03+00:00",
-          "source": "SpaceQ"
-        },
-        {
           "title": "Statement by Alexander MacDonald, President of the Canadian Space Agency, at the Intermediate ESA Council Meeting at Ministerial Level 2026 (IMM26)",
           "url": "https://www.canada.ca/en/space-agency/news/2026/12/statement-by-alexander-macdonald-president-of-the-canadian-space-agency-at-the-intermediate-esa-council-meeting-at-ministerial-level-2026-imm26.html",
           "publishedAt": "2026-12-15T15:40:17+00:00",
@@ -180,7 +180,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-25T00:00:55+00:00",
+      "updatedAt": "2026-12-25T00:39:07+00:00",
       "stories": [
         {
           "title": "Canadian Armed Forces Highlight 2026 Northern and Arctic Operations",
@@ -241,7 +241,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-25T00:00:55+00:00",
+      "updatedAt": "2026-12-25T00:39:07+00:00",
       "stories": [
         {
           "title": "Five videos, and video programs, of note: 2026 in review",
@@ -338,7 +338,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-25T00:00:55+00:00",
+      "updatedAt": "2026-12-25T00:39:07+00:00",
       "stories": [
         {
           "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
@@ -435,7 +435,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-25T00:00:55+00:00",
+      "updatedAt": "2026-12-25T00:39:07+00:00",
       "stories": [
         {
           "title": "Humanoid Robots Take a Step Back From Legs",
@@ -483,7 +483,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-25T00:00:55+00:00",
+    "updatedAt": "2026-12-25T00:39:07+00:00",
     "stories": [
       {
         "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
@@ -504,9 +504,9 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "Player One Space raises $1M to help satellites avoid collisions",
-        "url": "https://spaceq.ca/player-one-space-planet-ventures-investment",
-        "publishedAt": "2026-12-24T17:01:31+00:00",
+        "title": "Telesat’s lenders seek a 22.5% stake as the space index falls 1.4%",
+        "url": "https://spaceq.ca/the-weekly-close-december-24-2026",
+        "publishedAt": "2026-12-25T00:14:25+00:00",
         "source": "SpaceQ",
         "topicId": "canadian-space",
         "topicName": "Canadian Space",
@@ -549,6 +549,15 @@
         "bulletinRole": "lead"
       },
       {
+        "title": "Player One Space raises $1M to help satellites avoid collisions",
+        "url": "https://spaceq.ca/player-one-space-planet-ventures-investment",
+        "publishedAt": "2026-12-24T17:01:31+00:00",
+        "source": "SpaceQ",
+        "topicId": "canadian-space",
+        "topicName": "Canadian Space",
+        "bulletinRole": "noteworthy"
+      },
+      {
         "title": "Canadian space launch in 2026: DND backs rockets, spaceports",
         "url": "https://spaceq.ca/canadian-space-launch-2026",
         "publishedAt": "2026-12-24T12:02:00+00:00",
@@ -562,15 +571,6 @@
         "url": "https://www.defensenews.com/pentagon/2026/12/24/hegseth-authorizes-more-military-flights-for-ice-deportations",
         "publishedAt": "2026-12-24T18:20:26+00:00",
         "source": "Defense News",
-        "topicId": "international-defence-technology",
-        "topicName": "International Defence Technology",
-        "bulletinRole": "noteworthy"
-      },
-      {
-        "title": "Breaking Defense Europe’s 5 most-clicked stories: 2026 in review",
-        "url": "https://breakingdefense.com/2026/12/breaking-defense-europes-5-most-clicked-stories-2026-in-review",
-        "publishedAt": "2026-12-24T17:00:00+00:00",
-        "source": "Breaking Defense",
         "topicId": "international-defence-technology",
         "topicName": "International Defence Technology",
         "bulletinRole": "noteworthy"
@@ -688,9 +688,9 @@
     }
   ],
   "warnings": [
-    "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
     "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
     "The Robot Report: 403 Client Error: Forbidden for url: https://www.therobotreport.com/feed/",
+    "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
     "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
   ]
 }
