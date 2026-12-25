@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-25T20:00:36+00:00",
+  "generatedAt": "2026-12-25T21:00:36+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-25T20:00:36+00:00",
+      "updatedAt": "2026-12-25T21:00:36+00:00",
       "stories": [
         {
           "title": "Scientists make Dune sandworms a reality for underground and undersea exploration",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-25T20:00:36+00:00",
+      "updatedAt": "2026-12-25T21:00:36+00:00",
       "stories": [
         {
           "title": "ISS pump repair stalls on a stuck clamp in Kutryk spacewalk",
@@ -174,7 +174,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-25T20:00:36+00:00",
+      "updatedAt": "2026-12-25T21:00:36+00:00",
       "stories": [
         {
           "title": "Canadian Armed Forces Highlight 2026 Northern and Arctic Operations",
@@ -223,7 +223,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-25T20:00:36+00:00",
+      "updatedAt": "2026-12-25T21:00:36+00:00",
       "stories": [
         {
           "title": "Five videos, and video programs, of note: 2026 in review",
@@ -320,7 +320,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-25T20:00:36+00:00",
+      "updatedAt": "2026-12-25T21:00:36+00:00",
       "stories": [
         {
           "title": "We decided to go with the 1.8T looped model for Grok 4.8 (1 minute read)",
@@ -417,8 +417,14 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-25T20:00:36+00:00",
+      "updatedAt": "2026-12-25T21:00:36+00:00",
       "stories": [
+        {
+          "title": "Video Friday: Happy Robot Holidays 2026!",
+          "url": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
+          "publishedAt": "2026-12-25T17:00:02+00:00",
+          "source": "IEEE Spectrum Robotics"
+        },
         {
           "title": "Humanoid Robots Take a Step Back From Legs",
           "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
@@ -448,18 +454,12 @@
           "url": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
           "publishedAt": "2026-12-16T15:00:02+00:00",
           "source": "IEEE Spectrum Robotics"
-        },
-        {
-          "title": "Will a cuter robot get physical AI into homes faster?",
-          "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster",
-          "publishedAt": "2026-12-15T20:28:45+00:00",
-          "source": "TechCrunch Robotics"
         }
       ]
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-25T20:00:36+00:00",
+    "updatedAt": "2026-12-25T21:00:36+00:00",
     "stories": [
       {
         "title": "We decided to go with the 1.8T looped model for Grok 4.8 (1 minute read)",
@@ -516,9 +516,9 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "Humanoid Robots Take a Step Back From Legs",
-        "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
-        "publishedAt": "2026-12-24T14:00:03+00:00",
+        "title": "Video Friday: Happy Robot Holidays 2026!",
+        "url": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
+        "publishedAt": "2026-12-25T17:00:02+00:00",
         "source": "IEEE Spectrum Robotics",
         "topicId": "robotics",
         "topicName": "Robotics",
@@ -664,7 +664,7 @@
     }
   ],
   "warnings": [
-    "Ottawa Citizen Defence Watch: 403 Client Error: Forbidden for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
+    "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
     "The Robot Report: 403 Client Error: Forbidden for url: https://www.therobotreport.com/feed/",
     "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
     "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
