@@ -1,11 +1,17 @@
 {
-  "generatedAt": "2026-12-25T15:00:39+00:00",
+  "generatedAt": "2026-12-25T16:00:37+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-25T15:00:39+00:00",
+      "updatedAt": "2026-12-25T16:00:37+00:00",
       "stories": [
+        {
+          "title": "Astronauts beam Christmas cheer to the people of Earth: 'I've spent Christmas away a lot before, but never away from the planet' (video)",
+          "url": "https://www.space.com/space-exploration/international-space-station/astronauts-beam-christmas-cheer-to-the-people-of-earth-ive-spent-christmas-away-a-lot-before-but-never-away-from-the-planet-video",
+          "publishedAt": "2026-12-25T15:53:27+00:00",
+          "source": "Space.com"
+        },
         {
           "title": "5 years of the James Webb Space Telescope! See 5 cosmic gifts NASA's flagship space telescope has given astronomers",
           "url": "https://www.space.com/astronomy/james-webb-space-telescope/5-years-of-the-james-webb-space-telescope-see-5-cosmic-gifts-nasas-flagship-space-telescope-has-given-astronomers",
@@ -28,12 +34,6 @@
           "title": "'A historic decision': Europe pushing for greater autonomy in space, less reliance on the US",
           "url": "https://www.space.com/space-exploration/a-historic-decision-europe-pushing-for-greater-autonomy-in-space-less-reliance-on-the-us",
           "publishedAt": "2026-12-24T19:00:00+00:00",
-          "source": "Space.com"
-        },
-        {
-          "title": "'What we're doing is truly revolutionary': Air-breathing, low-orbiting satellites could help solve space's sustainability crisis",
-          "url": "https://www.space.com/space-exploration/satellites/what-were-doing-is-truly-revolutionary-air-breathing-low-orbiting-satellites-could-help-solve-spaces-sustainability-crisis",
-          "publishedAt": "2026-12-24T18:00:00+00:00",
           "source": "Space.com"
         },
         {
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-25T15:00:39+00:00",
+      "updatedAt": "2026-12-25T16:00:37+00:00",
       "stories": [
         {
           "title": "ISS pump repair stalls on a stuck clamp in Kutryk spacewalk",
@@ -168,19 +168,13 @@
           "url": "https://spaceq.ca/telesat-geo-lenders-lightspeed-stake-offers",
           "publishedAt": "2026-12-22T12:01:00+00:00",
           "source": "SpaceQ"
-        },
-        {
-          "title": "Statement by Alexander MacDonald, President of the Canadian Space Agency, at the Intermediate ESA Council Meeting at Ministerial Level 2026 (IMM26)",
-          "url": "https://www.canada.ca/en/space-agency/news/2026/12/statement-by-alexander-macdonald-president-of-the-canadian-space-agency-at-the-intermediate-esa-council-meeting-at-ministerial-level-2026-imm26.html",
-          "publishedAt": "2026-12-15T15:40:17+00:00",
-          "source": "Canadian Space Agency"
         }
       ]
     },
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-25T15:00:39+00:00",
+      "updatedAt": "2026-12-25T16:00:37+00:00",
       "stories": [
         {
           "title": "Canadian Armed Forces Highlight 2026 Northern and Arctic Operations",
@@ -235,7 +229,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-25T15:00:39+00:00",
+      "updatedAt": "2026-12-25T16:00:37+00:00",
       "stories": [
         {
           "title": "Five videos, and video programs, of note: 2026 in review",
@@ -332,7 +326,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-25T15:00:39+00:00",
+      "updatedAt": "2026-12-25T16:00:37+00:00",
       "stories": [
         {
           "title": "We decided to go with the 1.8T looped model for Grok 4.8 (1 minute read)",
@@ -429,7 +423,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-25T15:00:39+00:00",
+      "updatedAt": "2026-12-25T16:00:37+00:00",
       "stories": [
         {
           "title": "Humanoid Robots Take a Step Back From Legs",
@@ -471,7 +465,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-25T15:00:39+00:00",
+    "updatedAt": "2026-12-25T16:00:37+00:00",
     "stories": [
       {
         "title": "We decided to go with the 1.8T looped model for Grok 4.8 (1 minute read)",
@@ -501,9 +495,9 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "5 years of the James Webb Space Telescope! See 5 cosmic gifts NASA's flagship space telescope has given astronomers",
-        "url": "https://www.space.com/astronomy/james-webb-space-telescope/5-years-of-the-james-webb-space-telescope-see-5-cosmic-gifts-nasas-flagship-space-telescope-has-given-astronomers",
-        "publishedAt": "2026-12-25T13:00:00+00:00",
+        "title": "Astronauts beam Christmas cheer to the people of Earth: 'I've spent Christmas away a lot before, but never away from the planet' (video)",
+        "url": "https://www.space.com/space-exploration/international-space-station/astronauts-beam-christmas-cheer-to-the-people-of-earth-ive-spent-christmas-away-a-lot-before-but-never-away-from-the-planet-video",
+        "publishedAt": "2026-12-25T15:53:27+00:00",
         "source": "Space.com",
         "topicId": "international-space",
         "topicName": "International Space",
@@ -537,6 +531,15 @@
         "bulletinRole": "lead"
       },
       {
+        "title": "5 years of the James Webb Space Telescope! See 5 cosmic gifts NASA's flagship space telescope has given astronomers",
+        "url": "https://www.space.com/astronomy/james-webb-space-telescope/5-years-of-the-james-webb-space-telescope-see-5-cosmic-gifts-nasas-flagship-space-telescope-has-given-astronomers",
+        "publishedAt": "2026-12-25T13:00:00+00:00",
+        "source": "Space.com",
+        "topicId": "international-space",
+        "topicName": "International Space",
+        "bulletinRole": "noteworthy"
+      },
+      {
         "title": "Telesat’s lenders seek a 22.5% stake as the space index falls 1.4%",
         "url": "https://spaceq.ca/the-weekly-close-december-24-2026",
         "publishedAt": "2026-12-25T00:14:25+00:00",
@@ -548,15 +551,6 @@
       {
         "title": "A Biologist on Collaborating with Anthropic on the Claude Conjectures (8 minute read)",
         "url": "https://nautil.us/a-biologist-on-collaborating-with-anthropic-on-the-claude-conjectures-1287909",
-        "publishedAt": "2026-12-25T00:00:00+00:00",
-        "source": "TLDR AI",
-        "topicId": "artificial-intelligence",
-        "topicName": "Artificial Intelligence",
-        "bulletinRole": "noteworthy"
-      },
-      {
-        "title": "Sandboxes Are the New Permission Model (10 minute read)",
-        "url": "https://www.dewanahmed.com/sandboxes-permission-model",
         "publishedAt": "2026-12-25T00:00:00+00:00",
         "source": "TLDR AI",
         "topicId": "artificial-intelligence",
@@ -676,7 +670,7 @@
     }
   ],
   "warnings": [
-    "Ottawa Citizen Defence Watch: 403 Client Error: Forbidden for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
+    "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
     "The Robot Report: 403 Client Error: Forbidden for url: https://www.therobotreport.com/feed/",
     "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
     "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
