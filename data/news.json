@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-25T08:00:54+00:00",
+  "generatedAt": "2026-12-25T09:00:38+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-25T08:00:54+00:00",
+      "updatedAt": "2026-12-25T09:00:38+00:00",
       "stories": [
         {
           "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-25T08:00:54+00:00",
+      "updatedAt": "2026-12-25T09:00:38+00:00",
       "stories": [
         {
           "title": "ISS pump repair stalls on a stuck clamp in Kutryk spacewalk",
@@ -180,7 +180,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-25T08:00:54+00:00",
+      "updatedAt": "2026-12-25T09:00:38+00:00",
       "stories": [
         {
           "title": "Canadian Armed Forces Highlight 2026 Northern and Arctic Operations",
@@ -241,7 +241,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-25T08:00:54+00:00",
+      "updatedAt": "2026-12-25T09:00:38+00:00",
       "stories": [
         {
           "title": "Five videos, and video programs, of note: 2026 in review",
@@ -338,7 +338,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-25T08:00:54+00:00",
+      "updatedAt": "2026-12-25T09:00:38+00:00",
       "stories": [
         {
           "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
@@ -435,7 +435,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-25T08:00:54+00:00",
+      "updatedAt": "2026-12-25T09:00:38+00:00",
       "stories": [
         {
           "title": "Humanoid Robots Take a Step Back From Legs",
@@ -472,18 +472,12 @@
           "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster",
           "publishedAt": "2026-12-15T20:28:45+00:00",
           "source": "TechCrunch Robotics"
-        },
-        {
-          "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
-          "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
-          "publishedAt": "2026-12-15T09:00:02+00:00",
-          "source": "IEEE Spectrum Robotics"
         }
       ]
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-25T08:00:54+00:00",
+    "updatedAt": "2026-12-25T09:00:38+00:00",
     "stories": [
       {
         "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
@@ -688,9 +682,9 @@
     }
   ],
   "warnings": [
-    "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
     "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
     "The Robot Report: 403 Client Error: Forbidden for url: https://www.therobotreport.com/feed/",
+    "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
     "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
   ]
 }
