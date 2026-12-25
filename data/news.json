@@ -1,11 +1,17 @@
 {
-  "generatedAt": "2026-12-25T05:00:50+00:00",
+  "generatedAt": "2026-12-25T06:00:37+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-25T05:00:50+00:00",
+      "updatedAt": "2026-12-25T06:00:37+00:00",
       "stories": [
+        {
+          "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel",
+          "publishedAt": "2026-12-25T05:05:00+00:00",
+          "source": "NASA"
+        },
         {
           "title": "Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwarted by stuck fluid line",
           "url": "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line",
@@ -46,12 +52,6 @@
           "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
           "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars",
           "publishedAt": "2026-12-23T22:42:08+00:00",
-          "source": "NASA"
-        },
-        {
-          "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
-          "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl",
-          "publishedAt": "2026-12-23T17:00:09+00:00",
           "source": "NASA"
         },
         {
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-25T05:00:50+00:00",
+      "updatedAt": "2026-12-25T06:00:37+00:00",
       "stories": [
         {
           "title": "ISS pump repair stalls on a stuck clamp in Kutryk spacewalk",
@@ -180,7 +180,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-25T05:00:50+00:00",
+      "updatedAt": "2026-12-25T06:00:37+00:00",
       "stories": [
         {
           "title": "Canadian Armed Forces Highlight 2026 Northern and Arctic Operations",
@@ -241,7 +241,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-25T05:00:50+00:00",
+      "updatedAt": "2026-12-25T06:00:37+00:00",
       "stories": [
         {
           "title": "Five videos, and video programs, of note: 2026 in review",
@@ -338,7 +338,7 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-25T05:00:50+00:00",
+      "updatedAt": "2026-12-25T06:00:37+00:00",
       "stories": [
         {
           "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
@@ -435,7 +435,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-25T05:00:50+00:00",
+      "updatedAt": "2026-12-25T06:00:37+00:00",
       "stories": [
         {
           "title": "Humanoid Robots Take a Step Back From Legs",
@@ -483,7 +483,7 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-25T05:00:50+00:00",
+    "updatedAt": "2026-12-25T06:00:37+00:00",
     "stories": [
       {
         "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
@@ -513,10 +513,10 @@
         "bulletinRole": "lead"
       },
       {
-        "title": "Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwarted by stuck fluid line",
-        "url": "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line",
-        "publishedAt": "2026-12-24T19:08:06+00:00",
-        "source": "Space.com",
+        "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel",
+        "publishedAt": "2026-12-25T05:05:00+00:00",
+        "source": "NASA",
         "topicId": "international-space",
         "topicName": "International Space",
         "bulletinRole": "lead"
@@ -688,7 +688,7 @@
     }
   ],
   "warnings": [
-    "Ottawa Citizen Defence Watch: 403 Client Error: Forbidden for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
+    "Ottawa Citizen Defence Watch: 404 Client Error: Not Found for url: https://ottawacitizen.com/tag/defence-watch/feed.xml",
     "The Robot Report: 403 Client Error: Forbidden for url: https://www.therobotreport.com/feed/",
     "European Space Agency: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
     "Vanguard: <unknown>:662:33: not well-formed (invalid token)"
