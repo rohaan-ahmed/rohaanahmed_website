@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-25T14:00:39+00:00",
+  "generatedAt": "2026-12-25T14:25:34+00:00",
   "topics": [
     {
       "id": "international-space",
       "name": "International Space",
-      "updatedAt": "2026-12-25T14:00:39+00:00",
+      "updatedAt": "2026-12-25T14:25:34+00:00",
       "stories": [
         {
           "title": "5 years of the James Webb Space Telescope! See 5 cosmic gifts NASA's flagship space telescope has given astronomers",
@@ -101,7 +101,7 @@
     {
       "id": "canadian-space",
       "name": "Canadian Space",
-      "updatedAt": "2026-12-25T14:00:39+00:00",
+      "updatedAt": "2026-12-25T14:25:34+00:00",
       "stories": [
         {
           "title": "ISS pump repair stalls on a stuck clamp in Kutryk spacewalk",
@@ -180,7 +180,7 @@
     {
       "id": "canadian-defence",
       "name": "Canadian Defence",
-      "updatedAt": "2026-12-25T14:00:39+00:00",
+      "updatedAt": "2026-12-25T14:25:34+00:00",
       "stories": [
         {
           "title": "Canadian Armed Forces Highlight 2026 Northern and Arctic Operations",
@@ -241,7 +241,7 @@
     {
       "id": "international-defence-technology",
       "name": "International Defence Technology",
-      "updatedAt": "2026-12-25T14:00:39+00:00",
+      "updatedAt": "2026-12-25T14:25:34+00:00",
       "stories": [
         {
           "title": "Five videos, and video programs, of note: 2026 in review",
@@ -338,8 +338,44 @@
     {
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
-      "updatedAt": "2026-12-25T14:00:39+00:00",
+      "updatedAt": "2026-12-25T14:25:34+00:00",
       "stories": [
+        {
+          "title": "We decided to go with the 1.8T looped model for Grok 4.8 (1 minute read)",
+          "url": "https://threadreaderapp.com/thread/2136222634945790377.html",
+          "publishedAt": "2026-12-25T00:00:00+00:00",
+          "source": "TLDR AI"
+        },
+        {
+          "title": "Pangram 4.2 (12 minute read)",
+          "url": "https://www.pangram.com/research/model-card/pangram-4-2",
+          "publishedAt": "2026-12-25T00:00:00+00:00",
+          "source": "TLDR AI"
+        },
+        {
+          "title": "A Biologist on Collaborating with Anthropic on the Claude Conjectures (8 minute read)",
+          "url": "https://nautil.us/a-biologist-on-collaborating-with-anthropic-on-the-claude-conjectures-1287909",
+          "publishedAt": "2026-12-25T00:00:00+00:00",
+          "source": "TLDR AI"
+        },
+        {
+          "title": "Sandboxes Are the New Permission Model (10 minute read)",
+          "url": "https://www.dewanahmed.com/sandboxes-permission-model",
+          "publishedAt": "2026-12-25T00:00:00+00:00",
+          "source": "TLDR AI"
+        },
+        {
+          "title": "Tencent's Hy4.1 flash (GitHub Repo)",
+          "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+          "publishedAt": "2026-12-25T00:00:00+00:00",
+          "source": "TLDR AI"
+        },
+        {
+          "title": "Bitter Lesson-proof primitives for building trustworthy agents (30 minute read)",
+          "url": "https://pydantic.dev/articles/trustworthy-agent-primitives",
+          "publishedAt": "2026-12-25T00:00:00+00:00",
+          "source": "TLDR AI"
+        },
         {
           "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
           "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents",
@@ -357,42 +393,6 @@
           "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
           "publishedAt": "2026-12-24T15:00:00+00:00",
           "source": "TechCrunch AI"
-        },
-        {
-          "title": "OpenAI's Animating Worlds (4 minute read)",
-          "url": "https://openai.com/index/animating-worlds",
-          "publishedAt": "2026-12-24T00:00:00+00:00",
-          "source": "TLDR AI"
-        },
-        {
-          "title": "Sound System Card (3 minute read)",
-          "url": "https://deploymentsafety.openai.com/sound",
-          "publishedAt": "2026-12-24T00:00:00+00:00",
-          "source": "TLDR AI"
-        },
-        {
-          "title": "Cohere and Aleph Alpha complete business combination, creating a global sovereign AI powerhouse (4 minute read)",
-          "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
-          "publishedAt": "2026-12-24T00:00:00+00:00",
-          "source": "TLDR AI"
-        },
-        {
-          "title": "Will Nvidia's Rubin accelerate the AI compute buildout? (21 minute read)",
-          "url": "https://epoch.ai/latest/nvidia-rubin-ai-compute-buildout",
-          "publishedAt": "2026-12-24T00:00:00+00:00",
-          "source": "TLDR AI"
-        },
-        {
-          "title": "Taming Reward Seeking in Inkling 2 (24 minute read)",
-          "url": "https://thinkingmachines.ai/blog/taming-reward-seeking",
-          "publishedAt": "2026-12-24T00:00:00+00:00",
-          "source": "TLDR AI"
-        },
-        {
-          "title": "Brake before reaching the cliff (14 minute read)",
-          "url": "https://blog.aifutures.org/p/brake-before-reaching-the-cliff",
-          "publishedAt": "2026-12-24T00:00:00+00:00",
-          "source": "TLDR AI"
         },
         {
           "title": "Anthropic shares Claude’s biology discoveries",
@@ -435,7 +435,7 @@
     {
       "id": "robotics",
       "name": "Robotics",
-      "updatedAt": "2026-12-25T14:00:39+00:00",
+      "updatedAt": "2026-12-25T14:25:34+00:00",
       "stories": [
         {
           "title": "Humanoid Robots Take a Step Back From Legs",
@@ -477,22 +477,22 @@
     }
   ],
   "bulletin": {
-    "updatedAt": "2026-12-25T14:00:39+00:00",
+    "updatedAt": "2026-12-25T14:25:34+00:00",
     "stories": [
       {
-        "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-        "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents",
-        "publishedAt": "2026-12-24T22:32:42+00:00",
-        "source": "TechCrunch AI",
+        "title": "We decided to go with the 1.8T looped model for Grok 4.8 (1 minute read)",
+        "url": "https://threadreaderapp.com/thread/2136222634945790377.html",
+        "publishedAt": "2026-12-25T00:00:00+00:00",
+        "source": "TLDR AI",
         "topicId": "artificial-intelligence",
         "topicName": "Artificial Intelligence",
         "bulletinRole": "lead"
       },
       {
-        "title": "Why tech made us feel insane this year",
-        "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year",
-        "publishedAt": "2026-12-24T16:01:28+00:00",
-        "source": "TechCrunch AI",
+        "title": "Pangram 4.2 (12 minute read)",
+        "url": "https://www.pangram.com/research/model-card/pangram-4-2",
+        "publishedAt": "2026-12-25T00:00:00+00:00",
+        "source": "TLDR AI",
         "topicId": "artificial-intelligence",
         "topicName": "Artificial Intelligence",
         "bulletinRole": "lead"
@@ -552,21 +552,21 @@
         "bulletinRole": "noteworthy"
       },
       {
-        "title": "Player One Space raises $1M to help satellites avoid collisions",
-        "url": "https://spaceq.ca/player-one-space-planet-ventures-investment",
-        "publishedAt": "2026-12-24T17:01:31+00:00",
-        "source": "SpaceQ",
-        "topicId": "canadian-space",
-        "topicName": "Canadian Space",
+        "title": "A Biologist on Collaborating with Anthropic on the Claude Conjectures (8 minute read)",
+        "url": "https://nautil.us/a-biologist-on-collaborating-with-anthropic-on-the-claude-conjectures-1287909",
+        "publishedAt": "2026-12-25T00:00:00+00:00",
+        "source": "TLDR AI",
+        "topicId": "artificial-intelligence",
+        "topicName": "Artificial Intelligence",
         "bulletinRole": "noteworthy"
       },
       {
-        "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
-        "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel",
-        "publishedAt": "2026-12-25T05:05:00+00:00",
-        "source": "NASA",
-        "topicId": "international-space",
-        "topicName": "International Space",
+        "title": "Sandboxes Are the New Permission Model (10 minute read)",
+        "url": "https://www.dewanahmed.com/sandboxes-permission-model",
+        "publishedAt": "2026-12-25T00:00:00+00:00",
+        "source": "TLDR AI",
+        "topicId": "artificial-intelligence",
+        "topicName": "Artificial Intelligence",
         "bulletinRole": "noteworthy"
       }
     ]
