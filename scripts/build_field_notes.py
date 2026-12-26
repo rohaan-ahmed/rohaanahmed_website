@@ -187,6 +187,7 @@ def article_page(metadata: dict, article_html: str) -> str:
     </button>
     <script src="../content.js?v=content-v5"></script>
     <script src="../site-nav.js?v=1" defer></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "48c08df4490543b981e7a0bb6482f240"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
 """
