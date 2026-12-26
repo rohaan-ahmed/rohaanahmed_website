@@ -10,41 +10,27 @@
     <meta property="og:type" content="website">
     <title>Rohaan Ahmed | AI &bull; Robotics &bull; Space &bull; Defence</title>
     <link rel="stylesheet" href="styles.css?v=site-nav-v1">
+    <link rel="stylesheet" href="content.css?v=models-v1">
+    <link rel="stylesheet" href="models.css?v=1">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Share+Tech+Mono&family=Sora:wght@400;600;700;800&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 </head>
 <body>
-    <nav class="navbar" id="navbar">
-        <div class="nav-container">
-            <a href="#hero" class="nav-logo site-brand" aria-label="Rohaan Ahmed home">
-                <span class="logo-text" id="logo-text">RA</span>
-            </a>
-            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
-                <span class="hamburger"></span>
-            </button>
-            <ul class="nav-menu" id="nav-menu">
-                <li class="nav-item">
-                    <a href="#news-preview" class="nav-link">News</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#field-notes-preview" class="nav-link">Field Notes</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#about" class="nav-link">About</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#projects" class="nav-link">Projects</a>
-                </li>
-                <li class="nav-item">
-                    <a href="resume.html" class="nav-link">My Resume</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#contact" class="nav-link">Contact</a>
-                </li>
-            </ul>
+    <header class="content-navbar" id="navbar">
+        <div class="content-nav-inner">
+            <a class="content-brand site-brand" href="index.html" aria-label="Rohaan Ahmed home">RA</a>
+            <button class="site-menu-toggle" id="site-menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="site-links"><span></span><span></span></button>
+            <nav class="content-nav-links" id="site-links" aria-label="Main navigation">
+                <a class="active" aria-current="page" href="index.html">Home</a>
+                <a href="news.html">My News</a>
+                <a href="field-notes.html">My Field Notes</a>
+                <a href="models.html">My Models</a>
+                <a href="resume.html">My Resume</a>
+                <a href="index.html#contact">Contact</a>
+            </nav>
         </div>
-    </nav>
+    </header>
 
     <section class="hero" id="hero">
         <div class="hero-background" aria-hidden="true"></div>
@@ -121,6 +107,22 @@
         </div>
     </section>
 
+    <section class="model-feature" id="models-preview" aria-labelledby="models-preview-title">
+        <div class="container model-feature-grid">
+            <div class="model-feature-copy">
+                <p class="model-eyebrow">Engineering, explored</p>
+                <h2 class="section-title" id="models-preview-title"><a href="models.html">My Models</a></h2>
+                <h3>ExoMars Rover</h3>
+                <p>From the wheels that cross the terrain to the systems that explore beneath it. Take the rover apart and see how it works.</p>
+                <a class="model-text-link" href="models.html">Explore the rover <span aria-hidden="true">↗</span></a>
+            </div>
+            <a class="model-feature-preview model-live" data-rover-preview href="models.html" aria-label="Explore the ExoMars Rover in My Models">
+                <img src="media/models/exomars-preview.webp" width="1100" height="660" alt="ExoMars Rover driving across a Martian landscape" loading="lazy">
+                <span class="model-preview-label"><i aria-hidden="true"></i> ExoMars Rover <span aria-hidden="true">↗</span></span>
+            </a>
+        </div>
+    </section>
+
     <div class="section-jump-shell">
         <div class="container">
             <nav class="section-jump-nav" aria-label="Jump to section">
@@ -128,6 +130,7 @@
                 <a href="#field-notes-preview">Field Notes</a>
                 <a href="#about">About</a>
                 <a href="#projects">Projects</a>
+                <a href="models.html">My Models</a>
                 <a href="resume.html">My Resume</a>
                 <a href="#contact">Contact</a>
             </nav>
@@ -261,6 +264,8 @@
         <span class="theme-toggle-text">Tactical Theme</span>
     </button>
 
-    <script src="script.js?v=homepage-v3"></script>
+    <script src="script.js?v=models-v1"></script>
+    <script src="model-previews.js?v=1" defer></script>
+    <script src="site-nav.js?v=1" defer></script>
 </body>
 </html>

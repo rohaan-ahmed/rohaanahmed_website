@@ -7,7 +7,7 @@
     <meta name="theme-color" content="#0f1311">
     <title>My Resume | Rohaan Ahmed</title>
     <link rel="stylesheet" href="styles.css?v=site-nav-v1">
-    <link rel="stylesheet" href="content.css?v=site-nav-v1">
+    <link rel="stylesheet" href="content.css?v=models-v1">
     <link rel="stylesheet" href="resume.css?v=9">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,13 +15,15 @@
 </head>
 <body class="resume-page">
     <a class="cv-skip" href="#experience">Skip to experience</a>
-    <header class="content-navbar">
+    <header class="content-navbar" id="navbar">
         <div class="content-nav-inner">
             <a class="content-brand site-brand" href="index.html" aria-label="Rohaan Ahmed home">RA</a>
-            <nav class="content-nav-links" aria-label="Main navigation">
+            <button class="site-menu-toggle" id="site-menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="site-links"><span></span><span></span></button>
+            <nav class="content-nav-links" id="site-links" aria-label="Main navigation">
                 <a href="index.html">Home</a>
                 <a href="news.html">My News</a>
                 <a href="field-notes.html">My Field Notes</a>
+                <a href="models.html">My Models</a>
                 <a class="active" aria-current="page" href="resume.html">My Resume</a>
                 <a href="index.html#contact">Contact</a>
             </nav>
@@ -117,7 +119,7 @@
 
                         <article class="cv-scene" id="role-mda" data-year="2016">
                             <div class="cv-role"><p class="cv-role-date"><time datetime="2016-11">November 2016</time> — <time datetime="2021-11">November 2021</time><span>Toronto, Canada</span></p><p class="cv-organization">MDA Space</p><h3>Lead Systems Engineer <span>Space Robotics &amp; AI</span></h3><p class="cv-role-summary">Making complex mission requirements work across robotics, software, avionics, and operations.</p><dl class="cv-role-lenses"><div><dt>Leadership &amp; delivery</dt><dd><ul class="cv-lens-list"><li>Technical coordination</li><li>Design reviews</li><li>Trade studies</li><li>Partner interfaces across mission milestones</li></ul></dd></div><div><dt>Systems &amp; engineering</dt><dd><ul class="cv-lens-list"><li>Mission architectures</li><li>CONOPS</li><li>Requirements</li><li>Interfaces</li><li>Integration</li><li>Verification planning</li></ul></dd></div></dl><p class="cv-recognition">MDA General Manager &amp; VP Award · Performance Merit Award</p><span class="cv-role-index">06 / 08</span></div>
-                            <div class="cv-context"><figure class="cv-glass cv-photo cv-photo-robotics"><div class="cv-photo-frame"><img src="media/resume/exomars-chassis.webp" alt="Rohaan beside the ExoMars rover locomotion chassis at MDA" loading="lazy"></div><figcaption><p class="cv-projects-label">Key projects</p><ul class="cv-projects"><li><a href="https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Exploration/ExoMars/ExoMars_rover" target="_blank" rel="noopener noreferrer">ExoMars <span aria-hidden="true">↗</span></a></li><li><a href="https://www.asc-csa.gc.ca/eng/canadarm3/about.asp" target="_blank" rel="noopener noreferrer">Canadarm3 <span aria-hidden="true">↗</span></a></li><li><a href="https://www.asc-csa.gc.ca/eng/iss/canadarm2/" target="_blank" rel="noopener noreferrer">Canadarm2 <span aria-hidden="true">↗</span></a></li></ul></figcaption></figure></div>
+                            <div class="cv-context"><figure class="cv-glass cv-photo cv-photo-robotics"><div class="cv-photo-frame"><img src="media/resume/exomars-chassis.webp" alt="Rohaan beside the ExoMars rover locomotion chassis at MDA" loading="lazy"></div><figcaption><p class="cv-projects-label">Key projects</p><ul class="cv-projects"><li><a href="models.html" aria-label="Explore my ExoMars Rover model">ExoMars Rover <span aria-hidden="true">↗</span></a></li><li><a href="https://www.asc-csa.gc.ca/eng/canadarm3/about.asp" target="_blank" rel="noopener noreferrer">Canadarm3 <span aria-hidden="true">↗</span></a></li><li><a href="https://www.asc-csa.gc.ca/eng/iss/canadarm2/" target="_blank" rel="noopener noreferrer">Canadarm2 <span aria-hidden="true">↗</span></a></li></ul></figcaption></figure></div>
                         </article>
 
 
@@ -198,5 +200,6 @@
     <footer class="cv-footer container"><p>&copy; <span id="current-year"></span> Rohaan Ahmed.</p><a href="index.html">Back to home <span aria-hidden="true">↗</span></a><button class="theme-toggle" id="theme-toggle" aria-label="Toggle Tactical Theme" aria-pressed="false"><span class="theme-toggle-text">Tactical Theme</span></button></footer>
     <script src="content.js?v=content-v5"></script>
     <script src="resume.js?v=10"></script>
+    <script src="site-nav.js?v=1" defer></script>
 </body>
 </html>

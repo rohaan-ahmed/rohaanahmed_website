@@ -246,18 +246,20 @@ function populatePage(config) {
                 const image = project.image ? escapeAttribute(project.image) : '';
                 const imageCredit = project.imageCredit ? escapeHTML(project.imageCredit) : '';
                 const tags = Array.isArray(project.tags) ? project.tags : [];
+                const external = /^https?:/.test(project.link) ? ' target="_blank" rel="noopener noreferrer"' : '';
+                const model = project.model === 'exomars';
 
                 return `
                     <article class="project-card">
                         <div class="project-content">
                             <div class="project-header">
                                 <h3 class="project-title">${title}</h3>
-                                <a href="${link}" class="project-link" aria-label="View project" target="_blank" rel="noopener noreferrer">&rarr;</a>
+                                <a href="${link}" class="project-link" aria-label="View project"${external}>&rarr;</a>
                             </div>
                             <p class="project-description">${escapeHTML(project.description)}</p>
                             ${image ? `
-                                <a href="${link}" class="project-image-link" aria-label="View project: ${title}" target="_blank" rel="noopener noreferrer">
-                                    <div class="project-image">
+                                <a href="${link}" class="project-image-link" aria-label="View project: ${title}"${external}>
+                                    <div class="project-image${model ? ' model-live' : ''}"${model ? ' data-rover-preview' : ''}>
                                         <img src="${image}" alt="${title}" loading="lazy">
                                     </div>
                                 </a>
@@ -271,6 +273,7 @@ function populatePage(config) {
                 `;
             })
             .join('');
+        window.observeModelPreviews?.(projectsGrid);
     }
 
     if (config.footer) {

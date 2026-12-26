@@ -6,19 +6,21 @@
     <meta name="description" content="How Anthropic ran through its goodwill faster than it takes Fable 5 to burn $1,000 in tokens, and why almost nobody is using it for work.">
     <title>Is anybody really using Claude Fable 5? | My Field Notes | Rohaan Ahmed</title>
     <link rel="stylesheet" href="../styles.css?v=site-nav-v1">
-    <link rel="stylesheet" href="../content.css?v=site-nav-v1">
+    <link rel="stylesheet" href="../content.css?v=models-v1">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Share+Tech+Mono&family=Sora:wght@400;600;700;800&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 </head>
 <body class="content-page article-page">
-    <header class="content-navbar">
+    <header class="content-navbar" id="navbar">
         <div class="content-nav-inner">
             <a class="content-brand site-brand" href="../index.html" aria-label="Rohaan Ahmed home">RA</a>
-            <nav class="content-nav-links" aria-label="Main navigation">
+            <button class="site-menu-toggle" id="site-menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="site-links"><span></span><span></span></button>
+            <nav class="content-nav-links" id="site-links" aria-label="Main navigation">
                 <a href="../index.html">Home</a>
                 <a href="../news.html">My News</a>
                 <a class="active" aria-current="page" href="../field-notes.html">My Field Notes</a>
+                <a href="../models.html">My Models</a>
                 <a href="../resume.html">My Resume</a>
                 <a href="../index.html#contact">Contact</a>
             </nav>
@@ -61,5 +63,6 @@
         <span class="theme-toggle-text">Tactical Theme</span>
     </button>
     <script src="../content.js?v=content-v5"></script>
+    <script src="../site-nav.js?v=1" defer></script>
 </body>
 </html>

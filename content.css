@@ -905,12 +905,21 @@ body.tactical-theme .content-brand::before {
     }
 }
 
-/* Keep the shared navigation readable at narrow widths. */
-.content-nav-inner { gap:20px; }
-.content-nav-links { gap:22px; }
-@media (max-width:620px) {
-    .content-nav-inner { gap:12px; }
-    .content-nav-links { gap:12px;flex-wrap:wrap;justify-content:flex-end; }
-    .content-nav-links a { font-size:.62rem;text-transform:none; }
-    .content-nav-links a:first-child,.content-nav-links a:last-child { display:none; }
+
+/* Shared site navigation, including the homepage and My Models. */
+.content-nav-inner{position:relative;gap:20px}
+.content-nav-links{gap:24px}
+.content-nav-links a{font-size:.72rem;letter-spacing:.04em;white-space:nowrap}
+.site-menu-toggle{display:none;width:44px;height:44px;border:1px solid var(--hairline);border-radius:9px;background:transparent;color:var(--text-primary);cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:6px}
+.site-menu-toggle span{display:block;width:19px;height:1px;background:currentColor;transition:transform .18s}
+.site-menu-toggle[aria-expanded=true] span:first-child{transform:translateY(3.5px) rotate(45deg)}
+.site-menu-toggle[aria-expanded=true] span:last-child{transform:translateY(-3.5px) rotate(-45deg)}
+.site-menu-toggle:focus-visible{outline:2px solid var(--primary);outline-offset:3px}
+@media(max-width:780px){
+ .content-nav-inner{min-height:64px;flex-direction:row;gap:12px}
+ .site-menu-toggle{display:flex}
+ .content-nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg-primary);border-bottom:1px solid var(--hairline);padding:14px 20px 20px;gap:4px;box-shadow:0 16px 30px #0004}
+ .content-nav-links.is-open{display:grid;grid-template-columns:1fr 1fr}
+ .content-nav-links a,.content-nav-links a:first-child,.content-nav-links a:last-child{display:inline-flex;font-size:.78rem;justify-content:flex-start;text-transform:none}
+ .content-nav-links a::after{right:auto;width:35px}
 }

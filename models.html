@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Explore Rohaan Ahmed's interactive engineering models, beginning with the ExoMars Rover and its mobility systems.">
+    <meta name="theme-color" content="#0f1311">
+    <meta property="og:title" content="My Models | Rohaan Ahmed">
+    <meta property="og:description" content="Explore the ExoMars Rover, from its flexible wheels and actuators to its scientific instruments.">
+    <meta property="og:image" content="https://rohaanahmed.com/media/models/exomars-preview.webp">
+    <meta property="og:type" content="website">
+    <link rel="canonical" href="https://rohaanahmed.com/models.html">
+    <title>My Models | Rohaan Ahmed</title>
+    <link rel="stylesheet" href="styles.css?v=site-nav-v1">
+    <link rel="stylesheet" href="content.css?v=models-v1">
+    <link rel="stylesheet" href="models.css?v=1">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Share+Tech+Mono&family=Sora:wght@400;600;700;800&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body class="content-page models-page">
+    <header class="content-navbar" id="navbar">
+        <div class="content-nav-inner">
+            <a class="content-brand site-brand" href="index.html" aria-label="Rohaan Ahmed home">RA</a>
+            <button class="site-menu-toggle" id="site-menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="site-links"><span></span><span></span></button>
+            <nav class="content-nav-links" id="site-links" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="news.html">My News</a>
+                <a href="field-notes.html">My Field Notes</a>
+                <a class="active" aria-current="page" href="models.html">My Models</a>
+                <a href="resume.html">My Resume</a>
+                <a href="index.html#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+    <main class="models-main" id="models">
+        <div class="models-heading"><h1>My Models<span>.</span></h1><p>Explore the engineering behind the missions.</p></div>
+        <section class="model-exhibit" aria-label="ExoMars Rover interactive exhibit">
+            <iframe class="model-explorer" src="ExoMars/Explore.html" title="ExoMars Rover interactive model" allow="fullscreen" allowfullscreen></iframe>
+        </section>
+        <p class="model-study-note">An engineering reconstruction informed by public references. Some internal components are illustrative. <a href="resume.html#role-mda">My experience at MDA <span aria-hidden="true">↗</span></a></p>
+    </main>
+    <footer class="footer"><div class="container"><p class="footer-text">&copy; <span id="current-year"></span> Rohaan Ahmed. All rights reserved.</p></div></footer>
+    <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Tactical Theme" aria-pressed="false"><span class="theme-toggle-text">Tactical Theme</span></button>
+    <script src="content.js?v=content-v5"></script>
+    <script src="model-previews.js?v=1" defer></script>
+    <script src="site-nav.js?v=1" defer></script>
+</body>
+</html>
