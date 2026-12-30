@@ -1,5 +1,5 @@
 'use strict';
-const moves=asset('moves');
+const moves=asset('moves'),terrain=asset('terrain');
 function createGame(){
   const {easy,level,world}=round;
   const title=worlds[world];
@@ -44,7 +44,7 @@ function createGame(){
     if(key!=='jump'||jumps>=2||stun>0||launch||power('Jetpack'))return;
     if(falling&&y< -30)return;
     vy=jumps===0?580:474;jumps++;landing=0;coyote=0;falling=false;platform=null;
-    effect('jump');burst((x-cam)*unit(),floor()-y*unit(),accent);
+    effect('jump',jumps);burst((x-cam)*unit(),floor()-y*unit(),accent);
   }
   function rescue(obstacleX){
     // Place the hero on clear ground before this obstacle, even after a long jump.
@@ -136,6 +136,7 @@ function createGame(){
     if(px< -100||px>W/unit()+100||h.cleared)return;
     ctx.save();ctx.translate(px,0);
     if(h.type==='fire'){
+      glowAt(0,-22,77,'#ff7b19c0');
       sprite(scenery,4,4,0,3,75+5*Math.sin(time*12));
     }else if(h.type==='spikes'){
       for(let i=-1;i<=1;i++){
@@ -154,15 +155,53 @@ function createGame(){
   function draw(){
     const u=unit(),ground=floor(),vw=W/u;
     cam=x-Math.min(vw*.29,305);
-    const width=Math.max(W*1.12,H*1.34);
+    const width=Math.max(W*1.26,H*1.48);
     ctx.fillStyle=palette[2];ctx.fillRect(0,0,W,H);
-    if(sky.naturalWidth)ctx.drawImage(sky,(W-width)*(world ? .56:.97)+W*.08*round.progress,0,width,H*.96);
+    if(sky.naturalWidth)ctx.drawImage(sky,(W-width)*(world ? .36:.74)-W*.21*round.progress,0,width,H*.96);
+    const glow=ctx.createRadialGradient(W*.77,H*.12,0,W*.77,H*.12,Math.max(W,H)*.65);
+    glow.addColorStop(0,'#fff5c92e');glow.addColorStop(1,'#fff5c900');
+    ctx.fillStyle=glow;ctx.fillRect(0,0,W,ground);
+    if(!reduceMotion.matches){
+      // Nearer motes drift by faster. Their motion follows the camera in either direction.
+      for(let i=0;i<20;i++){
+        const span=W+100,near=(i%5+1)/5;
+        const px=((i*137-cam*u*(.15+near*.59)-time*14)%span+span)%span-50;
+        const py=ground*(.16+.8*((i*.618)%1)) + 9*Math.sin(time+i);
+        const size=1+near*2;
+        const tint=['#b3daff','#ffd193','#fbff72'][world];
+        glowAt(px,py,size*4,tint+'66');
+        oval(px,py,size*.68,size*.68,tint+'cd');
+      }
+      if(world===0){
+        const t=(time%6)/1.5;
+        if(t<1){
+          const sx=W*(1.1-t),sy=ground*(.05+.38*t);
+          ctx.globalAlpha=Math.sin(t*Math.PI);
+          polygon('#bcf5ff',sx,sy,sx+W*.12,sy-ground*.045,sx,sy+2);
+          glowAt(sx,sy,12,'#d4fdffdf');ctx.globalAlpha=1;
+        }
+      }
+    }
     if(world!==1)for(const [a,b,s] of sparks){
       const px=((a*W-cam*.06)%W+W)%W;
       oval(px,b*H*.74,s*.55,s*.55,world?'#fff683':'#fffbd7');
     }
     ctx.save();ctx.translate(0,ground);ctx.scale(u,u);
     const below=(H-ground)/u;
+    const layer=terrain.naturalHeight/3,depth=Math.max(166,below),tileWidth=depth*3;
+    function surface(left,right){
+      ctx.save();ctx.beginPath();ctx.rect(left,0,right-left,below);ctx.clip();
+      for(let i=Math.floor((left+cam)/tileWidth);i*tileWidth-cam<right;i++){
+        ctx.save();ctx.translate(i*tileWidth-cam,0);
+        if(i%2){ctx.translate(tileWidth,0);ctx.scale(-1,1)}
+        ctx.drawImage(terrain,0,world*layer+2,terrain.naturalWidth,layer-4,-.6,-5,tileWidth+1.2,depth+6);
+        ctx.restore();
+      }
+      const shade=ctx.createLinearGradient(0,0,0,below);
+      shade.addColorStop(0,'#080d3000');shade.addColorStop(1,'#080d3077');
+      ctx.fillStyle=shade;ctx.fillRect(left,0,right-left,below);
+      ctx.restore();
+    }
     function land(start,end){
       if(end<=start)return;
       ctx.fillStyle=palette[2];ctx.fillRect(start,0,end-start,below);
@@ -180,8 +219,9 @@ function createGame(){
           if(world===1)sprite(scenery,6,4,i+44,10,62);
           else sprite(props,world===2?1:3,3,i+45,5,69);
         }
-        ledge(i,0,w,Math.min(160,below));
+        if(!layer)ledge(i,0,w,Math.min(160,below));
       }
+      if(layer)surface(start,end);
     }
     let start=Math.floor(cam/170)*170-cam;
     for(const h of hazards){
@@ -189,7 +229,10 @@ function createGame(){
       const edge=h.x-cam-h.r;
       land(start,edge);
       ctx.fillStyle='#100d2a';ctx.fillRect(edge,0,h.r*2,below);
-      ctx.fillStyle='#fa5c24';ctx.fillRect(edge,70,h.r*2,below);
+      const lava=ctx.createLinearGradient(0,70,0,Math.max(120,below));
+      lava.addColorStop(0,'#ffdb3e');lava.addColorStop(.15,'#ff7418');lava.addColorStop(1,'#ab1246');
+      ctx.fillStyle=lava;ctx.fillRect(edge,70,h.r*2,below);
+      glowAt(edge+h.r,70,h.r*2,'#ff771aaa');
       for(let i=0;i<h.r*2;i+=10)oval(edge+i,72+Math.sin(i+time*6)*3,7,6,'#ffbb3e');
       if(power('Shield')||grace>0){
         ctx.fillStyle='#7bfbff';ctx.fillRect(edge,0,h.r*2,6);
@@ -203,13 +246,20 @@ function createGame(){
       const px=item.x-cam;
       if(item.hit||px< -20||px>vw+20)continue;
       const py=-item.y+Math.sin(time*3.5+item.id)*4;
-      oval(px,py,23,23,'#ffda3430');star(px,py,17);
+      glowAt(px,py,34,'#ffc647ad');star(px,py,17);
+      const twinkle=reduceMotion.matches?0:Math.pow(Math.max(0,Math.cos(time*3+item.id)),12);
+      if(twinkle>.05){
+        const r=twinkle*9,sx=px+9,sy=py-10;
+        polygon('#fff',sx-r,sy,sx-1,sy-1,sx,sy-r,sx+1,sy-1,sx+r,sy,sx+1,sy+1,sx,sy+r,sx-1,sy+1);
+      }
     }
     for(const friend of buddies){
       const px=friend.x-cam;
       if(friend.hit||px< -50||px>vw+50)continue;
       const py=-148+Math.sin(time*3)*7;
-      oval(px,py,39,39,'#ffffff55');sprite(cast,friend.id,4,px,py+30,62);
+      glowAt(px,py,54,'#50eaffad');
+      oval(px,py,39,39,'#d9faff39');ctx.lineWidth=1.6;ctx.strokeStyle='#b0f8ff';ctx.stroke();
+      oval(px-18,py-25,7,3,'#ffffffda');sprite(cast,friend.id,4,px,py+30,62);
     }
     const end=length-cam;
     if(end<vw+90){
@@ -222,10 +272,15 @@ function createGame(){
     }
     if(launch){ctx.restore();return}
     const px=x-cam,py=-y;
-    if(!falling)oval(px,0,35,6,'#15143799');
+    if(!falling){
+      const base=platform?-platform.y:0;
+      oval(px,base+3,35-Math.min(18,(y+base)*.08),6,'#15143788');
+    }
     if(!reduceMotion.matches&&moving)for(let i=1;i<8;i++){
       ctx.globalAlpha=.64-i*.08;
-      oval(px-facing*(23+i*9),py-31+Math.sin(time*8+i*.7)*5,14-i,10-i,accent);
+      const tx=px-facing*(23+i*10),ty=py-31+Math.sin(time*8+i*.7)*5;
+      glowAt(tx,ty,24-i,accent+'ed');
+      oval(tx,ty,7-i*.55,4-i*.33,accent);
     }
     ctx.globalAlpha=1;
     if(power('Shield')||power('Star magnet')||grace>0){
@@ -238,6 +293,7 @@ function createGame(){
     ctx.translate(px,py+4-(run&&!reduceMotion.matches?6:0));
     ctx.scale(facing,1);
     if(power('Jetpack')){
+      glowAt(-58,-29,50,'#36faffb0');
       polygon('#0ff',-42,-40,-90,-9+Math.sin(time*28)*5,-32,-27);
       oval(-32,-43,10,21,'#5788ca');
     }

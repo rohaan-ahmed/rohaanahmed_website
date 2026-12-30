@@ -32,13 +32,21 @@ function read(key,fallback={}){
 function save(key,value){
   try{localStorage.setItem(key,JSON.stringify(value))}catch{}
 }
-const ages={Omer:4,Ali:4,Hamza:6,Sophia:10,Sarah:8,Sarina:5,Other:6};
+const ages={Omer:5,Ali:5,Hamza:3,Sophia:12,Sarah:10,Sarina:6,Other:6};
 const heroes=['Astronaut','Firefighter','Princess','Pilot','Fairy','Dino','Ninja','Knight'];
 const rides=['Formula','Sport','SUV','Truck','Bike'];
 const colors=['#ff243b','#ff8523','#ffe037','#47e65c','#19defc','#4169ff','#b564ff','#ff62ae'];
 const paint=['Red','Orange','Yellow','Green','Cyan','Blue','Purple','Pink'];
 const old=read('math_racer_prefs_v1');
 const profiles=read('family-arcade-2');
+// Refresh the family's ages once for returning players, then keep later adjustments.
+if(!profiles.familyAges2026){
+  for(const name of Object.keys(ages)){
+    if(name!=='Other'&&profiles[name])profiles[name].age=ages[name];
+  }
+  profiles.familyAges2026=true;
+  save('family-arcade-2',profiles);
+}
 const saves=race?'cup':'voyage';
 let player=Object.hasOwn(ages,profiles.last)?profiles.last:'Other';
 let prefs,phase='menu',game,round,soundOn=read('arcade-audio',!old.muted);
@@ -126,7 +134,7 @@ function choices(row,key,labels){
       tile(item,i,key==='hero'?4:3);
       button.append(item);
     }
-    button.onclick=()=>{prefs[key]=i;refresh();effect('tap')};
+    button.onclick=()=>{prefs[key]=i;refresh();effect('tap');if(key==='hero')say(label)};
     $(row).append(button);
   });
 }
@@ -137,6 +145,7 @@ loadPlayer();
 $('guest').oninput=refresh;
 function choose(){
   enableAudio();
+  menuMusic();
   effect('tap');
   page(false);$('setup').showModal();
   $('setup').scrollTop=0;
@@ -154,7 +163,18 @@ $('full').onclick=async()=>{
 };
 
 // Stream the music loop separately from the engine and short sound effects.
-let audio,bus,motor,throttle;
+let audio,bus,motor,throttle,clips;
+const lobby=new Audio('menu.mp3');
+lobby.loop=true;
+lobby.volume=.30;
+function menuMusic(){
+  if(soundOn&&!document.hidden&&(phase==='menu'||phase==='result')){
+    if(lobby.paused)lobby.play().catch(()=>{});
+  }else lobby.pause();
+}
+// A first gesture unlocks audio on phone browsers that disallow autoplay.
+for(const event of ['pointerdown','pointerup','keydown'])addEventListener(event,menuMusic,{once:true});
+menuMusic();
 const tune=new Audio();
 tune.preload='none';
 tune.src=race?'race.mp3':'space.mp3';
@@ -162,10 +182,14 @@ tune.loop=true;
 tune.volume=.32;
 function soundtrack(on){
   if(on&&soundOn){
+    lobby.pause();
     tune.play().catch(()=>{});
     if(race&&audio&&!motor){
       motor=audio.createOscillator();throttle=audio.createGain();
-      motor.type='triangle';motor.frequency.value=64;
+      // Low engine fundamental with softer overtones audible on small speakers.
+      motor.setPeriodicWave(audio.createPeriodicWave(new Float32Array(9),
+        new Float32Array([0,.54,.27,.12,.33,.09,.15,.05,.055])));
+      motor.frequency.value=64;
       throttle.gain.value=0;
       motor.connect(throttle).connect(bus);motor.start();
     }
@@ -177,8 +201,9 @@ function soundtrack(on){
 function rev(speed){
   if(!motor||!soundOn)return;
   const t=audio.currentTime;
-  motor.frequency.setTargetAtTime(48+53*speed+Math.sin(t*23)*2,t,.1);
-  throttle.gain.setTargetAtTime(.026+.021*speed,t,.045);
+  const boost=clamp((speed-1.08)/.44,0,1);
+  motor.frequency.setTargetAtTime(46+54*speed+boost*29+Math.sin(t*23)*1.8,t,.08);
+  throttle.gain.setTargetAtTime(.032+.022*speed+.04*boost,t,.07);
 }
 
 function enableAudio(){
@@ -187,6 +212,9 @@ function enableAudio(){
     if(!audio){
       audio=new (window.AudioContext||window.webkitAudioContext)();
       bus=audio.createGain();bus.connect(audio.destination);
+      const samples=new Int16Array(Uint8Array.from(atob(actionSounds),ch=>ch.charCodeAt(0)).buffer);
+      clips=audio.createBuffer(1,samples.length,24000);
+      clips.copyToChannel(Float32Array.from(samples,x=>x/32768),0);
     }
     bus.gain.value=1;
     if(audio.state!=='running') audio.resume().catch(()=>{});
@@ -203,14 +231,28 @@ function note(f,d,v,type='sine',end=f,t=audio?.currentTime){
   g.gain.exponentialRampToValueAtTime(.0001,t+d);
   o.connect(g).connect(bus);o.start(t);o.stop(t+d+.01);
 }
-function effect(type){
+function effect(type,direction=0){
   if(!audio||!soundOn)return;
   const t=audio.currentTime;
   switch(type){
     case 'tap':note(440,.1,.07,'sine',680);break;
     case 'star':note(970,.16,.09,'sine',1360);break;
-    case 'jump':note(240,.25,.105,'sine',760);break;
-    case 'turn':note(220,.09,.1,'triangle',86);break;
+    case 'jump':case 'turn':{
+      if(!clips)return;
+      const source=audio.createBufferSource(),volume=audio.createGain();
+      source.buffer=clips;
+      source.playbackRate.value=type==='jump'&&direction>1?1.21:1;
+      volume.gain.value=type==='jump' ? .56 : .45;
+      source.connect(volume);
+      if(type==='turn'&&audio.createStereoPanner){
+        const pan=audio.createStereoPanner();
+        pan.pan.setValueAtTime(-direction*.24,t);
+        pan.pan.linearRampToValueAtTime(direction*.74,t+.25);
+        volume.connect(pan).connect(bus);
+      }else volume.connect(bus);
+      source.start(t,type==='jump'?0:.4,.4);break;
+    }
+    case 'land':note(136,.14,.12,'triangle',40);break;
     case 'hit':note(160,.26,.18,'triangle',42);break;
     case 'power':note(160,.5,.12,'triangle',850);note(260,.4,.08,'sine',1300);break;
     case 'finish':case 'yes':
@@ -245,6 +287,7 @@ function soundIcon(){
 }
 $('sound').onclick=()=>{
   soundOn=!soundOn;save('arcade-audio',soundOn);soundIcon();
+  menuMusic();
   if(soundOn){enableAudio();effect('tap');if(phase==='play')soundtrack(true)}
   else{soundtrack(false);quiet();if(bus)bus.gain.value=0}
 };
@@ -274,6 +317,18 @@ function sprite(image,id,cols,x,y,size){
 }
 function oval(x,y,w,h,fill){
   ctx.fillStyle=fill;ctx.beginPath();ctx.ellipse(x,y,w,h,0,0,Math.PI*2);ctx.fill();
+}
+const lights=new Map();
+function glowAt(x,y,r,colour){
+  if(!lights.has(colour)){
+    const tile=document.createElement('canvas');
+    tile.width=tile.height=96;
+    const c=tile.getContext('2d'),fill=c.createRadialGradient(48,48,0,48,48,48);
+    fill.addColorStop(0,colour);fill.addColorStop(1,colour.slice(0,7)+'00');
+    c.fillStyle=fill;c.fillRect(0,0,96,96);
+    lights.set(colour,tile);
+  }
+  ctx.drawImage(lights.get(colour),x-r,y-r,r*2,r*2);
 }
 function polygon(fill,...points){
   ctx.fillStyle=fill;ctx.beginPath();
@@ -404,6 +459,7 @@ function resume(){
 }
 function menu(){
   soundtrack(false);phase='menu';cancelAnimationFrame(raf);quiet();clearInputs();
+  menuMusic();
   clearTimeout(quizTimer);clearTimeout(wordTimer);
   for(const d of document.querySelectorAll('dialog[open]')) d.close();
   $('home').hidden=false;$('scene').hidden=$('hud').hidden=$('pause').hidden=true;
@@ -417,6 +473,7 @@ $('menu').onclick=()=>{menu();choose();page(true)};
 $('start').onclick=start;
 addEventListener('blur',pauseGame);
 document.addEventListener('visibilitychange',()=>{
+  menuMusic();
   if(document.hidden){pauseGame();quiet();if(audio)audio.suspend().catch(()=>{})}
   else if(soundOn&&audio)enableAudio();
 });
@@ -433,7 +490,7 @@ function ask(){
   $('prompt').textContent=q.prompt;$('problem').textContent=q.problem;
   $('problem').className=q.problem.length>10?'long':'';
   if(q.count)$('problem').innerHTML=svg('star').repeat(Math.min(q.count,5))+(q.count>5?'<br>'+svg('star').repeat(q.count-5):'');
-  $('feedback').textContent=goal;
+  $('feedback').classList.remove('count-hint');$('feedback').textContent=goal;
   $('answers').replaceChildren();
   $('answers').className=q.options.length===3?'three':'';
   $('hint').hidden=false;$('hint').disabled=false;$('answers').inert=false;
@@ -444,6 +501,18 @@ function ask(){
     const hint=q.hint;
     if(q.kind==='Spelling'&&prefs.age>=6)$('problem').textContent=q.reveal;
     $('feedback').textContent=hint;
+    if(hint.includes('●')){
+      const groups=hint.split(' + ').map(dots=>{
+        const group=document.createElement('span');
+        group.className='count-group';
+        group.setAttribute('role','img');
+        group.setAttribute('aria-label',dots.length+' dots');
+        group.innerHTML='<span class="count-dot"></span>'.repeat(dots.length);
+        return group;
+      });
+      $('feedback').replaceChildren(groups[0],'+',groups[1]);
+      $('feedback').classList.add('count-hint');
+    }
     say((misses?'Keep going! ':'')+(hint.includes('●')?'Count all the dots together.':hint));
     if(misses>=2||prefs.age<=5||q.options.length-misses===1){
       $('answers').children[q.options.indexOf(q.answer)].classList.add('help');
@@ -460,6 +529,7 @@ function ask(){
       b.className='correct';$('hint').hidden=true;
       round.solved++;
       const praise=pick(['Nice work','You got it','Great job','Well done']);
+      $('feedback').classList.remove('count-hint');
       $('feedback').textContent=praise+', '+playerName()+'!';
       $('problem').textContent=q.reveal;
       say(named(praise));effect('yes');
@@ -491,6 +561,7 @@ function ask(){
 }
 function finish(){
   soundtrack(false);phase='result';clearInputs();
+  menuMusic();
   const won=game.won();
   const legacyBest=Number(read('space_adventure_high_scores')[player])||0;
   if(!race){
